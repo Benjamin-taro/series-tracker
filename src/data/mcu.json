@@ -1,0 +1,2577 @@
+{
+  "schemaVersion": 1,
+  "id": "mcu",
+  "title": "MCU",
+  "timelineLabel": "作中の年",
+  "grouping": {
+    "label": "フェーズ",
+    "parentLabel": "サーガ"
+  },
+  "groups": [
+    {
+      "id": "phase1",
+      "label": "フェーズ1",
+      "parent": "infinity"
+    },
+    {
+      "id": "phase2",
+      "label": "フェーズ2",
+      "parent": "infinity"
+    },
+    {
+      "id": "phase3",
+      "label": "フェーズ3",
+      "parent": "infinity"
+    },
+    {
+      "id": "phase4",
+      "label": "フェーズ4",
+      "parent": "multiverse"
+    },
+    {
+      "id": "phase5",
+      "label": "フェーズ5",
+      "parent": "multiverse"
+    },
+    {
+      "id": "phase6",
+      "label": "フェーズ6",
+      "parent": "multiverse"
+    }
+  ],
+  "parents": [
+    {
+      "id": "infinity",
+      "label": "インフィニティ・サーガ"
+    },
+    {
+      "id": "multiverse",
+      "label": "マルチバース・サーガ"
+    }
+  ],
+  "works": [
+    {
+      "id": "x-men",
+      "titleJa": "X-MEN",
+      "titleOriginal": "X-Men",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2000-07-14",
+      "releaseDateJp": "2000-10-07",
+      "runtimeMinutes": 104,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ウルヴァリン",
+        "ローグ",
+        "プロフェッサーX",
+        "マグニートー",
+        "サイクロップス",
+        "ストーム"
+      ],
+      "positioning": "ミュータントのチームX-MENの戦いを描く映画シリーズの第1作。人類との共存をめぐる対立が始まる。",
+      "prerequisites": [],
+      "canon": "related",
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。『ドゥームズデイ』に登場するプロフェッサーXが出ている。"
+    },
+    {
+      "id": "x2",
+      "titleJa": "X-MEN2",
+      "titleOriginal": "X2",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2003-05-02",
+      "releaseDateJp": "2003-05-03",
+      "runtimeMinutes": 133,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ウルヴァリン",
+        "プロフェッサーX",
+        "マグニートー",
+        "ジーン・グレイ",
+        "ナイトクロウラー",
+        "ストライカー"
+      ],
+      "positioning": "『X-MEN』の続編。ミュータントを狙う新たな脅威を前に、X-MENが宿敵とも向き合う。",
+      "prerequisites": [
+        "x-men"
+      ],
+      "canon": "related",
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。『ドゥームズデイ』に登場するプロフェッサーXが出ている。"
+    },
+    {
+      "id": "iron-man",
+      "titleJa": "アイアンマン",
+      "titleOriginal": "Iron Man",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2008-05-02",
+      "releaseDateJp": "2008-09-27",
+      "runtimeMinutes": 126,
+      "episodes": null,
+      "group": "phase1",
+      "timeline": {
+        "order": 40,
+        "label": "2010年",
+        "note": null
+      },
+      "characters": [
+        "アイアンマン",
+        "ペッパー・ポッツ",
+        "ローディ"
+      ],
+      "positioning": "兵器会社の社長トニー・スタークがパワードスーツを作り、ヒーローになる。MCUの第1作。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "incredible-hulk",
+      "titleJa": "インクレディブル・ハルク",
+      "titleOriginal": "The Incredible Hulk",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2008-06-13",
+      "releaseDateJp": "2008-08-01",
+      "runtimeMinutes": 112,
+      "episodes": null,
+      "group": "phase1",
+      "timeline": {
+        "order": 60,
+        "label": "2011年",
+        "note": null
+      },
+      "characters": [
+        "ハルク",
+        "ベティ・ロス",
+        "サディアス・ロス",
+        "エミル・ブロンスキー"
+      ],
+      "positioning": "怒ると巨大化する体になった科学者バナーが、軍に追われながら治療法を探す。『ブレイブ・ニュー・ワールド』にもつながる一作。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "iron-man-2",
+      "titleJa": "アイアンマン2",
+      "titleOriginal": "Iron Man 2",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2010-05-07",
+      "releaseDateJp": "2010-06-11",
+      "runtimeMinutes": 125,
+      "episodes": null,
+      "group": "phase1",
+      "timeline": {
+        "order": 50,
+        "label": "2011年",
+        "note": null
+      },
+      "characters": [
+        "アイアンマン",
+        "ペッパー・ポッツ",
+        "ローディ",
+        "ブラック・ウィドウ",
+        "ウィップラッシュ",
+        "ニック・フューリー"
+      ],
+      "positioning": "パワードスーツを渡すよう政府に迫られるトニーの前に、新たな敵が現れる。アベンジャーズ結成につながる続編。",
+      "prerequisites": [
+        "iron-man"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "thor",
+      "titleJa": "マイティ・ソー",
+      "titleOriginal": "Thor",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2011-05-06",
+      "releaseDateJp": "2011-07-02",
+      "runtimeMinutes": 114,
+      "episodes": null,
+      "group": "phase1",
+      "timeline": {
+        "order": 70,
+        "label": "2011年",
+        "note": null
+      },
+      "characters": [
+        "ソー",
+        "ロキ",
+        "ジェーン・フォスター",
+        "オーディン"
+      ],
+      "positioning": "神の国アスガルドの戦士ソーが力を奪われ、地球へ追放される。ソーとロキの物語の始まり。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "captain-america-the-first-avenger",
+      "titleJa": "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+      "titleOriginal": "Captain America: The First Avenger",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2011-07-22",
+      "releaseDateJp": "2011-10-14",
+      "runtimeMinutes": 124,
+      "episodes": null,
+      "group": "phase1",
+      "timeline": {
+        "order": 20,
+        "label": "1943〜1945年",
+        "note": null
+      },
+      "characters": [
+        "キャプテン・アメリカ",
+        "ペギー・カーター",
+        "バッキー・バーンズ",
+        "レッド・スカル"
+      ],
+      "positioning": "第二次世界大戦中、青年スティーブが超人兵士となり悪の組織ヒドラに挑む。キャップの原点。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "avengers",
+      "titleJa": "アベンジャーズ",
+      "titleOriginal": "The Avengers",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2012-05-04",
+      "releaseDateJp": "2012-08-14",
+      "runtimeMinutes": 143,
+      "episodes": null,
+      "group": "phase1",
+      "timeline": {
+        "order": 80,
+        "label": "2012年",
+        "note": null
+      },
+      "characters": [
+        "アイアンマン",
+        "キャプテン・アメリカ",
+        "ソー",
+        "ハルク",
+        "ブラック・ウィドウ",
+        "ロキ"
+      ],
+      "positioning": "地球の危機にヒーローたちが集められ、ぶつかりながらチームを目指す。フェーズ1の集大成。",
+      "prerequisites": [
+        "iron-man",
+        "iron-man-2",
+        "thor",
+        "captain-america-the-first-avenger",
+        "incredible-hulk"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "iron-man-3",
+      "titleJa": "アイアンマン3",
+      "titleOriginal": "Iron Man 3",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2013-05-03",
+      "releaseDateJp": "2013-04-26",
+      "runtimeMinutes": 130,
+      "episodes": null,
+      "group": "phase2",
+      "timeline": {
+        "order": 100,
+        "label": "2013年",
+        "note": null
+      },
+      "characters": [
+        "アイアンマン",
+        "ペッパー・ポッツ",
+        "ローディ",
+        "マンダリン"
+      ],
+      "positioning": "『アベンジャーズ』の戦いの後、不安を抱えるトニーを謎の男マンダリンが襲う。3部作の第3作。",
+      "prerequisites": [
+        "iron-man",
+        "iron-man-2",
+        "avengers"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "thor-the-dark-world",
+      "titleJa": "マイティ・ソー／ダーク・ワールド",
+      "titleOriginal": "Thor: The Dark World",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2013-11-08",
+      "releaseDateJp": "2014-02-01",
+      "runtimeMinutes": 112,
+      "episodes": null,
+      "group": "phase2",
+      "timeline": {
+        "order": 90,
+        "label": "2013年",
+        "note": null
+      },
+      "characters": [
+        "ソー",
+        "ロキ",
+        "ジェーン・フォスター",
+        "マレキス"
+      ],
+      "positioning": "全宇宙を狙う闇の力が迫り、ソーは因縁の弟ロキと手を組む。ソーの第2作。",
+      "prerequisites": [
+        "thor",
+        "avengers"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "captain-america-the-winter-soldier",
+      "titleJa": "キャプテン・アメリカ／ウィンター・ソルジャー",
+      "titleOriginal": "Captain America: The Winter Soldier",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2014-04-04",
+      "releaseDateJp": "2014-04-19",
+      "runtimeMinutes": 136,
+      "episodes": null,
+      "group": "phase2",
+      "timeline": {
+        "order": 110,
+        "label": "2014年",
+        "note": null
+      },
+      "characters": [
+        "キャプテン・アメリカ",
+        "ブラック・ウィドウ",
+        "ニック・フューリー",
+        "サム・ウィルソン",
+        "ウィンター・ソルジャー"
+      ],
+      "positioning": "組織シールドから命を狙われたキャップが、謎の暗殺者と対決する。後の作品に大きく関わる一作。",
+      "prerequisites": [
+        "captain-america-the-first-avenger",
+        "avengers"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "guardians-of-the-galaxy",
+      "titleJa": "ガーディアンズ・オブ・ギャラクシー",
+      "titleOriginal": "Guardians of the Galaxy",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2014-08-01",
+      "releaseDateJp": "2014-09-13",
+      "runtimeMinutes": 122,
+      "episodes": null,
+      "group": "phase2",
+      "timeline": {
+        "order": 120,
+        "label": "2014年",
+        "note": null
+      },
+      "characters": [
+        "スター・ロード",
+        "ガモーラ",
+        "ドラックス",
+        "ロケット",
+        "グルート"
+      ],
+      "positioning": "宇宙のはみ出し者たちが、強大な力を秘めたオーブを巡ってチームになる。宇宙編の始まり。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "daredevil-s1",
+      "titleJa": "マーベル／デアデビル シーズン1",
+      "titleOriginal": "Daredevil Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2015-04-10",
+      "releaseDateJp": "2015-09-02",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 160,
+        "label": "2015年",
+        "note": null
+      },
+      "characters": [
+        "デアデビル",
+        "フォギー・ネルソン",
+        "カレン・ペイジ",
+        "ウィルソン・フィスク"
+      ],
+      "positioning": "昼は弁護士、夜は覆面の自警団員となるマットの物語の始まり。旧Netflixドラマ群の第1作。",
+      "prerequisites": [],
+      "canon": "related",
+      "relatedNote": "旧Netflixドラマの関連作で、『デアデビル：ボーン・アゲイン』の前提になる作品。"
+    },
+    {
+      "id": "avengers-age-of-ultron",
+      "titleJa": "アベンジャーズ／エイジ・オブ・ウルトロン",
+      "titleOriginal": "Avengers: Age of Ultron",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2015-05-01",
+      "releaseDateJp": "2015-07-04",
+      "runtimeMinutes": 141,
+      "episodes": null,
+      "group": "phase2",
+      "timeline": {
+        "order": 180,
+        "label": "2015年",
+        "note": null
+      },
+      "characters": [
+        "アイアンマン",
+        "キャプテン・アメリカ",
+        "ソー",
+        "ハルク",
+        "ブラック・ウィドウ",
+        "ウルトロン"
+      ],
+      "positioning": "トニーが開発した人工知能ウルトロンが暴走し、人類の脅威となる。アベンジャーズの第2作。",
+      "prerequisites": [
+        "avengers",
+        "iron-man-3",
+        "captain-america-the-winter-soldier"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "ant-man",
+      "titleJa": "アントマン",
+      "titleOriginal": "Ant-Man",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2015-07-17",
+      "releaseDateJp": "2015-09-19",
+      "runtimeMinutes": 117,
+      "episodes": null,
+      "group": "phase2",
+      "timeline": {
+        "order": 190,
+        "label": "2015年",
+        "note": null
+      },
+      "characters": [
+        "アントマン",
+        "ホープ・ヴァン・ダイン",
+        "ハンク・ピム",
+        "ルイス"
+      ],
+      "positioning": "仕事も家庭も失ったスコットが、体を縮めるスーツを託される。アントマンの物語の始まり。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "jessica-jones-s1",
+      "titleJa": "マーベル／ジェシカ・ジョーンズ シーズン1",
+      "titleOriginal": "Jessica Jones Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2015-11-20",
+      "releaseDateJp": "2015-11-20",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 170,
+        "label": "2015年",
+        "note": null
+      },
+      "characters": [
+        "ジェシカ・ジョーンズ",
+        "トリシュ・ウォーカー",
+        "キルグレイブ",
+        "ルーク・ケイジ",
+        "ジェリ・ホガース"
+      ],
+      "positioning": "ヒーローを辞めて私立探偵になったジェシカが、過去と向き合う物語の始まり。",
+      "prerequisites": [],
+      "canon": "related",
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+    },
+    {
+      "id": "daredevil-s2",
+      "titleJa": "マーベル／デアデビル シーズン2",
+      "titleOriginal": "Daredevil Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2016-03-18",
+      "releaseDateJp": "2016-03-18",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 200,
+        "label": "2015年",
+        "note": null
+      },
+      "characters": [
+        "デアデビル",
+        "パニッシャー",
+        "エレクトラ",
+        "カレン・ペイジ",
+        "フォギー・ネルソン"
+      ],
+      "positioning": "マットの前にパニッシャーとエレクトラが現れる。のちの『ザ・ディフェンダーズ』へつながる。",
+      "prerequisites": [
+        "daredevil-s1"
+      ],
+      "canon": "related",
+      "relatedNote": "旧Netflixドラマの関連作で、『デアデビル：ボーン・アゲイン』の前提になる作品。"
+    },
+    {
+      "id": "captain-america-civil-war",
+      "titleJa": "シビル・ウォー／キャプテン・アメリカ",
+      "titleOriginal": "Captain America: Civil War",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2016-05-06",
+      "releaseDateJp": "2016-04-29",
+      "runtimeMinutes": 148,
+      "episodes": null,
+      "group": "phase3",
+      "timeline": {
+        "order": 240,
+        "label": "2016年",
+        "note": null
+      },
+      "characters": [
+        "キャプテン・アメリカ",
+        "アイアンマン",
+        "ウィンター・ソルジャー",
+        "ブラックパンサー",
+        "スパイダーマン"
+      ],
+      "positioning": "ヒーローを国際管理下に置くかで、キャップとトニーが対立する。『エイジ・オブ・ウルトロン』の後の話で、『インフィニティ・ウォー』につながる。",
+      "prerequisites": [
+        "captain-america-the-winter-soldier",
+        "avengers-age-of-ultron",
+        "ant-man"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "luke-cage-s1",
+      "titleJa": "マーベル／ルーク・ケイジ シーズン1",
+      "titleOriginal": "Luke Cage Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2016-09-30",
+      "releaseDateJp": "2016-09-30",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 210,
+        "label": "2015年",
+        "note": null
+      },
+      "characters": [
+        "ルーク・ケイジ",
+        "コットンマウス",
+        "ミスティ・ナイト",
+        "マライア",
+        "クレア・テンプル"
+      ],
+      "positioning": "超人的な力と無敵の皮膚を持つルークが、ハーレムで人生をやり直そうとする単独シリーズの始まり。",
+      "prerequisites": [
+        "jessica-jones-s1"
+      ],
+      "canon": "related",
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+    },
+    {
+      "id": "doctor-strange",
+      "titleJa": "ドクター・ストレンジ",
+      "titleOriginal": "Doctor Strange",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2016-11-04",
+      "releaseDateJp": "2017-01-27",
+      "runtimeMinutes": 115,
+      "episodes": null,
+      "group": "phase3",
+      "timeline": {
+        "order": 290,
+        "label": "2016〜2017年",
+        "note": null
+      },
+      "characters": [
+        "ドクター・ストレンジ",
+        "エンシェント・ワン",
+        "モルド",
+        "ウォン",
+        "カエシリウス"
+      ],
+      "positioning": "事故で手の自由を失った天才外科医が、魔術を学んで世界を守る。魔術の物語の始まり。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "iron-fist-s1",
+      "titleJa": "マーベル／アイアン・フィスト シーズン1",
+      "titleOriginal": "Iron Fist Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2017-03-17",
+      "releaseDateJp": "2017-03-17",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 220,
+        "label": "2016年",
+        "note": null
+      },
+      "characters": [
+        "ダニー・ランド",
+        "コリーン・ウィング",
+        "ウォード",
+        "ジョイ"
+      ],
+      "positioning": "死んだと思われていたダニーが15年ぶりにニューヨークへ戻る。『ザ・ディフェンダーズ』の4人目の物語。",
+      "prerequisites": [],
+      "canon": "related",
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+    },
+    {
+      "id": "guardians-of-the-galaxy-vol-2",
+      "titleJa": "ガーディアンズ・オブ・ギャラクシー：リミックス",
+      "titleOriginal": "Guardians of the Galaxy Vol. 2",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2017-05-05",
+      "releaseDateJp": "2017-05-12",
+      "runtimeMinutes": 136,
+      "episodes": null,
+      "group": "phase3",
+      "timeline": {
+        "order": 130,
+        "label": "2014年",
+        "note": null
+      },
+      "characters": [
+        "スター・ロード",
+        "ガモーラ",
+        "ドラックス",
+        "ロケット",
+        "グルート",
+        "マンティス"
+      ],
+      "positioning": "追われる身となったチームの前に、スター・ロードの父を名乗る男が現れる。ガーディアンズの第2作。",
+      "prerequisites": [
+        "guardians-of-the-galaxy"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "spider-man-homecoming",
+      "titleJa": "スパイダーマン：ホームカミング",
+      "titleOriginal": "Spider-Man: Homecoming",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2017-07-07",
+      "releaseDateJp": "2017-08-11",
+      "runtimeMinutes": 133,
+      "episodes": null,
+      "group": "phase3",
+      "timeline": {
+        "order": 270,
+        "label": "2016年",
+        "note": null
+      },
+      "characters": [
+        "スパイダーマン",
+        "アイアンマン",
+        "バルチャー"
+      ],
+      "positioning": "アベンジャーズ入りを夢見る高校生ピーターが、街を脅かすバルチャーに挑む。単独シリーズ第1作。",
+      "prerequisites": [
+        "captain-america-civil-war"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "defenders-s1",
+      "titleJa": "マーベル／ザ・ディフェンダーズ シーズン1",
+      "titleOriginal": "The Defenders Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2017-08-18",
+      "releaseDateJp": "2017-08-18",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": null,
+      "timeline": {
+        "order": 230,
+        "label": "2016年",
+        "note": null
+      },
+      "characters": [
+        "デアデビル",
+        "ジェシカ・ジョーンズ",
+        "ルーク・ケイジ",
+        "ダニー・ランド",
+        "アレクサンドラ"
+      ],
+      "positioning": "それぞれの街で戦ってきた4人のヒーローが、ニューヨークを救うために初めて結集する。",
+      "prerequisites": [
+        "daredevil-s2",
+        "jessica-jones-s1",
+        "luke-cage-s1",
+        "iron-fist-s1"
+      ],
+      "canon": "related",
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+    },
+    {
+      "id": "thor-ragnarok",
+      "titleJa": "マイティ・ソー バトルロイヤル",
+      "titleOriginal": "Thor: Ragnarok",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2017-11-03",
+      "releaseDateJp": "2017-11-03",
+      "runtimeMinutes": 130,
+      "episodes": null,
+      "group": "phase3",
+      "timeline": {
+        "order": 340,
+        "label": "2017年",
+        "note": null
+      },
+      "characters": [
+        "ソー",
+        "ロキ",
+        "ハルク",
+        "ヘラ",
+        "ヴァルキリー"
+      ],
+      "positioning": "死の女神ヘラに故郷を襲われたソーが、型破りなチームで立ち向かう。ソーの第3作。",
+      "prerequisites": [
+        "thor",
+        "thor-the-dark-world",
+        "avengers-age-of-ultron"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "punisher-s1",
+      "titleJa": "マーベル／パニッシャー シーズン1",
+      "titleOriginal": "The Punisher Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2017-11-17",
+      "releaseDateJp": "2017-11-17",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 280,
+        "label": "2016年",
+        "note": null
+      },
+      "characters": [
+        "パニッシャー",
+        "マイクロ",
+        "ダイナ・マダニ",
+        "カレン・ペイジ",
+        "ビリー・ルッソ"
+      ],
+      "positioning": "家族を奪われた元海兵隊員フランクが、軍の陰謀を追う単独シリーズの始まり。",
+      "prerequisites": [
+        "daredevil-s2"
+      ],
+      "canon": "related",
+      "relatedNote": "旧Netflixドラマの関連作で、『パニッシャー：ワン・ラスト・キル』の前提になる作品。"
+    },
+    {
+      "id": "black-panther",
+      "titleJa": "ブラックパンサー",
+      "titleOriginal": "Black Panther",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2018-02-16",
+      "releaseDateJp": "2018-03-01",
+      "runtimeMinutes": 134,
+      "episodes": null,
+      "group": "phase3",
+      "timeline": {
+        "order": 260,
+        "label": "2016年",
+        "note": null
+      },
+      "characters": [
+        "ブラックパンサー",
+        "キルモンガー",
+        "ナキア",
+        "オコエ",
+        "シュリ"
+      ],
+      "positioning": "超文明国ワカンダの新しい国王ティ・チャラが、国の秘密を守るために戦う。『インフィニティ・ウォー』にもつながる、ワカンダの物語の始まり。",
+      "prerequisites": [
+        "captain-america-civil-war"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "jessica-jones-s2",
+      "titleJa": "マーベル／ジェシカ・ジョーンズ シーズン2",
+      "titleOriginal": "Jessica Jones Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2018-03-08",
+      "releaseDateJp": "2018-03-08",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 300,
+        "label": "2017年",
+        "note": null
+      },
+      "characters": [
+        "ジェシカ・ジョーンズ",
+        "トリシュ・ウォーカー",
+        "ジェリ・ホガース",
+        "マルコム"
+      ],
+      "positioning": "探偵業を続けるジェシカが、新たな事件をきっかけに自分の過去を掘り下げていく。",
+      "prerequisites": [
+        "jessica-jones-s1",
+        "defenders-s1"
+      ],
+      "canon": "related",
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+    },
+    {
+      "id": "avengers-infinity-war",
+      "titleJa": "アベンジャーズ／インフィニティ・ウォー",
+      "titleOriginal": "Avengers: Infinity War",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2018-04-27",
+      "releaseDateJp": "2018-04-27",
+      "runtimeMinutes": 149,
+      "episodes": null,
+      "group": "phase3",
+      "timeline": {
+        "order": 380,
+        "label": "2018年",
+        "note": null
+      },
+      "characters": [
+        "アイアンマン",
+        "ソー",
+        "キャプテン・アメリカ",
+        "ドクター・ストレンジ",
+        "スター・ロード",
+        "サノス"
+      ],
+      "positioning": "全宇宙を滅ぼす力を求めるサノスに、ヒーローが集結して挑む。これまでの物語が合流する大作。",
+      "prerequisites": [
+        "captain-america-civil-war",
+        "doctor-strange",
+        "guardians-of-the-galaxy-vol-2",
+        "thor-ragnarok",
+        "black-panther"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "luke-cage-s2",
+      "titleJa": "マーベル／ルーク・ケイジ シーズン2",
+      "titleOriginal": "Luke Cage Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2018-06-22",
+      "releaseDateJp": "2018-06-22",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 310,
+        "label": "2017年",
+        "note": null
+      },
+      "characters": [
+        "ルーク・ケイジ",
+        "ミスティ・ナイト",
+        "マライア",
+        "ブッシュマスター",
+        "クレア・テンプル"
+      ],
+      "positioning": "ハーレムのヒーローとして名が知れたルークの前に、新たな敵ブッシュマスターが現れる。",
+      "prerequisites": [
+        "luke-cage-s1",
+        "defenders-s1"
+      ],
+      "canon": "related",
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+    },
+    {
+      "id": "ant-man-and-the-wasp",
+      "titleJa": "アントマン＆ワスプ",
+      "titleOriginal": "Ant-Man and the Wasp",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2018-07-06",
+      "releaseDateJp": "2018-08-31",
+      "runtimeMinutes": 118,
+      "episodes": null,
+      "group": "phase3",
+      "timeline": {
+        "order": 370,
+        "label": "2018年",
+        "note": null
+      },
+      "characters": [
+        "アントマン",
+        "ワスプ",
+        "ハンク・ピム",
+        "ゴースト"
+      ],
+      "positioning": "アントマンとワスプが組み、研究所を狙う謎の敵ゴーストに立ち向かう。『アントマン』の続編。",
+      "prerequisites": [
+        "ant-man",
+        "captain-america-civil-war",
+        "avengers-infinity-war"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "iron-fist-s2",
+      "titleJa": "マーベル／アイアン・フィスト シーズン2",
+      "titleOriginal": "Iron Fist Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2018-09-07",
+      "releaseDateJp": "2018-09-07",
+      "runtimeMinutes": null,
+      "episodes": 10,
+      "group": null,
+      "timeline": {
+        "order": 320,
+        "label": "2017年",
+        "note": null
+      },
+      "characters": [
+        "ダニー・ランド",
+        "コリーン・ウィング",
+        "ダヴォス",
+        "ジョイ",
+        "ウォード"
+      ],
+      "positioning": "ダニーとコリーンが街を守るなか、ギャング抗争とアイアン・フィストの力を狙う者が迫る。",
+      "prerequisites": [
+        "iron-fist-s1",
+        "defenders-s1"
+      ],
+      "canon": "related",
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+    },
+    {
+      "id": "daredevil-s3",
+      "titleJa": "マーベル／デアデビル シーズン3",
+      "titleOriginal": "Daredevil Season 3",
+      "type": "live_series",
+      "season": 3,
+      "releaseDate": "2018-10-19",
+      "releaseDateJp": "2018-10-19",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 330,
+        "label": "2017年",
+        "note": null
+      },
+      "characters": [
+        "デアデビル",
+        "ウィルソン・フィスク",
+        "カレン・ペイジ",
+        "フォギー・ネルソン"
+      ],
+      "positioning": "自分の居場所を見失ったマットが、再び動き出すフィスクと対峙する。",
+      "prerequisites": [
+        "daredevil-s2",
+        "defenders-s1"
+      ],
+      "canon": "related",
+      "relatedNote": "旧Netflixドラマの関連作で、『デアデビル：ボーン・アゲイン』の前提になる作品。"
+    },
+    {
+      "id": "punisher-s2",
+      "titleJa": "マーベル／パニッシャー シーズン2",
+      "titleOriginal": "The Punisher Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2019-01-18",
+      "releaseDateJp": "2019-01-18",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 350,
+        "label": "2018年",
+        "note": null
+      },
+      "characters": [
+        "パニッシャー",
+        "エイミー",
+        "ビリー・ルッソ",
+        "ダイナ・マダニ"
+      ],
+      "positioning": "追われる少女を守ることになったフランクが、再び戦いに身を投じる。",
+      "prerequisites": [
+        "punisher-s1"
+      ],
+      "canon": "related",
+      "relatedNote": "旧Netflixドラマの関連作で、『パニッシャー：ワン・ラスト・キル』の前提になる作品。"
+    },
+    {
+      "id": "captain-marvel",
+      "titleJa": "キャプテン・マーベル",
+      "titleOriginal": "Captain Marvel",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2019-03-08",
+      "releaseDateJp": "2019-03-15",
+      "runtimeMinutes": 124,
+      "episodes": null,
+      "group": "phase3",
+      "timeline": {
+        "order": 30,
+        "label": "1995年",
+        "note": "アベンジャーズ結成より前の物語。"
+      },
+      "characters": [
+        "キャプテン・マーベル",
+        "ニック・フューリー",
+        "タロス",
+        "ヨン・ロッグ"
+      ],
+      "positioning": "記憶を失った戦士ヴァースが、自分の過去の秘密に迫る。キャプテン・マーベルの原点。",
+      "prerequisites": [
+        "avengers-infinity-war"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "avengers-endgame",
+      "titleJa": "アベンジャーズ／エンドゲーム",
+      "titleOriginal": "Avengers: Endgame",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2019-04-26",
+      "releaseDateJp": "2019-04-26",
+      "runtimeMinutes": 181,
+      "episodes": null,
+      "group": "phase3",
+      "timeline": {
+        "order": 390,
+        "label": "2018年〜",
+        "note": null
+      },
+      "characters": [
+        "アイアンマン",
+        "キャプテン・アメリカ",
+        "ソー",
+        "ブラック・ウィドウ",
+        "ハルク",
+        "サノス"
+      ],
+      "positioning": "最強の敵サノスとの戦いに決着をつけるため、ヒーローたちが再び立ち上がる。インフィニティ・サーガの節目となる大作。",
+      "prerequisites": [
+        "avengers-infinity-war",
+        "ant-man-and-the-wasp",
+        "captain-marvel"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "jessica-jones-s3",
+      "titleJa": "マーベル／ジェシカ・ジョーンズ シーズン3",
+      "titleOriginal": "Jessica Jones Season 3",
+      "type": "live_series",
+      "season": 3,
+      "releaseDate": "2019-06-14",
+      "releaseDateJp": "2019-06-14",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 360,
+        "label": "2018年",
+        "note": null
+      },
+      "characters": [
+        "ジェシカ・ジョーンズ",
+        "トリシュ・ウォーカー",
+        "ジェリ・ホガース",
+        "マルコム"
+      ],
+      "positioning": "シリーズの最終シーズン。新たな難敵を前に、ジェシカがヒーローであることの意味を問われる。",
+      "prerequisites": [
+        "jessica-jones-s2"
+      ],
+      "canon": "related",
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+    },
+    {
+      "id": "spider-man-far-from-home",
+      "titleJa": "スパイダーマン：ファー・フロム・ホーム",
+      "titleOriginal": "Spider-Man: Far From Home",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2019-07-02",
+      "releaseDateJp": "2019-06-28",
+      "runtimeMinutes": 129,
+      "episodes": null,
+      "group": "phase3",
+      "timeline": {
+        "order": 460,
+        "label": "2024年",
+        "note": null
+      },
+      "characters": [
+        "スパイダーマン",
+        "MJ",
+        "ニック・フューリー",
+        "ミステリオ"
+      ],
+      "positioning": "研修旅行で欧州を訪れたピーターの前に、水を操る怪物が現れる。『ホームカミング』の続編。",
+      "prerequisites": [
+        "spider-man-homecoming",
+        "avengers-endgame"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "wandavision-s1",
+      "titleJa": "ワンダヴィジョン シーズン1",
+      "titleOriginal": "WandaVision Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2021-01-15",
+      "releaseDateJp": "2021-01-15",
+      "runtimeMinutes": null,
+      "episodes": 9,
+      "group": "phase4",
+      "timeline": {
+        "order": 430,
+        "label": "2023年",
+        "note": null
+      },
+      "characters": [
+        "ワンダ・マキシモフ",
+        "ヴィジョン",
+        "アグネス",
+        "モニカ・ランボー",
+        "ダーシー・ルイス",
+        "ジミー・ウー"
+      ],
+      "positioning": "郊外で暮らすワンダとヴィジョンの日常に違和感が生まれる。ワンダの物語の起点で、後の映画にもつながる。",
+      "prerequisites": [
+        "avengers-infinity-war",
+        "avengers-endgame"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "falcon-and-the-winter-soldier-s1",
+      "titleJa": "ファルコン＆ウィンター・ソルジャー シーズン1",
+      "titleOriginal": "The Falcon and the Winter Soldier Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2021-03-19",
+      "releaseDateJp": "2021-03-19",
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "phase4",
+      "timeline": {
+        "order": 450,
+        "label": "2024年",
+        "note": null
+      },
+      "characters": [
+        "サム・ウィルソン",
+        "ウィンター・ソルジャー",
+        "ジモ",
+        "シャロン・カーター",
+        "ジョン・ウォーカー",
+        "カーリ・モーゲンソウ"
+      ],
+      "positioning": "サムとウィンター・ソルジャーが手を組み、世界を揺るがす陰謀に挑む。『ブレイブ・ニュー・ワールド』につながる。",
+      "prerequisites": [
+        "captain-america-the-winter-soldier",
+        "captain-america-civil-war",
+        "avengers-endgame"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "loki-s1",
+      "titleJa": "ロキ シーズン1",
+      "titleOriginal": "Loki Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2021-06-09",
+      "releaseDateJp": "2021-06-09",
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "phase4",
+      "timeline": {
+        "order": 400,
+        "label": "時間の外",
+        "note": "時間の外にある組織が舞台で、さまざまな時代を行き来する。"
+      },
+      "characters": [
+        "ロキ",
+        "メビウス",
+        "ラヴォーナ・レンスレイヤー",
+        "ハンターB-15"
+      ],
+      "positioning": "時間を管理する組織TVAに捕まったロキが、ある任務に協力する。マルチバースを描く物語の入口。",
+      "prerequisites": [
+        "avengers",
+        "avengers-endgame"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "black-widow",
+      "titleJa": "ブラック・ウィドウ",
+      "titleOriginal": "Black Widow",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2021-07-09",
+      "releaseDateJp": "2021-07-08",
+      "runtimeMinutes": 134,
+      "episodes": null,
+      "group": "phase4",
+      "timeline": {
+        "order": 250,
+        "label": "2016年",
+        "note": "『シビル・ウォー』の後の出来事。"
+      },
+      "characters": [
+        "ブラック・ウィドウ",
+        "エレーナ・ベロワ",
+        "レッド・ガーディアン",
+        "メリーナ・ヴォストコフ",
+        "タスクマスター"
+      ],
+      "positioning": "ナターシャが自らの過去と向き合い、かつての「家族」と再会する。エレーナの物語の始まり。",
+      "prerequisites": [
+        "captain-america-civil-war",
+        "avengers-endgame"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "what-if-s1",
+      "titleJa": "ホワット・イフ...？ シーズン1",
+      "titleOriginal": "What If...? Season 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2021-08-11",
+      "releaseDateJp": "2021-08-11",
+      "runtimeMinutes": null,
+      "episodes": 9,
+      "group": "phase4",
+      "timeline": {
+        "order": 410,
+        "label": "別の時間軸",
+        "note": "本編とは別の世界の「もしも」を描く。"
+      },
+      "characters": [
+        "ウォッチャー",
+        "キャプテン・カーター",
+        "ティ・チャラ",
+        "ドクター・ストレンジ"
+      ],
+      "positioning": "MCUの出来事が違う道をたどった世界を描くアニメ。観測者ウォッチャーが案内するマルチバースの物語。",
+      "prerequisites": [
+        "loki-s1",
+        "avengers-endgame"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "shang-chi-and-the-legend-of-the-ten-rings",
+      "titleJa": "シャン・チー／テン・リングスの伝説",
+      "titleOriginal": "Shang-Chi and the Legend of the Ten Rings",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2021-09-03",
+      "releaseDateJp": "2021-09-03",
+      "runtimeMinutes": 132,
+      "episodes": null,
+      "group": "phase4",
+      "timeline": {
+        "order": 440,
+        "label": "2024年",
+        "note": null
+      },
+      "characters": [
+        "シャン・チー",
+        "ケイティ",
+        "シャーリン",
+        "ウェンウー",
+        "イン・ナン"
+      ],
+      "positioning": "過去から逃げて暮らすシャン・チーが、父と伝説の腕輪テン・リングスに向き合う、新ヒーローの始まり。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "eternals",
+      "titleJa": "エターナルズ",
+      "titleOriginal": "Eternals",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2021-11-05",
+      "releaseDateJp": "2021-11-05",
+      "runtimeMinutes": 156,
+      "episodes": null,
+      "group": "phase4",
+      "timeline": {
+        "order": 470,
+        "label": "2024年",
+        "note": "回想では数千年前からの出来事が描かれる。"
+      },
+      "characters": [
+        "セルシ",
+        "イカリス",
+        "セナ",
+        "キンゴ",
+        "スプライト",
+        "エイジャック"
+      ],
+      "positioning": "7000年にわたり人類を見守ってきた守護者たちが、地球の危機に再び集結する。宇宙規模の新たな物語の始まり。",
+      "prerequisites": [
+        "avengers-endgame"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "hawkeye-s1",
+      "titleJa": "ホークアイ シーズン1",
+      "titleOriginal": "Hawkeye Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2021-11-24",
+      "releaseDateJp": "2021-11-24",
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "phase4",
+      "timeline": {
+        "order": 500,
+        "label": "2024年",
+        "note": null
+      },
+      "characters": [
+        "ホークアイ",
+        "ケイト・ビショップ",
+        "エレノア・ビショップ",
+        "ジャック・デュケイン",
+        "マヤ・ロペス"
+      ],
+      "positioning": "クリスマス前のニューヨークで、クリントが弓の達人ケイトと事件に挑む。次世代のヒーロー、ケイトの始まり。",
+      "prerequisites": [
+        "avengers-endgame",
+        "black-widow"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "spider-man-no-way-home",
+      "titleJa": "スパイダーマン：ノー・ウェイ・ホーム",
+      "titleOriginal": "Spider-Man: No Way Home",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2021-12-17",
+      "releaseDateJp": "2022-01-07",
+      "runtimeMinutes": 148,
+      "episodes": null,
+      "group": "phase4",
+      "timeline": {
+        "order": 480,
+        "label": "2024年",
+        "note": null
+      },
+      "characters": [
+        "スパイダーマン",
+        "MJ",
+        "ネッド",
+        "ドクター・ストレンジ",
+        "ドクター・オクトパス"
+      ],
+      "positioning": "窮地のピーターがドクター・ストレンジに助けを求め、マルチバースの扉が開く。ホーム3部作の3作目。",
+      "prerequisites": [
+        "spider-man-homecoming",
+        "spider-man-far-from-home",
+        "doctor-strange"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "moon-knight-s1",
+      "titleJa": "ムーンナイト シーズン1",
+      "titleOriginal": "Moon Knight Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2022-03-30",
+      "releaseDateJp": "2022-03-30",
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "phase4",
+      "timeline": {
+        "order": 510,
+        "label": "2025年",
+        "note": null
+      },
+      "characters": [
+        "スティーヴン・グラント",
+        "マーク・スペクター",
+        "アーサー・ハロウ",
+        "レイラ",
+        "コンス"
+      ],
+      "positioning": "夢と現実の区別に悩むスティーヴンが、エジプトの神々をめぐる戦いに巻き込まれる。新ヒーローの始まり。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "doctor-strange-in-the-multiverse-of-madness",
+      "titleJa": "ドクター・ストレンジ／マルチバース・オブ・マッドネス",
+      "titleOriginal": "Doctor Strange in the Multiverse of Madness",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2022-05-06",
+      "releaseDateJp": "2022-05-04",
+      "runtimeMinutes": 126,
+      "episodes": null,
+      "group": "phase4",
+      "timeline": {
+        "order": 490,
+        "label": "2024年",
+        "note": null
+      },
+      "characters": [
+        "ドクター・ストレンジ",
+        "ワンダ・マキシモフ",
+        "ウォン",
+        "アメリカ・チャベス",
+        "クリスティーン・パーマー",
+        "モルド"
+      ],
+      "positioning": "ストレンジが無数の並行世界をめぐり、新たな脅威に挑む。マルチバースの物語を大きく広げる一作。",
+      "prerequisites": [
+        "doctor-strange",
+        "avengers-endgame",
+        "wandavision-s1",
+        "spider-man-no-way-home"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "ms-marvel-s1",
+      "titleJa": "ミズ・マーベル シーズン1",
+      "titleOriginal": "Ms. Marvel Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2022-06-08",
+      "releaseDateJp": "2022-06-08",
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "phase4",
+      "timeline": {
+        "order": 550,
+        "label": "2025年",
+        "note": null
+      },
+      "characters": [
+        "ミズ・マーベル",
+        "ブルーノ・カレッリ",
+        "ナキア・バハディール",
+        "ムニーバ"
+      ],
+      "positioning": "ヒーローに憧れる高校生カマラが不思議な力に目覚める。ミズ・マーベル誕生の物語で『マーベルズ』につながる。",
+      "prerequisites": [
+        "captain-marvel",
+        "avengers-endgame"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "thor-love-and-thunder",
+      "titleJa": "ソー：ラブ＆サンダー",
+      "titleOriginal": "Thor: Love and Thunder",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2022-07-08",
+      "releaseDateJp": "2022-07-08",
+      "runtimeMinutes": 119,
+      "episodes": null,
+      "group": "phase4",
+      "timeline": {
+        "order": 560,
+        "label": "2025年",
+        "note": null
+      },
+      "characters": [
+        "ソー",
+        "ジェーン・フォスター",
+        "ゴア",
+        "ヴァルキリー",
+        "コーグ",
+        "ゼウス"
+      ],
+      "positioning": "ソーの第4作。神々を狙うゴアに仲間と立ち向かうなか、元恋人ジェーンが新たなマイティ・ソーとして現れる。",
+      "prerequisites": [
+        "thor-ragnarok",
+        "avengers-endgame"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "i-am-groot-s1",
+      "titleJa": "アイ・アム・グルート シーズン1",
+      "titleOriginal": "I Am Groot Season 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2022-08-10",
+      "releaseDateJp": "2022-08-10",
+      "runtimeMinutes": null,
+      "episodes": 5,
+      "group": "phase4",
+      "timeline": {
+        "order": 140,
+        "label": "2014年",
+        "note": null
+      },
+      "characters": [
+        "グルート"
+      ],
+      "positioning": "グルートのいたずらと冒険を描く短編アニメ。本筋から少し離れて楽しめる番外編。",
+      "prerequisites": [
+        "guardians-of-the-galaxy"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "she-hulk-attorney-at-law-s1",
+      "titleJa": "シー・ハルク：ザ・アトーニー シーズン1",
+      "titleOriginal": "She-Hulk: Attorney at Law Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2022-08-18",
+      "releaseDateJp": "2022-08-18",
+      "runtimeMinutes": null,
+      "episodes": 9,
+      "group": "phase4",
+      "timeline": {
+        "order": 540,
+        "label": "2025年",
+        "note": null
+      },
+      "characters": [
+        "ジェニファー・ウォルターズ",
+        "ハルク",
+        "ウォン",
+        "エミル・ブロンスキー",
+        "タイタニア"
+      ],
+      "positioning": "超人がらみの訴訟を扱う弁護士ジェンが、緑の巨体の力とともに奮闘する法廷コメディ。ハルクのいとこが主役の、新ヒーローの始まり。",
+      "prerequisites": [
+        "incredible-hulk",
+        "avengers-endgame"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "werewolf-by-night",
+      "titleJa": "ウェアウルフ・バイ・ナイト",
+      "titleOriginal": "Werewolf by Night",
+      "type": "special",
+      "season": null,
+      "releaseDate": "2022-10-07",
+      "releaseDateJp": "2022-10-07",
+      "runtimeMinutes": 53,
+      "episodes": null,
+      "group": "phase4",
+      "timeline": {
+        "order": 580,
+        "label": "2025年ごろ",
+        "note": "作中で年代が明示されないため推定。"
+      },
+      "characters": [
+        "ジャック・ラッセル",
+        "エルサ・ブラッドストーン",
+        "ヴェルーサ・ブラッドストーン"
+      ],
+      "positioning": "強力な遺品の後継者を決める夜に、モンスターハンターたちが集う。MCUの怪奇な一面を描く特別編。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "black-panther-wakanda-forever",
+      "titleJa": "ブラックパンサー／ワカンダ・フォーエバー",
+      "titleOriginal": "Black Panther: Wakanda Forever",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2022-11-11",
+      "releaseDateJp": "2022-11-11",
+      "runtimeMinutes": 161,
+      "episodes": null,
+      "group": "phase4",
+      "timeline": {
+        "order": 520,
+        "label": "2025年",
+        "note": null
+      },
+      "characters": [
+        "シュリ",
+        "ラモンダ",
+        "オコエ",
+        "ナキア",
+        "ネイモア",
+        "リリ・ウィリアムズ"
+      ],
+      "positioning": "海底の王国タロカンの脅威にワカンダが立ち向かう。リリ登場で『アイアンハート』につながる。",
+      "prerequisites": [
+        "black-panther",
+        "avengers-endgame"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "guardians-of-the-galaxy-holiday-special",
+      "titleJa": "ガーディアンズ・オブ・ギャラクシー ホリデー・スペシャル",
+      "titleOriginal": "The Guardians of the Galaxy Holiday Special",
+      "type": "special",
+      "season": null,
+      "releaseDate": "2022-11-25",
+      "releaseDateJp": "2022-11-25",
+      "runtimeMinutes": 42,
+      "episodes": null,
+      "group": "phase4",
+      "timeline": {
+        "order": 590,
+        "label": "2025年",
+        "note": null
+      },
+      "characters": [
+        "スター・ロード",
+        "マンティス",
+        "ドラックス",
+        "ロケット",
+        "グルート"
+      ],
+      "positioning": "スター・ロードに忘れられないクリスマスを贈ろうと、仲間が地球へ向かう。『VOLUME 3』の前に観たい特別編。",
+      "prerequisites": [
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-endgame"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "ant-man-and-the-wasp-quantumania",
+      "titleJa": "アントマン＆ワスプ：クアントマニア",
+      "titleOriginal": "Ant-Man and the Wasp: Quantumania",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2023-02-17",
+      "releaseDateJp": "2023-02-17",
+      "runtimeMinutes": 124,
+      "episodes": null,
+      "group": "phase5",
+      "timeline": {
+        "order": 600,
+        "label": "2026年",
+        "note": null
+      },
+      "characters": [
+        "アントマン",
+        "ワスプ",
+        "キャシー・ラング",
+        "ハンク・ピム",
+        "ジャネット・ヴァン・ダイン",
+        "カーン"
+      ],
+      "positioning": "フェーズ5の第1作。量子世界に引き込まれた一家の前にカーンが現れ、新たな大きな脅威が示される。",
+      "prerequisites": [
+        "ant-man",
+        "ant-man-and-the-wasp",
+        "avengers-endgame",
+        "loki-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "guardians-of-the-galaxy-vol-3",
+      "titleJa": "ガーディアンズ・オブ・ギャラクシー：VOLUME 3",
+      "titleOriginal": "Guardians of the Galaxy Vol. 3",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2023-05-05",
+      "releaseDateJp": "2023-05-03",
+      "runtimeMinutes": 150,
+      "episodes": null,
+      "group": "phase5",
+      "timeline": {
+        "order": 610,
+        "label": "2026年ごろ",
+        "note": null
+      },
+      "characters": [
+        "スター・ロード",
+        "ロケット",
+        "ガモーラ",
+        "ネビュラ",
+        "ドラックス",
+        "マンティス"
+      ],
+      "positioning": "シリーズ第3作。仲間を守る任務に挑むなかで、ロケットの過去にも光が当たる。チームの物語の節目。",
+      "prerequisites": [
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-endgame",
+        "guardians-of-the-galaxy-holiday-special"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "secret-invasion-s1",
+      "titleJa": "シークレット・インベージョン シーズン1",
+      "titleOriginal": "Secret Invasion Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2023-06-21",
+      "releaseDateJp": "2023-06-21",
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "phase5",
+      "timeline": {
+        "order": 620,
+        "label": "2026年ごろ",
+        "note": null
+      },
+      "characters": [
+        "ニック・フューリー",
+        "タロス",
+        "グラヴィク",
+        "マリア・ヒル"
+      ],
+      "positioning": "姿を変えるスクラル人の地球侵略計画に、フューリーが挑むスパイ劇。『キャプテン・マーベル』から続くフューリーの物語。",
+      "prerequisites": [
+        "captain-marvel",
+        "spider-man-far-from-home"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "i-am-groot-s2",
+      "titleJa": "アイ・アム・グルート シーズン2",
+      "titleOriginal": "I Am Groot Season 2",
+      "type": "animated_series",
+      "season": 2,
+      "releaseDate": "2023-09-06",
+      "releaseDateJp": "2023-09-06",
+      "runtimeMinutes": null,
+      "episodes": 5,
+      "group": "phase5",
+      "timeline": {
+        "order": 150,
+        "label": "2014年",
+        "note": null
+      },
+      "characters": [
+        "グルート"
+      ],
+      "positioning": "グルートの冒険を描く短編集の第2弾。本編の合間に気軽に観られる。",
+      "prerequisites": [
+        "i-am-groot-s1",
+        "guardians-of-the-galaxy-vol-2"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "loki-s2",
+      "titleJa": "ロキ シーズン2",
+      "titleOriginal": "Loki Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2023-10-05",
+      "releaseDateJp": "2023-10-06",
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "phase5",
+      "timeline": {
+        "order": 640,
+        "label": "時間の外",
+        "note": "時間の流れから外れたTVAが主な舞台。"
+      },
+      "characters": [
+        "ロキ",
+        "メビウス",
+        "シルヴィ",
+        "ウロボロス"
+      ],
+      "positioning": "シーズン1の直後から始まり、時間変異取締局（TVA）の危機にロキが向き合う。マルチバース展開の鍵。",
+      "prerequisites": [
+        "loki-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "the-marvels",
+      "titleJa": "マーベルズ",
+      "titleOriginal": "The Marvels",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2023-11-10",
+      "releaseDateJp": "2023-11-10",
+      "runtimeMinutes": 105,
+      "episodes": null,
+      "group": "phase5",
+      "timeline": {
+        "order": 630,
+        "label": "2026年",
+        "note": null
+      },
+      "characters": [
+        "キャプテン・マーベル",
+        "モニカ・ランボー",
+        "ミズ・マーベル",
+        "ニック・フューリー",
+        "ダー・ベン"
+      ],
+      "positioning": "力を使うと居場所が入れ替わる3人がチームを組む。『キャプテン・マーベル』とドラマ2作が合流する。",
+      "prerequisites": [
+        "captain-marvel",
+        "wandavision-s1",
+        "ms-marvel-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "what-if-s2",
+      "titleJa": "ホワット・イフ...？ シーズン2",
+      "titleOriginal": "What If...? Season 2",
+      "type": "animated_series",
+      "season": 2,
+      "releaseDate": "2023-12-22",
+      "releaseDateJp": "2023-12-22",
+      "runtimeMinutes": null,
+      "episodes": 9,
+      "group": "phase5",
+      "timeline": {
+        "order": 650,
+        "label": "別の時間軸",
+        "note": "本編とは別の世界の「もしも」を描く。"
+      },
+      "characters": [
+        "ウォッチャー",
+        "キャプテン・カーター",
+        "ネビュラ",
+        "ヘラ"
+      ],
+      "positioning": "おなじみの人物の「もしも」を描くアニメの第2弾。観測者ウォッチャーがマルチバースを案内する。",
+      "prerequisites": [
+        "what-if-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "echo-s1",
+      "titleJa": "エコー シーズン1",
+      "titleOriginal": "Echo Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2024-01-09",
+      "releaseDateJp": "2024-01-10",
+      "runtimeMinutes": null,
+      "episodes": 5,
+      "group": "phase5",
+      "timeline": {
+        "order": 530,
+        "label": "2025年",
+        "note": null
+      },
+      "characters": [
+        "マヤ・ロペス",
+        "ウィルソン・フィスク",
+        "ヘンリー"
+      ],
+      "positioning": "『ホークアイ』で登場したマヤが主人公。故郷で自分のルーツと向き合いながら、追っ手に立ち向かう。",
+      "prerequisites": [
+        "hawkeye-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "x-men-97-s1",
+      "titleJa": "X-Men '97 シーズン1",
+      "titleOriginal": "X-Men '97 Season 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2024-03-20",
+      "releaseDateJp": "2024-03-20",
+      "runtimeMinutes": null,
+      "episodes": 10,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "サイクロップス",
+        "ジーン・グレイ",
+        "ウルヴァリン",
+        "ストーム",
+        "ローグ",
+        "マグニートー"
+      ],
+      "positioning": "1990年代を舞台に、人類を守ってきたX-MENの新たな戦いが始まるアニメシリーズ。",
+      "prerequisites": [],
+      "canon": "non_canon",
+      "relatedNote": "1990年代のアニメ版『X-MEN』の続編で、MCU本編とは別の時間軸の作品。"
+    },
+    {
+      "id": "deadpool-and-wolverine",
+      "titleJa": "デッドプール＆ウルヴァリン",
+      "titleOriginal": "Deadpool & Wolverine",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2024-07-26",
+      "releaseDateJp": "2024-07-24",
+      "runtimeMinutes": 128,
+      "episodes": null,
+      "group": "phase5",
+      "timeline": {
+        "order": 660,
+        "label": "2024年",
+        "note": "主な舞台は本編とは別の時間軸。"
+      },
+      "characters": [
+        "デッドプール",
+        "ウルヴァリン",
+        "カサンドラ・ノヴァ",
+        "ミスター・パラドックス"
+      ],
+      "positioning": "デッドプールがMCUに合流する一作。TVAに呼び出され、ウルヴァリンと組んで世界の危機に挑む。",
+      "prerequisites": [
+        "loki-s1",
+        "loki-s2"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "agatha-all-along-s1",
+      "titleJa": "アガサ・オール・アロング シーズン1",
+      "titleOriginal": "Agatha All Along Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2024-09-18",
+      "releaseDateJp": "2024-09-19",
+      "runtimeMinutes": null,
+      "episodes": 9,
+      "group": "phase5",
+      "timeline": {
+        "order": 670,
+        "label": "2026年",
+        "note": null
+      },
+      "characters": [
+        "アガサ・ハークネス",
+        "ティーン",
+        "リオ・ヴィダル",
+        "ジェニファー・ケール",
+        "リリア・コルデルー"
+      ],
+      "positioning": "『ワンダヴィジョン』のスピンオフ。アガサが魔女団を組み、試練が待つ「魔女の道」に挑む。",
+      "prerequisites": [
+        "wandavision-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "what-if-s3",
+      "titleJa": "ホワット・イフ...？ シーズン3",
+      "titleOriginal": "What If...? Season 3",
+      "type": "animated_series",
+      "season": 3,
+      "releaseDate": "2024-12-22",
+      "releaseDateJp": "2024-12-22",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": "phase5",
+      "timeline": {
+        "order": 680,
+        "label": "別の時間軸",
+        "note": "本編とは別の世界の「もしも」を描く。"
+      },
+      "characters": [
+        "ウォッチャー",
+        "キャプテン・カーター",
+        "ストーム"
+      ],
+      "positioning": "マルチバースの「もしも」を描くアニメの最終シーズン。ウォッチャーの案内で新たな物語が展開する。",
+      "prerequisites": [
+        "what-if-s1",
+        "what-if-s2"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "your-friendly-neighborhood-spider-man-s1",
+      "titleJa": "スパイダーマン：フレンドリー・ネイバーフッド シーズン1",
+      "titleOriginal": "Your Friendly Neighborhood Spider-Man Season 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2025-01-29",
+      "releaseDateJp": "2025-01-29",
+      "runtimeMinutes": null,
+      "episodes": 10,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "スパイダーマン",
+        "ノーマン・オズボーン",
+        "ニコ・ミノル",
+        "ハリー・オズボーン",
+        "メイ・パーカー"
+      ],
+      "positioning": "高校生のピーターがスパイダーマンへの道を歩み始める、新たなアニメシリーズの第1作。",
+      "prerequisites": [],
+      "canon": "non_canon",
+      "relatedNote": "MCU本編とは別の世界を舞台にした、独立したスパイダーマンの物語。"
+    },
+    {
+      "id": "captain-america-brave-new-world",
+      "titleJa": "キャプテン・アメリカ：ブレイブ・ニュー・ワールド",
+      "titleOriginal": "Captain America: Brave New World",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2025-02-14",
+      "releaseDateJp": "2025-02-14",
+      "runtimeMinutes": 118,
+      "episodes": null,
+      "group": "phase5",
+      "timeline": {
+        "order": 700,
+        "label": "2026〜2027年",
+        "note": null
+      },
+      "characters": [
+        "サム・ウィルソン",
+        "サディアス・ロス",
+        "ホアキン・トレス",
+        "イザイア・ブラッドリー"
+      ],
+      "positioning": "サムが主役の新生キャプテン・アメリカ第1作。国際的な事件の裏にある陰謀を追う。",
+      "prerequisites": [
+        "falcon-and-the-winter-soldier-s1",
+        "incredible-hulk",
+        "eternals"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "daredevil-born-again-s1",
+      "titleJa": "デアデビル：ボーン・アゲイン シーズン1",
+      "titleOriginal": "Daredevil: Born Again Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2025-03-04",
+      "releaseDateJp": "2025-03-05",
+      "runtimeMinutes": null,
+      "episodes": 9,
+      "group": "phase5",
+      "timeline": {
+        "order": 690,
+        "label": "2026〜2027年",
+        "note": null
+      },
+      "characters": [
+        "デアデビル",
+        "ウィルソン・フィスク",
+        "カレン・ペイジ",
+        "パニッシャー"
+      ],
+      "positioning": "旧ドラマ版の流れをくむ新シリーズの始まり。弁護士マットと、政界に進むフィスクが再びぶつかる。",
+      "prerequisites": [
+        "daredevil-s1",
+        "daredevil-s3",
+        "hawkeye-s1",
+        "echo-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "thunderbolts",
+      "titleJa": "サンダーボルツ*",
+      "titleOriginal": "Thunderbolts*",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2025-05-02",
+      "releaseDateJp": "2025-05-02",
+      "runtimeMinutes": 127,
+      "episodes": null,
+      "group": "phase5",
+      "timeline": {
+        "order": 710,
+        "label": "2027年",
+        "note": null
+      },
+      "characters": [
+        "エレーナ・ベロワ",
+        "ウィンター・ソルジャー",
+        "レッド・ガーディアン",
+        "ジョン・ウォーカー",
+        "ゴースト",
+        "ボブ"
+      ],
+      "positioning": "これまでの作品に登場した訳ありの面々がチームになる一作。『ドゥームズデイ』へつながる。",
+      "prerequisites": [
+        "black-widow",
+        "falcon-and-the-winter-soldier-s1",
+        "ant-man-and-the-wasp"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "ironheart-s1",
+      "titleJa": "アイアンハート シーズン1",
+      "titleOriginal": "Ironheart Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2025-06-24",
+      "releaseDateJp": "2025-06-25",
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "phase5",
+      "timeline": {
+        "order": 570,
+        "label": "2025年",
+        "note": null
+      },
+      "characters": [
+        "リリ・ウィリアムズ",
+        "パーカー・ロビンズ",
+        "N.A.T.A.L.I.E."
+      ],
+      "positioning": "天才発明家リリが主人公。地元シカゴでアーマー作りに打ち込むうち、魔法を使う男と関わっていく。",
+      "prerequisites": [
+        "black-panther-wakanda-forever"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "fantastic-four-first-steps",
+      "titleJa": "ファンタスティック４：ファースト・ステップ",
+      "titleOriginal": "The Fantastic Four: First Steps",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2025-07-25",
+      "releaseDateJp": "2025-07-25",
+      "runtimeMinutes": 114,
+      "episodes": null,
+      "group": "phase6",
+      "timeline": {
+        "order": 720,
+        "label": "1964年",
+        "note": "本編とは別の地球が舞台。"
+      },
+      "characters": [
+        "リード・リチャーズ",
+        "スー・ストーム",
+        "ジョニー・ストーム",
+        "ベン・グリム",
+        "ギャラクタス",
+        "シルバーサーファー"
+      ],
+      "positioning": "フェーズ6の映画第1作。別の地球で活躍する4人が脅威に挑む。『ドゥームズデイ』の前に観たい。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "eyes-of-wakanda-s1",
+      "titleJa": "アイズ・オブ・ワカンダ シーズン1",
+      "titleOriginal": "Eyes of Wakanda Season 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2025-08-01",
+      "releaseDateJp": "2025-08-01",
+      "runtimeMinutes": null,
+      "episodes": 4,
+      "group": "phase6",
+      "timeline": {
+        "order": 10,
+        "label": "紀元前1260年〜1896年",
+        "note": "話ごとに時代が変わる。"
+      },
+      "characters": [
+        "ノニ",
+        "ライオン",
+        "ブカイ"
+      ],
+      "positioning": "ワカンダの戦士が、失われたヴィブラニウムの遺物を追って歴史を巡るアニメ。『ブラックパンサー』の世界を広げる。",
+      "prerequisites": [
+        "black-panther"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "marvel-zombies-s1",
+      "titleJa": "マーベル・ゾンビーズ シーズン1",
+      "titleOriginal": "Marvel Zombies Season 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2025-09-24",
+      "releaseDateJp": "2025-09-24",
+      "runtimeMinutes": null,
+      "episodes": 4,
+      "group": "phase6",
+      "timeline": {
+        "order": 420,
+        "label": "別の時間軸",
+        "note": "ゾンビが広がった別の時間軸の話。"
+      },
+      "characters": [
+        "ミズ・マーベル",
+        "リリ・ウィリアムズ",
+        "ケイト・ビショップ",
+        "エレーナ・ベロワ"
+      ],
+      "positioning": "『ホワット・イフ...？』のゾンビ世界を広げるアニメ。生き残った者たちが事態を終わらせる鍵を追う。",
+      "prerequisites": [
+        "what-if-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "wonder-man-s1",
+      "titleJa": "ワンダーマン シーズン1",
+      "titleOriginal": "Wonder Man Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2026-01-27",
+      "releaseDateJp": "2026-01-28",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": "phase6",
+      "timeline": {
+        "order": 730,
+        "label": "2025〜2027年",
+        "note": null
+      },
+      "characters": [
+        "サイモン・ウィリアムズ",
+        "トレヴァー・スラッタリー",
+        "フォン・コヴァク"
+      ],
+      "positioning": "俳優志望のサイモンが映画の主役を狙う、ハリウッドが舞台のドラマ。単独でも観やすい。",
+      "prerequisites": [
+        "iron-man-3",
+        "shang-chi-and-the-legend-of-the-ten-rings"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "daredevil-born-again-s2",
+      "titleJa": "デアデビル：ボーン・アゲイン シーズン2",
+      "titleOriginal": "Daredevil: Born Again Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2026-03-24",
+      "releaseDateJp": "2026-03-25",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": "phase6",
+      "timeline": {
+        "order": 740,
+        "label": "2027年",
+        "note": null
+      },
+      "characters": [
+        "デアデビル",
+        "ウィルソン・フィスク",
+        "カレン・ペイジ",
+        "ジェシカ・ジョーンズ",
+        "ブルズアイ"
+      ],
+      "positioning": "前シーズンの続き。市長フィスクが支配を強めるニューヨークで、マットが反撃に出る。",
+      "prerequisites": [
+        "daredevil-born-again-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "punisher-one-last-kill",
+      "titleJa": "パニッシャー：ワン・ラスト・キル",
+      "titleOriginal": "The Punisher: One Last Kill",
+      "type": "special",
+      "season": null,
+      "releaseDate": "2026-05-12",
+      "releaseDateJp": "2026-05-13",
+      "runtimeMinutes": 50,
+      "episodes": null,
+      "group": "phase6",
+      "timeline": {
+        "order": 750,
+        "label": "2027年",
+        "note": "『デアデビル：ボーン・アゲイン』シーズン2と同じ時期。"
+      },
+      "characters": [
+        "パニッシャー",
+        "カーティス・ホイル",
+        "マ・ヌッチ"
+      ],
+      "positioning": "フランクが主役の単発特別編。復讐の先を探す彼が、再び戦いに引き戻される。",
+      "prerequisites": [
+        "punisher-s2",
+        "daredevil-born-again-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "x-men-97-s2",
+      "titleJa": "X-Men '97 シーズン2",
+      "titleOriginal": "X-Men '97 Season 2",
+      "type": "animated_series",
+      "season": 2,
+      "releaseDate": "2026-07-01",
+      "releaseDateJp": "2026-07-01",
+      "runtimeMinutes": null,
+      "episodes": 9,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "サイクロップス",
+        "ジーン・グレイ",
+        "ウルヴァリン",
+        "ストーム",
+        "ローグ",
+        "アポカリプス"
+      ],
+      "positioning": "『X-Men '97』の第2シーズン。アポカリプスの脅威を軸に、X-MENの物語が続く。",
+      "prerequisites": [
+        "x-men-97-s1"
+      ],
+      "canon": "non_canon",
+      "relatedNote": "1990年代のアニメ版『X-MEN』の続編で、MCU本編とは別の時間軸の作品。"
+    },
+    {
+      "id": "spider-man-brand-new-day",
+      "titleJa": "スパイダーマン：ブランド・ニュー・デイ",
+      "titleOriginal": "Spider-Man: Brand New Day",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2026-07-31",
+      "releaseDateJp": "2026-07-31",
+      "runtimeMinutes": 145,
+      "episodes": null,
+      "group": "phase6",
+      "timeline": {
+        "order": 770,
+        "label": "2028年",
+        "note": null
+      },
+      "characters": [
+        "スパイダーマン",
+        "MJ",
+        "ネッド",
+        "パニッシャー",
+        "ハルク"
+      ],
+      "positioning": "トム・ホランド版の第4作で新章の始まり。街を守り続けるピーターに、体の異変と新たな脅威が迫る。",
+      "prerequisites": [
+        "spider-man-homecoming",
+        "spider-man-far-from-home",
+        "spider-man-no-way-home"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "visionquest-s1",
+      "titleJa": "ヴィジョンクエスト シーズン1",
+      "titleOriginal": "VisionQuest Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2026-10-13",
+      "releaseDateJp": "2026-10-14",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": "phase6",
+      "timeline": {
+        "order": 760,
+        "label": "2028年",
+        "note": null
+      },
+      "characters": [
+        "ヴィジョン",
+        "ウルトロン"
+      ],
+      "positioning": "『ワンダヴィジョン』から続くヴィジョンの物語。追われる身となり、自分が何者かを探る。",
+      "prerequisites": [
+        "avengers-age-of-ultron",
+        "wandavision-s1",
+        "agatha-all-along-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "avengers-doomsday",
+      "titleJa": "アベンジャーズ／ドゥームズデイ",
+      "titleOriginal": "Avengers: Doomsday",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2026-12-18",
+      "releaseDateJp": "2026-12-18",
+      "runtimeMinutes": 150,
+      "episodes": null,
+      "group": "phase6",
+      "timeline": {
+        "order": 780,
+        "label": "2028年",
+        "note": null
+      },
+      "characters": [
+        "ドクター・ドゥーム",
+        "ソー",
+        "スティーブ・ロジャース",
+        "サム・ウィルソン",
+        "リード・リチャーズ",
+        "プロフェッサーX"
+      ],
+      "positioning": "アベンジャーズの映画第5作。強敵ドクター・ドゥームを前に、複数のチームのヒーローが集まる。",
+      "prerequisites": [
+        "avengers-endgame",
+        "captain-america-brave-new-world",
+        "thunderbolts",
+        "fantastic-four-first-steps",
+        "loki-s2"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    }
+  ],
+  "defaults": {
+    "watched": [
+      "iron-man",
+      "deadpool-and-wolverine"
+    ],
+    "routes": [
+      {
+        "id": "doomsday-prep",
+        "name": "Doomsday予習",
+        "items": [
+          {
+            "workId": "captain-america-the-first-avenger"
+          },
+          {
+            "workId": "avengers"
+          },
+          {
+            "workId": "captain-america-civil-war"
+          },
+          {
+            "workId": "avengers-infinity-war"
+          },
+          {
+            "workId": "avengers-endgame",
+            "note": "Encore版で観る"
+          },
+          {
+            "workId": "loki-s1"
+          },
+          {
+            "workId": "loki-s2"
+          },
+          {
+            "workId": "thunderbolts",
+            "optional": true
+          },
+          {
+            "workId": "fantastic-four-first-steps"
+          }
+        ]
+      }
+    ]
+  }
+}
