@@ -30,6 +30,13 @@ describe('整合検査', () => {
     expect(checkSeries([{ file: 'a.json', data: broken }]).series).toEqual([]);
   });
 
+  it('1つのルートに同じ作品が2回ある', () => {
+    const data = structuredClone(valid);
+    const items = data.defaults.routes[0]!.items;
+    items.push(items[0]!);
+    expect(paths(data)).toEqual([`defaults.routes[0].items[${items.length - 1}].workId`]);
+  });
+
   it('グループ・親・ルートの id の重複', () => {
     const data = structuredClone(valid);
     data.groups.push(data.groups[0]!);

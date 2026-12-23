@@ -1,7 +1,9 @@
-import { useEffect, useRef, useState, type ChangeEvent, type ReactNode } from 'react';
+import { useRef, useState, type ChangeEvent, type ReactNode } from 'react';
 import { exportFile, readImport, summarizeImport } from '../lib/transfer';
 import type { ReplaceResult, TrackerStore } from '../lib/store';
 import type { SavedState, Series } from '../schema';
+import { BUTTON, DANGER, PRIMARY } from './buttonStyles';
+import { Confirm } from './Confirm';
 import { Sheet } from './Sheet';
 
 type Props = {
@@ -13,10 +15,6 @@ type Props = {
   notice: ReactNode;
   onClose: () => void;
 };
-
-const BUTTON = 'min-h-12 rounded-xl border-2 border-control px-4 font-bold';
-const PRIMARY = 'min-h-12 rounded-xl border-2 border-accent bg-accent px-4 font-bold text-accent-ink';
-const DANGER = 'min-h-12 rounded-xl border-2 border-special px-4 font-bold text-special';
 
 function download(file: { name: string; text: string }) {
   const url = URL.createObjectURL(new Blob([file.text], { type: 'application/json' }));
@@ -44,20 +42,6 @@ const change = ({ now, next }: { now: number; next: number }) => (
     <strong className="text-ink">{next}件</strong>
   </>
 );
-
-/** 確認の枠を開いたら、その見出しを読めるようにする */
-function Confirm({ title, children }: { title: string; children: ReactNode }) {
-  const ref = useRef<HTMLHeadingElement>(null);
-  useEffect(() => ref.current?.focus(), []);
-  return (
-    <div className="mt-3 rounded-xl border-2 border-control p-3">
-      <h4 ref={ref} tabIndex={-1} className="font-bold outline-none">
-        {title}
-      </h4>
-      {children}
-    </div>
-  );
-}
 
 export function SettingsSheet({ series, state, store, getToday, notice, onClose }: Props) {
   const [incoming, setIncoming] = useState<{ name: string; state: SavedState } | null>(null);

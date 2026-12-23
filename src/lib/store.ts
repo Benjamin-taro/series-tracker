@@ -1,5 +1,18 @@
 import { STORAGE_KEY, type SavedState, type Series, type WatchedEntry } from '../schema';
-import { createInitialState, entryOf, seedState, setWatched } from './state';
+import {
+  addRouteItem,
+  createRoute,
+  deleteRoute,
+  moveRouteItem,
+  removeRouteItem,
+  renameRoute,
+  routeIdSeed,
+  setItemNote,
+  setItemOptional,
+  uniqueRouteId,
+  type Direction,
+} from './routes';
+import { createInitialState, entryOf, routesOf, seedState, setWatched } from './state';
 import { sameEntry } from './undo';
 import { backUp, parseSavedState, type ParseFailure, type StorageLike } from './storage';
 
@@ -32,6 +45,8 @@ type Options = {
   storage: StorageLike | null;
   series: readonly Series[];
   getToday: () => string;
+  /** ルートの id を作る乱数 */
+  random?: () => number;
 };
 
 /**
@@ -39,7 +54,12 @@ type Options = {
  * 別のタブの変更を古い状態で上書きしない。
  * 作るだけでは何も書き込まない（StrictMode で2回作られてもよい）。書き込みは start() から。
  */
-export function createTrackerStore({ storage, series, getToday }: Options) {
+export function createTrackerStore({
+  storage,
+  series,
+  getToday,
+  random = Math.random,
+}: Options) {
   /** 最後に読み書きできた内容 */
   let base = createInitialState(series);
   /** まだ書き込めていない変更 */
@@ -194,6 +214,52 @@ export function createTrackerStore({ storage, series, getToday }: Options) {
 
     setHideSpoilers(hideSpoilers: boolean) {
       apply((state) => ({ ...state, settings: { ...state.settings, hideSpoilers } }));
+    },
+
+    // ここからルートの編集。どれも操作として適用するので、別のタブの編集は消えない
+
+    /** @returns 作ったルートの id。名前が空なら作らず null */
+    createRoute(seriesId: string, name: string): string | null {
+      if (name.trim() === '') return null;
+      const seed = routeIdSeed(random);
+      let id = seed;
+      apply((state) => {
+        id = uniqueRouteId(
+          seed,
+          routesOf(state, seriesId).map((r) => r.id),
+        );
+        return createRoute(state, seriesId, id, name);
+      });
+      return id;
+    },
+
+    renameRoute(seriesId: string, routeId: string, name: string) {
+      apply((state) => renameRoute(state, seriesId, routeId, name));
+    },
+
+    deleteRoute(seriesId: string, routeId: string) {
+      apply((state) => deleteRoute(state, seriesId, routeId));
+    },
+
+    addRouteItem(seriesId: string, routeId: string, workId: string) {
+      apply((state) => addRouteItem(state, seriesId, routeId, workId));
+    },
+
+    removeRouteItem(seriesId: string, routeId: string, workId: string) {
+      apply((state) => removeRouteItem(state, seriesId, routeId, workId));
+    },
+
+    moveRouteItem(seriesId: string, routeId: string, workId: string, direction: Direction) {
+      const works = series.find((s) => s.id === seriesId)?.works ?? [];
+      apply((state) => moveRouteItem(state, seriesId, routeId, workId, direction, works));
+    },
+
+    setRouteItemOptional(seriesId: string, routeId: string, workId: string, optional: boolean) {
+      apply((state) => setItemOptional(state, seriesId, routeId, workId, optional));
+    },
+
+    setRouteItemNote(seriesId: string, routeId: string, workId: string, note: string) {
+      apply((state) => setItemNote(state, seriesId, routeId, workId, note));
     },
 
     replace,

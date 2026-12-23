@@ -146,10 +146,13 @@ function checkContent(data: unknown, report: (path: string, message: string) => 
   collectIds(data.defaults.routes, 'defaults.routes', report);
   asArray(data.defaults.routes).forEach((route, i) => {
     if (!isObject(route)) return;
+    const seen = new Set<unknown>();
     asArray(route.items).forEach((item, j) => {
-      if (isObject(item)) {
-        checkRef(item.workId, workIds, `defaults.routes[${i}].items[${j}].workId`, '作品');
-      }
+      if (!isObject(item) || typeof item.workId !== 'string') return;
+      const at = `defaults.routes[${i}].items[${j}].workId`;
+      checkRef(item.workId, workIds, at, '作品');
+      if (seen.has(item.workId)) report(at, `作品 "${item.workId}" が2回ある`);
+      seen.add(item.workId);
     });
   });
 }

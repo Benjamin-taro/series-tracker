@@ -14,7 +14,13 @@ const IMPORT_ERROR = {
   'unknown-version':
     'このファイルは、このサイトが知らない新しい形式です。ページを再読み込みしてから、もう一度試してください。',
   unreadable: 'ファイルを開けませんでした。もう一度選んでください。',
+  'duplicate-route':
+    'このファイルは読み込めません。同じシリーズの中に、id が重なっているルートがあります。',
 };
+
+/** 重なっていると、どちらを編集するのかが決まらない */
+const hasDuplicateRouteId = (state: SavedState) =>
+  Object.values(state.routes).some((routes) => new Set(routes.map((r) => r.id)).size < routes.length);
 
 /** 選んだファイルを読んで検証する。File をそのまま渡せる */
 export async function readImport(file: { text(): Promise<string> }): Promise<ImportResult> {
@@ -25,7 +31,11 @@ export async function readImport(file: { text(): Promise<string> }): Promise<Imp
     return { ok: false, message: IMPORT_ERROR.unreadable };
   }
   const parsed = parseSavedState(text);
-  return parsed.ok ? parsed : { ok: false, message: IMPORT_ERROR[parsed.reason] };
+  if (!parsed.ok) return { ok: false, message: IMPORT_ERROR[parsed.reason] };
+  if (hasDuplicateRouteId(parsed.state)) {
+    return { ok: false, message: IMPORT_ERROR['duplicate-route'] };
+  }
+  return parsed;
 }
 
 export type SeriesSummary = {

@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { opensElsewhere } from '../lib/click';
 import { yearOf } from '../lib/date';
 import { formatHash } from '../lib/hashRoute';
@@ -24,9 +25,13 @@ type Props = RowContext & {
   work: Work;
   /** 本編と混ざって並ぶときに、関連作と非正史を見分ける */
   showCanon: boolean;
+  /** ルートでの順番 */
+  position?: number;
+  /** ルートの任意の印とメモ */
+  extra?: ReactNode;
 };
 
-export function WorkRow({ work, showCanon, ...context }: Props) {
+export function WorkRow({ work, showCanon, position, extra, ...context }: Props) {
   const watched = isWatched(context.watched, work.id);
   const concealed = isConcealed(context.watched, work.id, context.hideSpoilers);
 
@@ -58,6 +63,12 @@ export function WorkRow({ work, showCanon, ...context }: Props) {
         className="min-h-16 min-w-0 scroll-mt-16 scroll-mb-28 flex-1 py-2.5 pr-4 pl-1 hover:bg-surface"
       >
         <span className="block leading-snug font-bold [overflow-wrap:anywhere] [word-break:auto-phrase]">
+          {position !== undefined && (
+            <span className="mr-2 font-display text-lg tabular-nums">
+              {position}
+              <span className="sr-only">番目</span>
+            </span>
+          )}
           {work.titleJa}
         </span>
         <span className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] text-muted">
@@ -67,6 +78,7 @@ export function WorkRow({ work, showCanon, ...context }: Props) {
           {isUnreleased(work, context.today) && <Badge>公開前</Badge>}
           {showCanon && work.canon !== 'main' && <Badge>{CANON_LABEL[work.canon]}</Badge>}
         </span>
+        {extra}
       </a>
     </li>
   );

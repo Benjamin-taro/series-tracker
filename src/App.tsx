@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Header } from './components/Header';
 import { IssueList } from './components/IssueList';
-import { SeriesView } from './components/SeriesView';
+import { SeriesView, type ViewMode } from './components/SeriesView';
 import { SettingsSheet } from './components/SettingsSheet';
 import { ProblemNotice, RecoveryNotice } from './components/StorageNotice';
 import { useHashRoute } from './components/useHashRoute';
@@ -52,6 +52,8 @@ export default function App() {
     useHashRoute(series);
   const { state, problem, recovery, generation, store } = useTrackerState(series, getToday);
   const [sortKey, setSortKey] = useState<SortKey>('release');
+  // URL にも保存にも入れない。開き直すと一覧から始まる
+  const [viewMode, setViewMode] = useState<ViewMode>('list');
   useReturnFocus(route?.workId ?? null);
   useReturnFocusToSettings(settingsOpen);
   const today = useToday(getToday);
@@ -100,6 +102,9 @@ export default function App() {
           key={current.id}
           series={current}
           routes={routes}
+          store={store}
+          viewMode={viewMode}
+          onViewModeChange={setViewMode}
           sortKey={sortKey}
           onSortChange={setSortKey}
           row={row}

@@ -5,7 +5,9 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import type { Series, Work } from '../schema';
 import { sample } from '../test/sample';
+import { createTrackerStore } from '../lib/store';
 import { DetailSheet } from './DetailSheet';
+import { RouteView } from './RouteView';
 import { WorkList } from './WorkList';
 import type { RowContext } from './WorkRow';
 
@@ -103,5 +105,72 @@ describe('グループの見出し', () => {
       }),
     );
     expect(html).toContain(`1 / ${inGroup.length}`);
+  });
+});
+
+describe('ルートの表示', () => {
+  const store = createTrackerStore({ storage: null, series: [series], getToday: () => '' });
+  const view = (row: RowContext, shown = routes) =>
+    renderToStaticMarkup(
+      createElement(RouteView, {
+        series,
+        routes: shown,
+        selectedId: null,
+        onSelect: () => {},
+        store,
+        row,
+      }),
+    );
+
+  it('未視聴の情報は一覧と同じように伏せ、編集の部品は出さない', () => {
+    const html = view(context());
+    for (const text of SECRETS) expect(html).not.toContain(text);
+    for (const text of ['見本ルート', '見本メモ', '任意', '編集']) expect(html).toContain(text);
+    for (const text of ['外す', '上へ移動', '作品を追加', '新しいルートの名前']) {
+      expect(html).not.toContain(text);
+    }
+    expect(view(context({ watched }))).toContain('秘密の年代');
+  });
+
+  it('作品のないルートと、ルートのないシリーズ', () => {
+    expect(view(context(), [{ id: 'r', name: '空', items: [] }])).toContain('まだ作品がありません');
+    expect(view(context(), [])).toContain('まだルートがありません');
+  });
+});
+
+describe('ルートの表示の文字と欠けた作品', () => {
+  const store = createTrackerStore({ storage: null, series: [series], getToday: () => '' });
+  const html = renderToStaticMarkup(
+    createElement(RouteView, {
+      series,
+      routes: [
+        {
+          id: 'r',
+          name: '<img src=x>&"',
+          items: [
+            { workId: 'gone', note: '消えた作品のメモ' },
+            { workId: 'secret', note: '<script>1</script>' },
+          ],
+        },
+      ],
+      selectedId: 'ないルート',
+      onSelect: () => {},
+      store,
+      row: context(),
+    }),
+  );
+
+  it('名前とメモの HTML のような文字は、そのまま文字として出す', () => {
+    expect(html).not.toContain('<img');
+    expect(html).not.toContain('<script');
+    expect(html).toContain('&lt;img src=x&gt;');
+    expect(html).toContain('&lt;script&gt;');
+  });
+
+  it('データにない作品は飛ばし、番号と分母に入れない', () => {
+    expect(html).not.toContain('消えた作品のメモ');
+    expect(html).toContain('1<span class="sr-only">番目</span>');
+    expect(html).not.toContain('2<span class="sr-only">番目</span>');
+    expect(html).toContain('aria-valuetext="1件中0件"');
   });
 });

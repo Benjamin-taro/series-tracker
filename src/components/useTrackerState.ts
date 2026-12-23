@@ -17,7 +17,7 @@ function browserStorage() {
  */
 export function useTrackerState(series: readonly Series[], getToday: () => string) {
   const [store] = useState(() =>
-    createTrackerStore({ storage: browserStorage(), series, getToday }),
+    createTrackerStore({ storage: browserStorage(), series, getToday, random: Math.random }),
   );
   const snapshot = useSyncExternalStore(store.subscribe, store.getSnapshot);
 
