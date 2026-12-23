@@ -43,7 +43,7 @@ export function RecoveryNotice({
     <div role="alert" className="mb-2 rounded-xl border-2 border-special bg-surface px-3 py-2">
       <p className="text-sm [overflow-wrap:anywhere]">
         {cause}
-        {result}元のデータは、このブラウザの「{recovery.backupKey}」に残しています。
+        {result}元のデータは、このブラウザの「{recovery.backupKey}」に残しています。設定の「退避したデータ」から、ファイルに保存できます。
       </p>
       <button
         type="button"

@@ -1,5 +1,6 @@
-import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 'react';
+import { useEffect, useId, useRef, useState, type FormEvent, type KeyboardEvent } from 'react';
 import { neighborAfterRemoval } from '../lib/focus';
+import { countChars, limitName, ROUTE_NAME_MAX } from '../lib/routeName';
 import { addCandidates, routeEntries, type Direction, type RouteEntry } from '../lib/routes';
 import { yearOf } from '../lib/date';
 import type { TrackerStore } from '../lib/store';
@@ -8,6 +9,7 @@ import { BUTTON, DANGER } from './buttonStyles';
 import { Confirm } from './Confirm';
 import { TypeTag } from './TypeTag';
 import { isComposingKey, useDraft } from './useDraft';
+import { useNameLimit } from './useNameLimit';
 
 // 16px より小さいと、iOS が入力のたびに画面を拡大する
 const INPUT =
@@ -33,11 +35,36 @@ function useFocusLater() {
   };
 }
 
+/** 字数の表示。上限に達したことは読み上げにも伝える */
+function NameCount({ id, text }: { id: string; text: string }) {
+  const count = countChars(text);
+  return (
+    <p id={id} className="mt-1 flex flex-wrap justify-between gap-x-3 text-xs text-muted">
+      <span role="status" className="font-bold text-ink">
+        {count < ROUTE_NAME_MAX
+          ? ''
+          : count === ROUTE_NAME_MAX
+            ? `上限の${ROUTE_NAME_MAX}字です。`
+            : `${ROUTE_NAME_MAX}字を超えています。これ以上は増やせません。`}
+      </span>
+      <span className="shrink-0 tabular-nums">
+        {count} / {ROUTE_NAME_MAX}字
+      </span>
+    </p>
+  );
+}
+
 function NameField({ name, onSave }: { name: string; onSave: (name: string) => void }) {
   const [rejected, setRejected] = useState(false);
+  const countId = useId();
   const draft = useDraft(name, (text) => {
     setRejected(text.trim() === '');
-    onSave(text);
+    // 変換中のままページを離れた場合も、上限に収める
+    onSave(limitName(name, text).text);
+  });
+  const limit = useNameLimit(draft.text, (text) => {
+    setRejected(false);
+    draft.change(text);
   });
   const empty = draft.text.trim() === '';
 
@@ -49,15 +76,14 @@ function NameField({ name, onSave }: { name: string; onSave: (name: string) => v
           type="text"
           value={draft.text}
           aria-invalid={empty}
-          onChange={(event) => {
-            setRejected(false);
-            draft.change(event.currentTarget.value);
-          }}
+          aria-describedby={countId}
+          {...limit}
           onBlur={draft.flush}
           onKeyDown={blurOnEnter}
           className={`${INPUT} mt-1 font-bold`}
         />
       </label>
+      <NameCount id={countId} text={draft.text} />
       <p role="alert" className="text-sm font-bold text-special">
         {empty ? '名前は空にできません。' : rejected ? '名前は空にできないので、元に戻しました。' : ''}
       </p>
@@ -110,7 +136,7 @@ function EditorItem(props: ItemProps) {
         </span>
         {work.titleJa}
       </p>
-      <div className="mt-2 flex items-center gap-2">
+      <div className="mt-2 flex flex-wrap items-center gap-2">
         {moveButton('up', '上へ移動', '↑', position === 1)}
         {moveButton('down', '下へ移動', '↓', position === total)}
         <label className="flex min-h-11 cursor-pointer items-center gap-2 px-1 text-sm font-bold">
@@ -369,11 +395,13 @@ export function NewRoute({
 }) {
   const [name, setName] = useState('');
   const empty = name.trim() === '';
+  const countId = useId();
+  const limit = useNameLimit(name, setName);
 
   const submit = (event: FormEvent) => {
     event.preventDefault();
     if (empty) return;
-    onCreate(name);
+    onCreate(limitName('', name).text);
     setName('');
   };
 
@@ -386,7 +414,8 @@ export function NewRoute({
             type="text"
             autoFocus={autoFocus}
             value={name}
-            onChange={(event) => setName(event.currentTarget.value)}
+            aria-describedby={countId}
+            {...limit}
             onKeyDown={(event) => {
               // 変換の確定の Enter で送信しない
               if (event.key === 'Enter' && isComposingKey(event)) event.preventDefault();
@@ -402,6 +431,7 @@ export function NewRoute({
           </button>
         </span>
       </label>
+      <NameCount id={countId} text={name} />
     </form>
   );
 }

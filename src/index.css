@@ -63,7 +63,7 @@
   }
 
   /* シートを開いている間は後ろの一覧を動かさない */
-  html:has(dialog[open]) {
+  html.sheet-open {
     overflow: hidden;
   }
 

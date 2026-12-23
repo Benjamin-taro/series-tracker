@@ -14,7 +14,7 @@ import {
 } from './routes';
 import { createInitialState, entryOf, routesOf, seedState, setWatched } from './state';
 import { sameEntry } from './undo';
-import { backUp, parseSavedState, type ParseFailure, type StorageLike } from './storage';
+import { backUp, listBackups, parseSavedState, type ParseFailure, type StorageLike } from './storage';
 
 /** いま保存できていない理由。解消するまで画面に出し続ける */
 export type SaveProblem = 'unavailable' | 'write-failed' | 'backup-failed' | 'newer-version';
@@ -161,6 +161,9 @@ export function createTrackerStore({
 
   return {
     getSnapshot: () => snapshot,
+
+    /** 退避したデータ。呼ぶたびに読み直す */
+    backups: () => listBackups(storage),
 
     subscribe(listener: () => void) {
       listeners.add(listener);

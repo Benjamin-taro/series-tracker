@@ -4,6 +4,9 @@ import { savedStateSchema, STORAGE_KEY, type SavedState } from '../schema';
 export type StorageLike = {
   getItem(key: string): string | null;
   setItem(key: string, value: string): void;
+  /** 退避したデータを探すのに使う。localStorage にはある */
+  readonly length?: number;
+  key?(index: number): string | null;
 };
 
 export type ParseFailure = 'broken' | 'unknown-version';
@@ -44,5 +47,32 @@ export function backUp(storage: StorageLike, raw: string): string | null {
     }
   } catch {
     return null;
+  }
+}
+
+export type Backup = {
+  key: string;
+  /** 1 は :backup、2 以降は :backup-2 … */
+  number: number;
+  /** 退避した文字列そのまま */
+  raw: string;
+};
+
+const BACKUP_KEY = new RegExp(`^${STORAGE_KEY}:backup(?:-([2-9]|[1-9]\\d+))?$`);
+
+/** 退避したデータを番号順に返す。途中の番号が抜けていても拾う。触れない環境では空 */
+export function listBackups(storage: StorageLike | null): Backup[] {
+  try {
+    const found: Backup[] = [];
+    for (let i = 0; i < (storage?.length ?? 0); i++) {
+      const key = storage?.key?.(i);
+      const match = key ? BACKUP_KEY.exec(key) : null;
+      if (!key || !match) continue;
+      const raw = storage?.getItem(key) ?? null;
+      if (raw !== null) found.push({ key, number: Number(match[1] ?? 1), raw });
+    }
+    return found.sort((a, b) => a.number - b.number);
+  } catch {
+    return [];
   }
 }

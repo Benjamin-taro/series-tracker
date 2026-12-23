@@ -1,10 +1,15 @@
 import type { SavedState, Series } from '../schema';
 import { routesOf, seedState, watchedOf } from './state';
-import { parseSavedState } from './storage';
+import { parseSavedState, type Backup } from './storage';
 
 /** エクスポートするファイル。中身は保存形式と同じ */
 export function exportFile(state: SavedState, today: string) {
   return { name: `series-tracker-${today}.json`, text: `${JSON.stringify(state, null, 2)}\n` };
+}
+
+/** 退避したデータを保存するファイル。壊れていることがあるので、中身は変えず .txt にする */
+export function backupFile(backup: Backup, today: string) {
+  return { name: `series-tracker-backup-${backup.number}-${today}.txt`, text: backup.raw };
 }
 
 export type ImportResult = { ok: true; state: SavedState } | { ok: false; message: string };

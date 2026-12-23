@@ -2,6 +2,15 @@ import type { WatchedEntry, WatchedMap } from '../schema';
 
 /** 取り消しを出しておく時間 */
 export const UNDO_MS = 6000;
+/** キーボードでチェックしたときは、ボタンまで移る時間がかかるので長くする */
+export const UNDO_KEYBOARD_MS = 20000;
+
+/**
+ * 取り消しボタンを DOM のどこに置くか。見た目の位置は画面の下のまま変えない。
+ * before は消えた行があった場所（その作品の行の前）。after は詳細シートを閉じたあとに
+ * フォーカスが戻る行（その作品の行の後ろ）で、行がなければ一覧より前。指定がなければ末尾。
+ */
+export type UndoSpot = { before: string } | { after: string };
 
 /** 取り消せる操作 (D-012)。取り消すと未視聴に戻る */
 export type Undo = {
@@ -12,6 +21,8 @@ export type Undo = {
   generation: number;
   /** 詳細シートの中でチェックした。閉じるまで期限を数えない */
   waitingForSheet: boolean;
+  fromKeyboard?: boolean;
+  spot?: UndoSpot;
 };
 
 export const sameEntry = (a: WatchedEntry | null, b: WatchedEntry | null): boolean =>
@@ -30,10 +41,14 @@ export function nextUndo(
     generation: number;
     fromSheet: boolean;
     removesRow: boolean;
+    fromKeyboard?: boolean;
+    spot?: UndoSpot;
   },
 ): Undo | null {
-  const { workId, written, generation, fromSheet, removesRow } = change;
-  if (removesRow && written) return { workId, written, generation, waitingForSheet: fromSheet };
+  const { workId, written, generation, fromSheet, removesRow, fromKeyboard, spot } = change;
+  if (removesRow && written) {
+    return { workId, written, generation, waitingForSheet: fromSheet, fromKeyboard, spot };
+  }
   return current?.workId === workId ? null : current;
 }
 
@@ -64,6 +79,6 @@ export function scheduleExpiry(
   onExpire: () => void,
 ): () => void {
   if (view.held || (undo.waitingForSheet && view.sheetOpen)) return () => {};
-  const id = timers.setTimeout(onExpire, UNDO_MS);
+  const id = timers.setTimeout(onExpire, undo.fromKeyboard ? UNDO_KEYBOARD_MS : UNDO_MS);
   return () => timers.clearTimeout(id as never);
 }

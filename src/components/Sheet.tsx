@@ -17,7 +17,12 @@ export function Sheet({ titleId, focusKey, footer, onClose, children }: Props) {
   useEffect(() => {
     const dialog = dialogRef.current;
     dialog?.showModal();
-    return () => dialog?.close();
+    // 後ろの一覧を動かさない。:has() がないブラウザでも効くように、class を付ける
+    document.documentElement.classList.add('sheet-open');
+    return () => {
+      document.documentElement.classList.remove('sheet-open');
+      dialog?.close();
+    };
   }, []);
 
   // showModal のあとで見出しに移す。中身が入れ替わったときも先頭から読めるようにする

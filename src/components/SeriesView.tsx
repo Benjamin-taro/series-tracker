@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react';
+import { useRef, useState, type ReactNode } from 'react';
 import {
   availableCategories,
   countWorks,
@@ -9,7 +9,7 @@ import {
 import { neighborAfterRemoval } from '../lib/focus';
 import { arrangeWorks, type SortKey } from '../lib/sort';
 import type { TrackerStore } from '../lib/store';
-import { nextUndo, stillStands } from '../lib/undo';
+import { nextUndo, stillStands, type UndoSpot } from '../lib/undo';
 import { isWatched } from '../lib/watched';
 import type { Route, Series, WatchedEntry } from '../schema';
 import { DetailSheet } from './DetailSheet';
@@ -27,6 +27,8 @@ const VIEWS: { mode: ViewMode; label: string }[] = [
   { mode: 'list', label: '一覧' },
   { mode: 'route', label: 'ルート' },
 ];
+
+const ignore = () => {};
 
 type Props = {
   series: Series;
@@ -55,6 +57,10 @@ type Props = {
 export function SeriesView(props: Props) {
   const { series, routes, sortKey, onSortChange, row, generation, viewMode } = props;
   const openedWork = series.works.find((w) => w.id === props.openedWorkId);
+  // シートを閉じるとフォーカスは、前提作品をたどる前に最初に開いた行へ戻る（App の useReturnFocus）
+  const sheetOrigin = useRef<string | null>(null);
+  if (props.openedWorkId === null) sheetOrigin.current = null;
+  else sheetOrigin.current ??= props.openedWorkId;
   const { undo, setUndo, shown, setHovered, setFocused } = useUndo(
     openedWork !== undefined,
     props.settingsOpen,
@@ -73,22 +79,39 @@ export function SeriesView(props: Props) {
   const focusAfterRemoval = useFocusAfterRemoval();
 
   // 「未視聴のみ」でチェックすると行が消える。取り消せるようにする
-  const toggle = (workId: string, fromSheet: boolean) => {
+  const toggle = (workId: string, fromSheet: boolean, fromKeyboard: boolean) => {
     const marking = !isWatched(row.watched, workId);
     const ids = sections.flatMap((section) => section.works.map((w) => w.id));
     const removesRow =
       viewMode === 'list' && marking && filters.unwatchedOnly && ids.includes(workId);
     const written = props.onToggle(workId);
+    const neighbor = removesRow ? neighborAfterRemoval(ids, workId) : null;
+    // シートでのチェックは、閉じたあとにフォーカスが戻る行から届く位置に置く
+    const spot: UndoSpot | undefined = fromSheet
+      ? sheetOrigin.current === null
+        ? undefined
+        : { after: sheetOrigin.current }
+      : neighbor === null
+        ? undefined
+        : { before: neighbor };
     setUndo((current) =>
-      nextUndo(current, { workId, written, generation, fromSheet, removesRow }),
+      nextUndo(current, {
+        workId,
+        written,
+        generation,
+        fromSheet,
+        removesRow,
+        fromKeyboard,
+        spot,
+      }),
     );
-    return removesRow ? ids : null;
+    return { removesRow, neighbor };
   };
 
   // 一覧でのチェックは、消える行の代わりのフォーカス先を決める
   const onToggle = (workId: string, fromKeyboard = false) => {
-    const ids = toggle(workId, false);
-    if (ids) focusAfterRemoval(neighborAfterRemoval(ids, workId), fromKeyboard);
+    const { removesRow, neighbor } = toggle(workId, false, fromKeyboard);
+    if (removesRow) focusAfterRemoval(neighbor, fromKeyboard);
   };
 
   // ルートでは、チェックしても行は消えない
@@ -100,9 +123,42 @@ export function SeriesView(props: Props) {
   };
 
   const undoWork = shown ? series.works.find((w) => w.id === undo?.workId) : undefined;
+  const spot = undo?.spot;
+  const anchor = !spot
+    ? null
+    : 'after' in spot
+      ? { workId: spot.after, place: 'after' as const }
+      : { workId: spot.before, place: 'before' as const };
+  const anchorShown =
+    viewMode === 'list' &&
+    anchor !== null &&
+    sections.some((section) => section.works.some((w) => w.id === anchor.workId));
+  // 行が出ていないとき、シートからのチェックは本文の先頭（フォーカスの戻り先）の次に置く
+  const placed = anchorShown ? 'row' : anchor?.place === 'after' ? 'top' : 'end';
+
+  const toast = undo && undoWork && (
+    <UndoToast
+      key={undo.workId}
+      title={undoWork.titleJa}
+      onHover={setHovered}
+      onFocusChange={setFocused}
+      onUndo={(fromKeyboard) => {
+        focusAfterRemoval(undo.workId, fromKeyboard);
+        props.onUndo(undo.workId, undo.written);
+        setUndo(null);
+      }}
+    />
+  );
+  // 末尾以外に置くときも、見た目は画面の下に固定する
+  const floating = toast && (
+    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-20 mx-auto max-w-xl px-[12px] pb-[max(0.5rem,env(safe-area-inset-bottom))] *:pointer-events-auto">
+      {toast}
+    </div>
+  );
 
   return (
     <>
+      {placed === 'top' && floating}
       <div role="group" aria-label="表示" className="mx-4 mt-3 grid grid-cols-2 border-b border-line">
         {VIEWS.map(({ mode, label }) => (
           <button
@@ -157,28 +213,35 @@ export function SeriesView(props: Props) {
           </button>
         </div>
       ) : (
-        <WorkList sections={sections} allWorks={series.works} {...row} onToggle={onToggle} />
+        <WorkList
+          sections={sections}
+          allWorks={series.works}
+          inset={anchorShown ? { ...anchor, node: floating } : undefined}
+          {...row}
+          onToggle={onToggle}
+        />
       )}
 
       {/* 画面の下に貼り付く。ページの末尾では場所を取るので、最後の行は隠れない */}
-      <div className="pointer-events-none sticky bottom-0 z-20 px-3 pb-[max(0.5rem,env(safe-area-inset-bottom))] *:pointer-events-auto">
+      <div className="pointer-events-none sticky bottom-0 z-20 px-[12px] pb-[max(0.5rem,env(safe-area-inset-bottom))] *:pointer-events-auto">
         {props.notice}
-        {/* 読み上げに伝わるように、枠は常に置いておく */}
-        <div role="status">
-          {undo && undoWork && (
-            <UndoToast
-              key={undo.workId}
-              title={undoWork.titleJa}
-              onHover={setHovered}
-              onFocusChange={setFocused}
-              onUndo={(fromKeyboard) => {
-                focusAfterRemoval(undo.workId, fromKeyboard);
-                props.onUndo(undo.workId, undo.written);
-                setUndo(null);
-              }}
-            />
-          )}
-        </div>
+        {placed === 'end'
+          ? toast
+          : undoWork && (
+              // 固定したボタンの下に行が隠れないように、同じ高さの場所を空けておく
+              <div aria-hidden="true" className="invisible">
+                <UndoToast
+                  title={undoWork.titleJa}
+                  onHover={ignore}
+                  onFocusChange={ignore}
+                  onUndo={ignore}
+                />
+              </div>
+            )}
+        {/* 置き場所が動くので、読み上げる文はここに常に置いた枠から伝える */}
+        <p role="status" className="sr-only">
+          {undoWork ? `『${undoWork.titleJa}』を視聴済みにしました` : ''}
+        </p>
       </div>
 
       {openedWork && (
@@ -186,7 +249,10 @@ export function SeriesView(props: Props) {
           series={series}
           work={openedWork}
           routes={routes}
-          row={{ ...row, onToggle: (workId) => void toggle(workId, true) }}
+          row={{
+            ...row,
+            onToggle: (workId, fromKeyboard = false) => void toggle(workId, true, fromKeyboard),
+          }}
           warning={props.sheetWarning}
           onClose={props.onCloseSheet}
         />

@@ -65,18 +65,18 @@ export function Toolbar(props: Props) {
       <fieldset className="grid grid-cols-3 gap-1 rounded-xl border border-line bg-surface p-1">
         <legend className="sr-only">並び順</legend>
         {sorts.map(({ key, label }) => (
-          <label
-            key={key}
-            className="flex min-h-11 cursor-pointer items-center justify-center rounded-lg px-1 text-center text-sm font-bold text-muted has-checked:bg-ink has-checked:text-bg has-focus-visible:outline-3 has-focus-visible:outline-accent"
-          >
+          // :has() は Firefox 120 以前にないので、見た目は input の隣の要素につける
+          <label key={key} className="relative flex cursor-pointer">
             <input
               type="radio"
               name="sort"
-              className="sr-only"
+              className="peer sr-only"
               checked={sortKey === key}
               onChange={() => props.onSortChange(key)}
             />
-            {label}
+            <span className="flex min-h-11 w-full items-center justify-center rounded-lg px-1 text-center text-sm font-bold text-muted peer-checked:bg-ink peer-checked:text-bg peer-focus-visible:outline-3 peer-focus-visible:outline-accent">
+              {label}
+            </span>
           </label>
         ))}
       </fieldset>

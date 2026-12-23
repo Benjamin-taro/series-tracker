@@ -68,9 +68,9 @@ function Links({ links, maySpoil }: { links: Work['links']; maySpoil: boolean })
               target="_blank"
               rel="noopener noreferrer"
               aria-describedby={maySpoil ? warningId : undefined}
-              className="flex min-h-12 items-center gap-3 rounded-xl border border-control px-4 py-2"
+              className="flex min-h-12 flex-wrap items-center gap-x-3 rounded-xl border border-control px-4 py-2"
             >
-              <span className="min-w-0 flex-1 font-bold [overflow-wrap:anywhere]">
+              <span className="min-w-0 flex-[1_1_6rem] font-bold [overflow-wrap:anywhere]">
                 {link.label}
               </span>
               <span aria-hidden="true" className="shrink-0 text-xs font-bold text-muted">
@@ -157,9 +157,9 @@ function SheetBody({ series, work, routes, row }: Omit<Props, 'onClose'>) {
                   <button
                     type="button"
                     onClick={() => row.onOpen(required.id)}
-                    className="flex min-h-12 w-full items-center gap-3 border-b border-line py-2 text-left"
+                    className="flex min-h-12 w-full flex-wrap items-center gap-x-3 border-b border-line py-2 text-left"
                   >
-                    <span className="min-w-0 flex-1 font-bold [overflow-wrap:anywhere]">
+                    <span className="min-w-0 flex-[1_1_6rem] font-bold [overflow-wrap:anywhere]">
                       {required.titleJa}
                     </span>
                     <span
@@ -220,7 +220,7 @@ export function DetailSheet({ onClose, warning, ...props }: Props & { warning?: 
           <button
             type="button"
             aria-pressed={watched}
-            onClick={() => row.onToggle(work.id)}
+            onClick={(event) => row.onToggle(work.id, event.detail === 0)}
             className="flex min-h-14 w-full items-center justify-center gap-2 rounded-xl border-2 border-control text-lg font-bold aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-accent-ink"
           >
             {watched && <CheckMark className="h-5 w-5" />}

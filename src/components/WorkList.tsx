@@ -1,3 +1,4 @@
+import { Fragment, type ReactNode } from 'react';
 import { boxProgress, groupProgress, type Progress } from '../lib/progress';
 import type { Section } from '../lib/sort';
 import type { Work } from '../schema';
@@ -8,6 +9,8 @@ type Props = RowContext & {
   sections: readonly Section[];
   /** 見出しの進捗は、絞り込む前の全作品から出す */
   allWorks: readonly Work[];
+  /** 指定した作品の行の前か後ろに差し込むもの（取り消しボタン） */
+  inset?: { workId: string; place: 'before' | 'after'; node: ReactNode };
 };
 
 function headingOf(
@@ -37,7 +40,7 @@ function headingOf(
 const parentOf = (section: Section | undefined) =>
   section?.kind === 'group' ? section.parent : null;
 
-export function WorkList({ sections, allWorks, ...context }: Props) {
+export function WorkList({ sections, allWorks, inset, ...context }: Props) {
   return sections.map((section, index) => {
     const heading = headingOf(section, allWorks, context);
     const parent = parentOf(section);
@@ -60,12 +63,11 @@ export function WorkList({ sections, allWorks, ...context }: Props) {
         )}
         <ul>
           {section.works.map((work) => (
-            <WorkRow
-              key={work.id}
-              work={work}
-              showCanon={section.kind === 'timeline'}
-              {...context}
-            />
+            <Fragment key={work.id}>
+              {inset?.workId === work.id && inset.place === 'before' && <li>{inset.node}</li>}
+              <WorkRow work={work} showCanon={section.kind === 'timeline'} {...context} />
+              {inset?.workId === work.id && inset.place === 'after' && <li>{inset.node}</li>}
+            </Fragment>
           ))}
         </ul>
       </section>

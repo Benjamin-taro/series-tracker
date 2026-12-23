@@ -1,3 +1,4 @@
+import { parseUrl } from '../lib/url';
 import { z } from 'zod';
 import { dateSchema, idSchema } from './common';
 import { routeSchema } from './route';
@@ -25,7 +26,7 @@ export const timelineSchema = z.strictObject({
 const httpsUrlSchema = z.string().superRefine((value, context) => {
   const message = !/^https:\/\/\S+$/i.test(value)
     ? 'url は https:// で始める'
-    : URL.canParse(value)
+    : parseUrl(value)
       ? null
       : 'https の URL として読めない';
   if (message) context.addIssue({ code: 'custom', message });

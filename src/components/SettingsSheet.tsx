@@ -1,5 +1,5 @@
 import { useRef, useState, type ChangeEvent, type ReactNode } from 'react';
-import { exportFile, readImport, summarizeImport } from '../lib/transfer';
+import { backupFile, exportFile, readImport, summarizeImport } from '../lib/transfer';
 import type { ReplaceResult, TrackerStore } from '../lib/store';
 import type { SavedState, Series } from '../schema';
 import { BUTTON, DANGER, PRIMARY } from './buttonStyles';
@@ -16,8 +16,8 @@ type Props = {
   onClose: () => void;
 };
 
-function download(file: { name: string; text: string }) {
-  const url = URL.createObjectURL(new Blob([file.text], { type: 'application/json' }));
+function download(file: { name: string; text: string }, type = 'application/json') {
+  const url = URL.createObjectURL(new Blob([file.text], { type }));
   const link = document.createElement('a');
   link.href = url;
   link.download = file.name;
@@ -98,6 +98,13 @@ export function SettingsSheet({ series, state, store, getToday, notice, onClose 
     }
     const unsaved = 'このブラウザには保存されないので、ページを閉じると消えます。';
     finish(result === 'saved' ? success : success + unsaved, back);
+  };
+
+  const backups = store.backups();
+  const saveBackup = (backup: (typeof backups)[number]) => {
+    const file = backupFile(backup, getToday());
+    download(file, 'text/plain');
+    setDone(`${file.name} を書き出しました。`);
   };
 
   const spoilers = (value: boolean) => (value ? '隠す' : '隠さない');
@@ -211,6 +218,30 @@ export function SettingsSheet({ series, state, store, getToday, notice, onClose 
           </Confirm>
         )}
       </Section>
+
+      {backups.length > 0 && (
+        <Section title="退避したデータ">
+          <p className="mb-3 text-sm text-muted">
+            読み込めなかった記録を、そのまま残したものです。ファイルに保存して控えにできます。
+          </p>
+          <ul className="space-y-2">
+            {backups.map((backup) => (
+              <li key={backup.key}>
+                <button
+                  type="button"
+                  onClick={() => saveBackup(backup)}
+                  className={`${BUTTON} w-full py-1`}
+                >
+                  <span className="block">退避データ {backup.number} を保存</span>
+                  <span className="block text-xs font-normal text-muted [overflow-wrap:anywhere]">
+                    {backup.key}
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
 
       <Section title="初期状態に戻す">
         <button

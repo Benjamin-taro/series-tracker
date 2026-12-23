@@ -1,3 +1,4 @@
+import { parseUrl } from './url';
 import { seriesSchema, type Series } from '../schema';
 
 export type Issue = {
@@ -98,7 +99,7 @@ function checkLinks(
     const { url, label } = link;
     if (typeof url === 'string') {
       // 大文字小文字や末尾の "/" の書き方だけが違うものは同じとみなす
-      const key = URL.canParse(url) ? new URL(url).href : url;
+      const key = parseUrl(url)?.href ?? url;
       if (urls.has(key)) report(`${path}[${i}].url`, `url "${url}" が2回ある`);
       urls.add(key);
     }
