@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { formatDateJa } from '../lib/date';
 import { prerequisiteWorks, routesContaining } from '../lib/detail';
 import { isUnreleased } from '../lib/release';
@@ -8,6 +8,7 @@ import type { Route, Series, Work } from '../schema';
 import { Badge } from './Badge';
 import { CheckMark } from './CheckMark';
 import { CANON_LABEL } from './labels';
+import { Sheet } from './Sheet';
 import { TypeTag } from './TypeTag';
 import type { RowContext } from './WorkRow';
 
@@ -159,68 +160,32 @@ function SheetBody({ series, work, routes, row }: Omit<Props, 'onClose'>) {
   );
 }
 
-/** 下から開く詳細。dialog を使うので、開いている間は後ろを操作できない */
-export function DetailSheet({ onClose, ...props }: Props) {
+/** 作品の詳細 */
+export function DetailSheet({ onClose, warning, ...props }: Props & { warning?: ReactNode }) {
   const { work, row } = props;
-  const dialogRef = useRef<HTMLDialogElement>(null);
-  const downOnBackdrop = useRef(false);
   const watched = isWatched(row.watched, work.id);
 
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    dialog?.showModal();
-    return () => dialog?.close();
-  }, []);
-
-  // showModal のあとで見出しに移す。前提作品に移ったときも先頭から読めるようにする
-  useEffect(() => {
-    dialogRef.current?.querySelector<HTMLElement>('#sheet-title')?.focus();
-  }, [work.id]);
-
   return (
-    <dialog
-      ref={dialogRef}
-      aria-labelledby="sheet-title"
-      className="sheet mx-auto mt-auto mb-0 max-h-[88dvh] w-full max-w-xl flex-col overflow-hidden rounded-t-2xl border border-b-0 border-line bg-surface p-0 text-ink backdrop:bg-black/60 open:flex"
-      onCancel={(event) => {
-        event.preventDefault();
-        onClose();
-      }}
-      // ブラウザが cancel を飛ばして閉じた場合も、URL を合わせる
-      onClose={(event) => {
-        if (!event.currentTarget.open) onClose();
-      }}
-      // 中身は dialog いっぱいに敷いているので、dialog 自身が押されたら背景のタップ
-      onPointerDown={(event) => {
-        downOnBackdrop.current = event.target === event.currentTarget;
-      }}
-      onClick={(event) => {
-        if (downOnBackdrop.current && event.target === event.currentTarget) onClose();
-      }}
+    <Sheet
+      titleId="sheet-title"
+      focusKey={work.id}
+      onClose={onClose}
+      footer={
+        <>
+          {warning}
+          <button
+            type="button"
+            aria-pressed={watched}
+            onClick={() => row.onToggle(work.id)}
+            className="flex min-h-14 w-full items-center justify-center gap-2 rounded-xl border-2 border-control text-lg font-bold aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-accent-ink"
+          >
+            {watched && <CheckMark className="h-5 w-5" />}
+            {watched ? '視聴済み' : '視聴済みにする'}
+          </button>
+        </>
+      }
     >
-      <div className="flex shrink-0 justify-end px-2 pt-2">
-        <button
-          type="button"
-          onClick={onClose}
-          className="min-h-11 rounded-lg px-4 text-sm font-bold"
-        >
-          <span aria-hidden="true">✕ </span>閉じる
-        </button>
-      </div>
-      <div key={work.id} className="min-h-0 overflow-y-auto overscroll-contain px-5 pb-4">
-        <SheetBody {...props} />
-      </div>
-      <div className="shrink-0 border-t border-line px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
-        <button
-          type="button"
-          aria-pressed={watched}
-          onClick={() => row.onToggle(work.id)}
-          className="flex min-h-14 w-full items-center justify-center gap-2 rounded-xl border-2 border-control text-lg font-bold aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-accent-ink"
-        >
-          {watched && <CheckMark className="h-5 w-5" />}
-          {watched ? '視聴済み' : '視聴済みにする'}
-        </button>
-      </div>
-    </dialog>
+      <SheetBody {...props} />
+    </Sheet>
   );
 }

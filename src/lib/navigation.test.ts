@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { createNavigator, type HistoryPort } from './navigation';
+import { createNavigator, isSettingsEntry, type HistoryPort } from './navigation';
 
 /** 履歴を配列で持つ偽物。back() はすぐには反映せず、flush() で反映する */
 function fakeHistory(url: string) {
@@ -86,5 +86,20 @@ describe('createNavigator', () => {
     createNavigator(history.port).replace({ seriesId: 't', workId: null });
     expect(history.url()).toBe('#/t');
     expect(history.length()).toBe(1);
+  });
+
+  it('設定は URL を変えずに1段積み、閉じる連打でも1段だけ戻る', () => {
+    const history = fakeHistory('#/s');
+    const nav = createNavigator(history.port);
+    nav.openSettings(list);
+    nav.openSettings(list);
+    expect(history.url()).toBe('#/s');
+    expect(history.length()).toBe(2);
+    expect(isSettingsEntry(history.port.state)).toBe(true);
+    nav.closeSettings();
+    nav.closeSettings();
+    history.flush();
+    expect(history.index()).toBe(0);
+    expect(isSettingsEntry(history.port.state)).toBe(false);
   });
 });

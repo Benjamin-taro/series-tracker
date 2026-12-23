@@ -1,18 +1,20 @@
 import { useEffect, useMemo, useState } from 'react';
 import { formatHash, parseHash } from '../lib/hashRoute';
-import { createNavigator } from '../lib/navigation';
+import { createNavigator, isSettingsEntry } from '../lib/navigation';
 import type { Series } from '../schema';
 
 /** URL のハッシュと画面をつなぐ。series は描画をまたいで同じ配列を渡す */
 export function useHashRoute(series: readonly Series[]) {
   const [hash, setHash] = useState(() => window.location.hash);
   const navigator = useMemo(() => createNavigator(window.history), []);
+  const [settingsOpen, setSettingsOpen] = useState(() => isSettingsEntry(window.history.state));
   const route = parseHash(hash, series);
 
   useEffect(() => {
     const sync = () => {
       navigator.settled();
       setHash(window.location.hash);
+      setSettingsOpen(isSettingsEntry(window.history.state));
     };
     window.addEventListener('popstate', sync);
     window.addEventListener('hashchange', sync);
@@ -29,11 +31,23 @@ export function useHashRoute(series: readonly Series[]) {
   }, [hash, series, navigator]);
 
   // history を書き換えてもイベントは出ないので、自分で反映する
-  const apply = () => setHash(window.location.hash);
+  const apply = () => {
+    setHash(window.location.hash);
+    setSettingsOpen(isSettingsEntry(window.history.state));
+  };
   const current = () => parseHash(window.location.hash, series);
 
   return {
     route,
+    settingsOpen,
+    openSettings() {
+      const now = current();
+      if (now) navigator.openSettings(now);
+      apply();
+    },
+    closeSettings() {
+      navigator.closeSettings();
+    },
     openWork(workId: string) {
       const now = current();
       if (now) navigator.openWork(now, workId);

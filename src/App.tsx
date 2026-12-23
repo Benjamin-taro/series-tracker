@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
-import { DetailSheet } from './components/DetailSheet';
 import { Header } from './components/Header';
 import { IssueList } from './components/IssueList';
 import { SeriesView } from './components/SeriesView';
+import { SettingsSheet } from './components/SettingsSheet';
+import { ProblemNotice, RecoveryNotice } from './components/StorageNotice';
 import { useHashRoute } from './components/useHashRoute';
 import { useToday } from './components/useToday';
 import { useTrackerState } from './components/useTrackerState';
@@ -35,11 +36,24 @@ function useReturnFocus(openWorkId: string | null) {
   }, [openWorkId]);
 }
 
+/** 設定を閉じたら、開いたボタンにフォーカスを戻す */
+function useReturnFocusToSettings(open: boolean) {
+  const wasOpen = useRef(false);
+  useEffect(() => {
+    if (wasOpen.current && !open) {
+      document.querySelector<HTMLElement>('[data-settings-button]')?.focus({ preventScroll: true });
+    }
+    wasOpen.current = open;
+  }, [open]);
+}
+
 export default function App() {
-  const { route, openWork, closeSheet, selectSeries } = useHashRoute(series);
-  const { state, toggle } = useTrackerState(series, getToday);
+  const { route, openWork, closeSheet, selectSeries, settingsOpen, openSettings, closeSettings } =
+    useHashRoute(series);
+  const { state, problem, recovery, generation, store } = useTrackerState(series, getToday);
   const [sortKey, setSortKey] = useState<SortKey>('release');
   useReturnFocus(route?.workId ?? null);
+  useReturnFocusToSettings(settingsOpen);
   const today = useToday(getToday);
 
   const current = series.find((s) => s.id === route?.seriesId);
@@ -62,19 +76,24 @@ export default function App() {
     watched,
     hideSpoilers: state.settings.hideSpoilers,
     today,
-    onToggle: (workId) => toggle(current.id, workId),
+    onToggle: (workId) => store.toggle(current.id, workId),
     onOpen: openWork,
   };
-  const openedWork = current.works.find((w) => w.id === route?.workId);
+
+  const recoveryNotice = (
+    <RecoveryNotice recovery={recovery} onDismiss={store.dismissRecovery} />
+  );
+  const problemNotice = <ProblemNotice problem={problem} />;
 
   return (
-    <div className="mx-auto max-w-xl pb-16">
+    <div className="mx-auto max-w-xl pb-14">
       {issues.length > 0 && <IssueList issues={issues} />}
       <Header
         series={series}
         current={current}
         progress={seriesProgress(current.works, watched)}
         onSelect={selectSeries}
+        onOpenSettings={openSettings}
       />
       <main tabIndex={-1} className="outline-none">
         <SeriesView
@@ -84,15 +103,34 @@ export default function App() {
           sortKey={sortKey}
           onSortChange={setSortKey}
           row={row}
+          openedWorkId={route?.workId ?? null}
+          onCloseSheet={closeSheet}
+          settingsOpen={settingsOpen}
+          generation={generation}
+          onToggle={(workId) => store.toggle(current.id, workId)}
+          onUndo={(workId, written) => store.undoCheck(current.id, workId, written)}
+          notice={
+            <>
+              {recoveryNotice}
+              {problemNotice}
+            </>
+          }
+          sheetWarning={problemNotice}
         />
       </main>
-      {openedWork && (
-        <DetailSheet
-          series={current}
-          work={openedWork}
-          routes={routes}
-          row={row}
-          onClose={closeSheet}
+      {settingsOpen && (
+        <SettingsSheet
+          series={series}
+          state={state}
+          store={store}
+          getToday={getToday}
+          notice={
+            <>
+              {recoveryNotice}
+              {problemNotice}
+            </>
+          }
+          onClose={closeSettings}
         />
       )}
     </div>

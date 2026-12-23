@@ -89,6 +89,10 @@
   .sheet[open] {
     animation: sheet-up 220ms cubic-bezier(0.2, 0.8, 0.3, 1);
   }
+
+  .toast {
+    animation: sheet-up 180ms cubic-bezier(0.2, 0.8, 0.3, 1);
+  }
 }
 
 @keyframes sheet-up {

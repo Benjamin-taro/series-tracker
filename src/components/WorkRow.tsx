@@ -41,7 +41,7 @@ export function WorkRow({ work, showCanon, ...context }: Props) {
         // キーボードで押したクリックは detail が 0
         onClick={(event) => context.onToggle(work.id, event.detail === 0)}
         // scroll-mt は、固定した見出しの下に隠れないための余白
-        className="group relative flex w-14 scroll-mt-16 shrink-0 items-center justify-center"
+        className="group relative flex w-14 scroll-mt-16 scroll-mb-28 shrink-0 items-center justify-center"
       >
         <span className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-control bg-bg text-transparent group-aria-pressed:border-accent group-aria-pressed:bg-accent group-aria-pressed:text-accent-ink">
           <CheckMark className="h-5 w-5" />
@@ -55,7 +55,7 @@ export function WorkRow({ work, showCanon, ...context }: Props) {
           event.preventDefault();
           context.onOpen(work.id);
         }}
-        className="min-h-16 min-w-0 scroll-mt-16 flex-1 py-2.5 pr-4 pl-1 hover:bg-surface"
+        className="min-h-16 min-w-0 scroll-mt-16 scroll-mb-28 flex-1 py-2.5 pr-4 pl-1 hover:bg-surface"
       >
         <span className="block leading-snug font-bold [overflow-wrap:anywhere] [word-break:auto-phrase]">
           {work.titleJa}

@@ -8,31 +8,43 @@ type Props = {
   current: Series;
   progress: Progress;
   onSelect: (seriesId: string) => void;
+  onOpenSettings: () => void;
 };
 
-export function Header({ series, current, progress, onSelect }: Props) {
+export function Header({ series, current, progress, onSelect, onOpenSettings }: Props) {
   const percent = progress.total === 0 ? 0 : (progress.done / progress.total) * 100;
 
   return (
     <header className="px-4 pt-3">
       <h1 className="sr-only">{current.title} の視聴状況</h1>
-      <nav aria-label="シリーズ" className="flex gap-1 overflow-x-auto border-b border-line">
-        {series.map((s) => (
-          <a
-            key={s.id}
-            href={formatHash({ seriesId: s.id, workId: null })}
-            aria-current={s.id === current.id ? 'page' : undefined}
-            onClick={(event) => {
-              if (opensElsewhere(event)) return;
-              event.preventDefault();
-              onSelect(s.id);
-            }}
-            className="flex min-h-12 shrink-0 items-center border-b-4 border-transparent px-4 text-lg font-bold text-muted aria-[current=page]:border-accent aria-[current=page]:text-ink"
-          >
-            {s.title}
-          </a>
-        ))}
-      </nav>
+      <div className="flex items-center gap-2 border-b border-line">
+        <nav aria-label="シリーズ" className="flex min-w-0 flex-1 gap-1 overflow-x-auto">
+          {series.map((s) => (
+            <a
+              key={s.id}
+              href={formatHash({ seriesId: s.id, workId: null })}
+              aria-current={s.id === current.id ? 'page' : undefined}
+              onClick={(event) => {
+                if (opensElsewhere(event)) return;
+                event.preventDefault();
+                onSelect(s.id);
+              }}
+              className="flex min-h-12 shrink-0 items-center border-b-4 border-transparent px-4 text-lg font-bold text-muted aria-[current=page]:border-accent aria-[current=page]:text-ink"
+            >
+              {s.title}
+            </a>
+          ))}
+        </nav>
+        <button
+          type="button"
+          data-settings-button
+          aria-haspopup="dialog"
+          onClick={onOpenSettings}
+          className="my-0.5 min-h-11 shrink-0 rounded-lg border border-control bg-surface px-4 text-sm font-bold"
+        >
+          設定
+        </button>
+      </div>
 
       <div className="mt-4 flex items-baseline justify-between gap-3">
         <p className="text-sm text-muted">本編の視聴済み</p>
