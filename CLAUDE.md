@@ -55,7 +55,6 @@ architect（fable）を呼ぶのは、複雑な設計のときだけ: 契約を�
 - `git push` は Yuki に言われたときだけ
 
 ## よく使うコマンド
-Phase 1 で用意する。それまでは動かない。
 - `npm run dev` — 起動（http://localhost:5173）
 - `npm test` — vitest を1回実行
 - `npm run validate` — 作品データの検証

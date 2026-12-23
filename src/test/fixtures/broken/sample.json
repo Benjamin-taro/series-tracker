@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "sample",
+  "title": "見本シリーズ",
+  "timelineLabel": "作中の年",
+  "grouping": {
+    "label": "章",
+    "parentLabel": "部"
+  },
+  "groups": [
+    {
+      "id": "g1",
+      "label": "第1章",
+      "parent": "p1"
+    },
+    {
+      "id": "g2",
+      "label": "第2章",
+      "parent": "p9"
+    }
+  ],
+  "parents": [
+    {
+      "id": "p1",
+      "label": "第1部"
+    }
+  ],
+  "works": [
+    {
+      "id": "alpha",
+      "titleJa": "見本 alpha",
+      "titleOriginal": "Sample alpha",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2001-01-01",
+      "releaseDateJp": null,
+      "runtimeMinutes": null,
+      "episodes": null,
+      "group": "g1",
+      "timeline": {
+        "order": 30,
+        "label": "作中3年"
+      },
+      "characters": [],
+      "positioning": "見本",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "alpha",
+      "titleJa": "見本 bravo",
+      "titleOriginal": "Sample bravo",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2002-01-01",
+      "releaseDateJp": null,
+      "runtimeMinutes": null,
+      "episodes": null,
+      "group": "g1",
+      "timeline": {
+        "order": 10,
+        "label": "作中1年"
+      },
+      "characters": [],
+      "positioning": "見本",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "charlie",
+      "titleJa": "見本 charlie",
+      "titleOriginal": "Sample charlie",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2003-01-01",
+      "releaseDateJp": null,
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "nope",
+      "timeline": {
+        "order": 40,
+        "label": "作中4年"
+      },
+      "characters": [],
+      "positioning": "見本",
+      "prerequisites": [
+        "ghost"
+      ],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "delta",
+      "titleJa": "見本 delta",
+      "titleOriginal": "Sample delta",
+      "type": "special",
+      "season": null,
+      "releaseDate": "2030-02-30",
+      "releaseDateJp": null,
+      "runtimeMinutes": null,
+      "episodes": null,
+      "group": "g2",
+      "timeline": {
+        "order": 50,
+        "label": "作中5年"
+      },
+      "characters": [],
+      "positioning": "見本",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null
+    },
+    {
+      "id": "rel-mixed",
+      "titleJa": "見本 rel-mixed",
+      "titleOriginal": "Sample rel-mixed",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2001-06-01",
+      "releaseDateJp": null,
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": null,
+      "timeline": {
+        "order": 20,
+        "label": "作中2年"
+      },
+      "characters": [],
+      "positioning": "見本",
+      "prerequisites": [],
+      "canon": "related",
+      "relatedNote": null
+    },
+    {
+      "id": "rel-other",
+      "titleJa": "見本 rel-other",
+      "titleOriginal": "Sample rel-other",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "1999-01-01",
+      "releaseDateJp": null,
+      "runtimeMinutes": null,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [],
+      "positioning": "見本",
+      "prerequisites": [],
+      "canon": "related",
+      "relatedNote": "別世界"
+    },
+    {
+      "id": "extra",
+      "titleJa": "見本 extra",
+      "titleOriginal": "Sample extra",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2004-01-01",
+      "releaseDateJp": null,
+      "runtimeMinutes": null,
+      "episodes": 3,
+      "group": null,
+      "timeline": null,
+      "characters": [],
+      "positioning": "見本",
+      "prerequisites": [],
+      "canon": "non_canon",
+      "relatedNote": null
+    }
+  ],
+  "defaults": {
+    "watched": [
+      "ghost"
+    ],
+    "routes": [
+      {
+        "id": "short",
+        "name": "短いルート",
+        "items": [
+          {
+            "workId": "ghost"
+          }
+        ]
+      }
+    ]
+  }
+}

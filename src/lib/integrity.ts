@@ -1,0 +1,160 @@
+import { seriesSchema, type Series } from '../schema';
+
+export type Issue = {
+  file: string;
+  /** JSON の中の場所。例: works[3].prerequisites[0] */
+  path: string;
+  message: string;
+};
+
+export type SeriesSource = {
+  file: string;
+  data: unknown;
+};
+
+export type CheckResult = {
+  /** 問題が1件もなかったファイルのシリーズ */
+  series: Series[];
+  issues: Issue[];
+};
+
+type Json = Record<string, unknown>;
+
+const isObject = (value: unknown): value is Json =>
+  typeof value === 'object' && value !== null && !Array.isArray(value);
+
+const asArray = (value: unknown): unknown[] => (Array.isArray(value) ? value : []);
+
+function formatPath(path: readonly PropertyKey[]): string {
+  return path.reduce<string>((acc, key) => {
+    if (typeof key === 'number') return `${acc}[${key}]`;
+    return acc ? `${acc}.${String(key)}` : String(key);
+  }, '');
+}
+
+/** 配列内の id を集め、重複を報告する */
+function collectIds(
+  items: unknown,
+  path: string,
+  report: (path: string, message: string) => void,
+): Set<string> {
+  const seen = new Set<string>();
+  asArray(items).forEach((item, i) => {
+    if (!isObject(item) || typeof item.id !== 'string') return;
+    if (seen.has(item.id)) report(`${path}[${i}].id`, `id "${item.id}" が重複している`);
+    seen.add(item.id);
+  });
+  return seen;
+}
+
+/** 種別ごとに使わない欄 (DESIGN §5)。special はどちらも使える */
+const UNUSED_FIELD: Record<string, 'episodes' | 'runtimeMinutes'> = {
+  movie: 'episodes',
+  animated_movie: 'episodes',
+  live_series: 'runtimeMinutes',
+  animated_series: 'runtimeMinutes',
+};
+
+/** スキーマでは表せない、作品1件の書き間違いを調べる */
+function checkWork(work: Json, path: string, report: (path: string, message: string) => void): void {
+  if (work.canon === 'main' && work.group === null) {
+    report(`${path}.group`, '本編（canon: main）には group が必要');
+  }
+
+  const unused =
+    typeof work.type === 'string' && Object.hasOwn(UNUSED_FIELD, work.type)
+      ? UNUSED_FIELD[work.type]
+      : undefined;
+  if (unused && work[unused] !== null && work[unused] !== undefined) {
+    report(`${path}.${unused}`, `${String(work.type)} では ${unused} を使わないので null にする`);
+  }
+
+  if (typeof work.positioning === 'string' && work.positioning.trim() === '') {
+    report(`${path}.positioning`, 'positioning が空');
+  }
+
+  const seen = new Set<unknown>();
+  asArray(work.prerequisites).forEach((id, i) => {
+    if (typeof id !== 'string') return;
+    const at = `${path}.prerequisites[${i}]`;
+    if (id === work.id) report(at, `自分自身 "${id}" は前提作品にできない`);
+    if (seen.has(id)) report(at, `作品 "${id}" が2回ある`);
+    seen.add(id);
+  });
+}
+
+/**
+ * id の重複、リンク切れ、書き間違いを調べる。
+ * スキーマ違反があっても残りを一度に表示できるよう、形を決めつけずに読む。
+ */
+function checkContent(data: unknown, report: (path: string, message: string) => void): void {
+  if (!isObject(data)) return;
+
+  const workIds = collectIds(data.works, 'works', report);
+  const groupIds = collectIds(data.groups, 'groups', report);
+  const parentIds = collectIds(data.parents, 'parents', report);
+
+  const checkRef = (value: unknown, known: Set<string>, path: string, kind: string) => {
+    if (typeof value === 'string' && !known.has(value)) {
+      report(path, `${kind} "${value}" が見つからない`);
+    }
+  };
+
+  asArray(data.groups).forEach((group, i) => {
+    if (isObject(group)) checkRef(group.parent, parentIds, `groups[${i}].parent`, '親');
+  });
+
+  asArray(data.works).forEach((work, i) => {
+    if (!isObject(work)) return;
+    checkWork(work, `works[${i}]`, report);
+    checkRef(work.group, groupIds, `works[${i}].group`, 'グループ');
+    asArray(work.prerequisites).forEach((id, j) => {
+      checkRef(id, workIds, `works[${i}].prerequisites[${j}]`, '作品');
+    });
+  });
+
+  if (!isObject(data.defaults)) return;
+  asArray(data.defaults.watched).forEach((id, i) => {
+    checkRef(id, workIds, `defaults.watched[${i}]`, '作品');
+  });
+  collectIds(data.defaults.routes, 'defaults.routes', report);
+  asArray(data.defaults.routes).forEach((route, i) => {
+    if (!isObject(route)) return;
+    asArray(route.items).forEach((item, j) => {
+      if (isObject(item)) {
+        checkRef(item.workId, workIds, `defaults.routes[${i}].items[${j}].workId`, '作品');
+      }
+    });
+  });
+}
+
+/** スキーマ、id の重複、リンク切れ、書き間違いをファイル全体で調べる */
+export function checkSeries(sources: readonly SeriesSource[]): CheckResult {
+  const series: Series[] = [];
+  const issues: Issue[] = [];
+  const seriesFiles = new Map<string, string>();
+
+  for (const { file, data } of sources) {
+    const before = issues.length;
+    const report = (path: string, message: string) => {
+      issues.push({ file, path, message });
+    };
+
+    const parsed = seriesSchema.safeParse(data);
+    if (!parsed.success) {
+      for (const issue of parsed.error.issues) report(formatPath(issue.path), issue.message);
+    }
+
+    checkContent(data, report);
+
+    if (isObject(data) && typeof data.id === 'string') {
+      const other = seriesFiles.get(data.id);
+      if (other === undefined) seriesFiles.set(data.id, file);
+      else report('id', `シリーズ id "${data.id}" が ${other} と重複している`);
+    }
+
+    if (parsed.success && issues.length === before) series.push(parsed.data);
+  }
+
+  return { series, issues };
+}

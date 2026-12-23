@@ -41,7 +41,14 @@ ARCHITECTURE §7 のとおり。`src/lib/` は React に依存させない。
 | URL | `#/<シリーズid>`、`#/<シリーズid>/work/<作品id>` |
 | 作品の `id` | 視聴記録のキー。公開後は変えない |
 
-`npm run validate` は、スキーマ違反、`id` の重複、`group`・`prerequisites`・`defaults` のリンク切れを見つけたら、場所を表示して終了コード 1 で終わる。
+`npm run validate` は、スキーマ違反、`id` の重複、`group`・`prerequisites`・`defaults` のリンク切れを見つけたら、場所を表示して終了コード 1 で終わる。次の書き間違いも同じ扱いにする。
+
+- 本編（`canon: main`）なのに `group` が `null`
+- 使わない欄に値がある。`movie` と `animated_movie` では `episodes`、`live_series` と `animated_series` では `runtimeMinutes` が対象。`special` はどちらも使ってよい
+- `positioning` が空
+- `prerequisites` に自分自身か、同じ作品が2回ある
+
+使う欄が `null` なのは、未確認の値として許す。
 
 ## 6. 各部品の仕様
 画面は ARCHITECTURE §4、進捗の分母は §5、データの調べ方は §6 に従う。

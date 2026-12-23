@@ -1,0 +1,66 @@
+import { describe, expect, it } from 'vitest';
+import broken from '../test/fixtures/broken/sample.json';
+import valid from '../test/fixtures/valid/sample.json';
+import { checkSeries } from './integrity';
+import { loadSeries } from './loadSeries';
+
+const paths = (data: unknown) =>
+  checkSeries([{ file: 'a.json', data }]).issues.map((i) => i.path);
+
+describe('整合検査', () => {
+  it('正しいデータは問題なし', () => {
+    const result = checkSeries([{ file: 'sample.json', data: valid }]);
+    expect(result.issues).toEqual([]);
+    expect(result.series).toHaveLength(1);
+  });
+
+  it('スキーマ違反、重複、リンク切れを全部まとめて返す', () => {
+    const found = paths(broken);
+    for (const path of [
+      'works[1].id',
+      'works[2].group',
+      'works[2].prerequisites[0]',
+      'works[3].releaseDate',
+      'groups[1].parent',
+      'defaults.watched[0]',
+      'defaults.routes[0].items[0].workId',
+    ]) {
+      expect(found).toContain(path);
+    }
+    expect(checkSeries([{ file: 'a.json', data: broken }]).series).toEqual([]);
+  });
+
+  it('グループ・親・ルートの id の重複', () => {
+    const data = structuredClone(valid);
+    data.groups.push(data.groups[0]!);
+    data.parents.push(data.parents[0]!);
+    data.defaults.routes.push(data.defaults.routes[0]!);
+    expect(paths(data)).toEqual(['groups[2].id', 'parents[1].id', 'defaults.routes[1].id']);
+  });
+
+  it('シリーズ id の重複は2つ目のファイルで報告する', () => {
+    const result = checkSeries([
+      { file: 'a.json', data: valid },
+      { file: 'b.json', data: valid },
+    ]);
+    expect(result.issues).toHaveLength(1);
+    expect(result.issues[0]).toMatchObject({ file: 'b.json', path: 'id' });
+    expect(result.series).toHaveLength(1);
+  });
+
+  it('つづりを間違えた項目を見つける', () => {
+    const data = { ...valid, timeLineLabel: 'x' };
+    expect(checkSeries([{ file: 'a.json', data }]).issues).toHaveLength(1);
+  });
+
+  it('形がまったく違っても落ちない', () => {
+    for (const data of [null, [], 'x', 1, { works: 'x', defaults: null }]) {
+      expect(paths(data).length).toBeGreaterThan(0);
+    }
+  });
+
+  it('loadSeries はパスからファイル名を取る', () => {
+    const result = loadSeries({ './data/bad.json': {} });
+    expect(result.issues[0]?.file).toBe('bad.json');
+  });
+});
