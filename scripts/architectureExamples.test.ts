@@ -6,8 +6,8 @@ import { savedStateSchema } from '../src/schema';
 // 仕様書の JSON 例と実装のスキーマがずれていないかを確かめる
 const doc = readFileSync(new URL('../docs/ARCHITECTURE.md', import.meta.url), 'utf8');
 const [seriesExample, workExample, stateExample] = [...doc.matchAll(/```jsonc\n([\s\S]*?)```/g)].map(
-  // 例の中の文字列に // は含まれないので、行末コメントはこれで落とせる
-  (match) => JSON.parse(match[1]!.replace(/\s*\/\/.*$/gm, '')),
+  // 例の中の文字列の // は URL の "https://" だけなので、":" の直後でない // をコメントとして落とす
+  (match) => JSON.parse(match[1]!.replace(/\s*(?<!:)\/\/.*$/gm, '')),
 );
 
 /** 例が参照している作品とグループを、ダミーで補う */

@@ -468,6 +468,25 @@ describe('起動時から読めないデータがあり、保存先に書けな�
   });
 });
 
+describe('起動時に読めなかったデータが、別タブで直った場合', () => {
+  it.each(['refresh', 'toggle'] as const)('%s で読んだあとは、起動時の扱いをやめる', (how) => {
+    const raw = '{"version":2}';
+    const fake = fakeStorage(raw);
+    fake.fail.write = true;
+    const a = open(fake.port);
+    fake.fail.write = false;
+    fake.data.set(STORAGE_KEY, JSON.stringify(createInitialState([sample])));
+    if (how === 'refresh') a.refresh();
+    else a.toggle(sample.id, 'x');
+
+    // 同じ文字列がまた現れたら、新しい版の別タブが書いたもの
+    fake.data.set(STORAGE_KEY, raw);
+    a.toggle(sample.id, 'y');
+    expect(fake.data.get(STORAGE_KEY)).toBe(raw);
+    expect(a.getSnapshot().problem).toBe('newer-version');
+  });
+});
+
 describe('refresh と未保存の変更', () => {
   it('警告を消さず、変更も捨てない', () => {
     const fake = fakeStorage();

@@ -84,6 +84,7 @@ export function createTrackerStore({ storage, series, getToday }: Options) {
       const parsed = parseSavedState(raw);
       if (parsed.ok) {
         stored = parsed.state;
+        unreadAtLoad = null;
         base = seedState(stored, series);
       } else {
         if (!started) unreadAtLoad = raw;
@@ -160,6 +161,7 @@ export function createTrackerStore({ storage, series, getToday }: Options) {
       if (!current || current.raw === null) return;
       const parsed = parseSavedState(current.raw);
       if (parsed.ok) {
+        unreadAtLoad = null;
         base = seedState(parsed.state, series);
         publish(pending.length === 0 ? { problem: null } : {});
       } else if (parsed.reason === 'unknown-version' && current.raw !== unreadAtLoad) {

@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react';
+import { useId, useState, type ReactNode } from 'react';
 import { formatDateJa } from '../lib/date';
 import { prerequisiteWorks, routesContaining } from '../lib/detail';
 import { isUnreleased } from '../lib/release';
@@ -45,6 +45,43 @@ function SpoilerFields({ series, work }: { series: Series; work: Work }) {
       </Field>
       {work.relatedNote && <Field label="本編との関係">{work.relatedNote}</Field>}
     </dl>
+  );
+}
+
+/** 公式ページへのリンク。外部サイトなので新しいタブで開く */
+function Links({ links, maySpoil }: { links: Work['links']; maySpoil: boolean }) {
+  const warningId = useId();
+
+  return (
+    <section className="border-t border-line py-3">
+      <h3 className="text-xs font-bold text-muted">公式ページ（外部サイト）</h3>
+      {maySpoil && (
+        <p id={warningId} className="mt-1 text-sm text-muted">
+          リンク先にはネタバレがあるかもしれません。
+        </p>
+      )}
+      <ul className="mt-2 space-y-2">
+        {links.map((link) => (
+          <li key={link.url}>
+            <a
+              href={link.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-describedby={maySpoil ? warningId : undefined}
+              className="flex min-h-12 items-center gap-3 rounded-xl border border-control px-4 py-2"
+            >
+              <span className="min-w-0 flex-1 font-bold [overflow-wrap:anywhere]">
+                {link.label}
+              </span>
+              <span aria-hidden="true" className="shrink-0 text-xs font-bold text-muted">
+                新しいタブ ↗
+              </span>
+              <span className="sr-only">（外部サイトを新しいタブで開く）</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
@@ -155,6 +192,13 @@ function SheetBody({ series, work, routes, row }: Omit<Props, 'onClose'>) {
             ))}
           </ul>
         </section>
+      )}
+
+      {work.links.length > 0 && (
+        <Links
+          links={work.links}
+          maySpoil={isConcealed(row.watched, work.id, row.hideSpoilers)}
+        />
       )}
     </>
   );

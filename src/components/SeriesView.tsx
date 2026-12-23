@@ -43,9 +43,10 @@ type Props = {
 export function SeriesView(props: Props) {
   const { series, routes, sortKey, onSortChange, row, generation } = props;
   const openedWork = series.works.find((w) => w.id === props.openedWorkId);
-  const { undo, setUndo, visible, setHovered, setFocused } = useUndo(
+  const { undo, setUndo, shown, setHovered, setFocused } = useUndo(
     openedWork !== undefined,
     props.settingsOpen,
+    (pending) => stillStands(pending, row.watched, generation),
   );
   const [filters, setFilters] = useState<Filters>(NO_FILTERS);
   const sections = filterSections(arrangeWorks(series, sortKey), filters, {
@@ -73,10 +74,7 @@ export function SeriesView(props: Props) {
     if (ids) focusAfterRemoval(neighborAfterRemoval(ids, workId), fromKeyboard);
   };
 
-  const undoWork =
-    undo && stillStands(undo, row.watched, generation)
-      ? series.works.find((w) => w.id === undo.workId)
-      : undefined;
+  const undoWork = shown ? series.works.find((w) => w.id === undo?.workId) : undefined;
 
   return (
     <>
@@ -118,7 +116,7 @@ export function SeriesView(props: Props) {
         {props.notice}
         {/* 読み上げに伝わるように、枠は常に置いておく */}
         <div role="status">
-          {undo && undoWork && visible && (
+          {undo && undoWork && (
             <UndoToast
               key={undo.workId}
               title={undoWork.titleJa}

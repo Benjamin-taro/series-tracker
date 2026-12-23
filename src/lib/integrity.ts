@@ -81,6 +81,32 @@ function checkWork(work: Json, path: string, report: (path: string, message: str
     if (seen.has(id)) report(at, `作品 "${id}" が2回ある`);
     seen.add(id);
   });
+
+  checkLinks(work.links, `${path}.links`, report);
+}
+
+/** 同じ作品の中で url と label が重ならないようにする */
+function checkLinks(
+  links: unknown,
+  path: string,
+  report: (path: string, message: string) => void,
+): void {
+  const urls = new Set<string>();
+  const labels = new Set<string>();
+  asArray(links).forEach((link, i) => {
+    if (!isObject(link)) return;
+    const { url, label } = link;
+    if (typeof url === 'string') {
+      // 大文字小文字や末尾の "/" の書き方だけが違うものは同じとみなす
+      const key = URL.canParse(url) ? new URL(url).href : url;
+      if (urls.has(key)) report(`${path}[${i}].url`, `url "${url}" が2回ある`);
+      urls.add(key);
+    }
+    if (typeof label === 'string') {
+      if (labels.has(label)) report(`${path}[${i}].label`, `label "${label}" が2回ある`);
+      labels.add(label);
+    }
+  });
 }
 
 /**

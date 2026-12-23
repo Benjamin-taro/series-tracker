@@ -18,6 +18,24 @@ export const timelineSchema = z.strictObject({
   note: z.string().nullable().optional(),
 });
 
+/**
+ * https の URL だけを通す。javascript: などを画面に出さないための検査。
+ * URL は "https:example.com" や前後の空白も受け付けるので、書き方も見る。
+ */
+const httpsUrlSchema = z.string().superRefine((value, context) => {
+  const message = !/^https:\/\/\S+$/i.test(value)
+    ? 'url は https:// で始める'
+    : URL.canParse(value)
+      ? null
+      : 'https の URL として読めない';
+  if (message) context.addIssue({ code: 'custom', message });
+});
+
+export const linkSchema = z.strictObject({
+  label: z.string().min(1),
+  url: httpsUrlSchema,
+});
+
 export const workSchema = z.strictObject({
   id: idSchema,
   titleJa: z.string().min(1),
@@ -35,6 +53,7 @@ export const workSchema = z.strictObject({
   prerequisites: z.array(idSchema),
   canon: canonSchema,
   relatedNote: z.string().nullable(),
+  links: z.array(linkSchema).default([]),
 });
 
 export const groupSchema = z.strictObject({
