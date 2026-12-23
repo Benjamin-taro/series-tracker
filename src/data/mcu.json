@@ -73,7 +73,17 @@
       "positioning": "ミュータントのチームX-MENの戦いを描く映画シリーズの第1作。人類との共存をめぐる対立が始まる。",
       "prerequisites": [],
       "canon": "related",
-      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。『ドゥームズデイ』に登場するプロフェッサーXが出ている。"
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。『ドゥームズデイ』に登場するプロフェッサーXが出ている。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/x-men"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d"
+        }
+      ]
     },
     {
       "id": "x2",
@@ -100,7 +110,17 @@
         "x-men"
       ],
       "canon": "related",
-      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。『ドゥームズデイ』に登場するプロフェッサーXが出ている。"
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。『ドゥームズデイ』に登場するプロフェッサーXが出ている。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/x-men2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-54748282-5bf7-496c-8db9-a9aa3b7f57ac"
+        }
+      ]
     },
     {
       "id": "iron-man",
@@ -126,7 +146,17 @@
       "positioning": "兵器会社の社長トニー・スタークがパワードスーツを作り、ヒーローになる。MCUの第1作。",
       "prerequisites": [],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/ironman"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-0c520152-b81f-4c20-9310-003debd1947e"
+        }
+      ]
     },
     {
       "id": "incredible-hulk",
@@ -153,7 +183,17 @@
       "positioning": "怒ると巨大化する体になった科学者バナーが、軍に追われながら治療法を探す。『ブレイブ・ニュー・ワールド』にもつながる一作。",
       "prerequisites": [],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/hulk"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-30d00f7b-331a-4f43-b9e1-1989d39cb1a3"
+        }
+      ]
     },
     {
       "id": "iron-man-2",
@@ -184,7 +224,17 @@
         "iron-man"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/ironman2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-85c5529d-c053-4fa4-9957-4906eb5aedc6"
+        }
+      ]
     },
     {
       "id": "thor",
@@ -211,7 +261,17 @@
       "positioning": "神の国アスガルドの戦士ソーが力を奪われ、地球へ追放される。ソーとロキの物語の始まり。",
       "prerequisites": [],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/thor"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-479d41e3-8438-4ba4-b93d-8223220e069c"
+        }
+      ]
     },
     {
       "id": "captain-america-the-first-avenger",
@@ -238,7 +298,17 @@
       "positioning": "第二次世界大戦中、青年スティーブが超人兵士となり悪の組織ヒドラに挑む。キャップの原点。",
       "prerequisites": [],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/captain-america1"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-8e68c43a-117c-4f4d-b217-0db106a1a614"
+        }
+      ]
     },
     {
       "id": "avengers",
@@ -273,7 +343,17 @@
         "incredible-hulk"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/avengers1"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-3a5596d6-5133-4a8e-8d21-00e1531a4e0f"
+        }
+      ]
     },
     {
       "id": "iron-man-3",
@@ -304,7 +384,17 @@
         "avengers"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/ironman3"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-e8569c2d-85ec-42a4-8811-b2618d494a40"
+        }
+      ]
     },
     {
       "id": "thor-the-dark-world",
@@ -334,7 +424,17 @@
         "avengers"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/thor-the-dark-world"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-7c4f4e28-4152-4f64-90ec-8b7f682c33d4"
+        }
+      ]
     },
     {
       "id": "captain-america-the-winter-soldier",
@@ -365,7 +465,17 @@
         "avengers"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/captain-america2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-ef333a5c-b855-4d3e-a7d9-d9e142b6dc7d"
+        }
+      ]
     },
     {
       "id": "guardians-of-the-galaxy",
@@ -393,7 +503,17 @@
       "positioning": "宇宙のはみ出し者たちが、強大な力を秘めたオーブを巡ってチームになる。宇宙編の始まり。",
       "prerequisites": [],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/gog"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-c9ee959b-7249-4a4c-9708-9ffd1ddb00f1"
+        }
+      ]
     },
     {
       "id": "daredevil-s1",
@@ -420,7 +540,17 @@
       "positioning": "昼は弁護士、夜は覆面の自警団員となるマットの物語の始まり。旧Netflixドラマ群の第1作。",
       "prerequisites": [],
       "canon": "related",
-      "relatedNote": "旧Netflixドラマの関連作で、『デアデビル：ボーン・アゲイン』の前提になる作品。"
+      "relatedNote": "旧Netflixドラマの関連作で、『デアデビル：ボーン・アゲイン』の前提になる作品。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/daredevil1"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-b03f0bdc-ebd5-44df-a16a-1a180a88873a"
+        }
+      ]
     },
     {
       "id": "avengers-age-of-ultron",
@@ -453,7 +583,17 @@
         "captain-america-the-winter-soldier"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/avengers-age-of-ultron"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-42329b99-0953-4f1a-9420-a0dbf7733e95"
+        }
+      ]
     },
     {
       "id": "ant-man",
@@ -480,7 +620,17 @@
       "positioning": "仕事も家庭も失ったスコットが、体を縮めるスーツを託される。アントマンの物語の始まり。",
       "prerequisites": [],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/antman"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-af42798c-b9db-457f-b748-5e1f029c1ece"
+        }
+      ]
     },
     {
       "id": "jessica-jones-s1",
@@ -508,7 +658,17 @@
       "positioning": "ヒーローを辞めて私立探偵になったジェシカが、過去と向き合う物語の始まり。",
       "prerequisites": [],
       "canon": "related",
-      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/jessica-jones"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-6e31f304-024a-41a2-97a5-5a7ced0345a8"
+        }
+      ]
     },
     {
       "id": "daredevil-s2",
@@ -538,7 +698,17 @@
         "daredevil-s1"
       ],
       "canon": "related",
-      "relatedNote": "旧Netflixドラマの関連作で、『デアデビル：ボーン・アゲイン』の前提になる作品。"
+      "relatedNote": "旧Netflixドラマの関連作で、『デアデビル：ボーン・アゲイン』の前提になる作品。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/daredevil2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-b03f0bdc-ebd5-44df-a16a-1a180a88873a"
+        }
+      ]
     },
     {
       "id": "captain-america-civil-war",
@@ -570,7 +740,17 @@
         "ant-man"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/civilwar"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-2bd19267-1387-4b51-98e6-5189ff28e9c9"
+        }
+      ]
     },
     {
       "id": "luke-cage-s1",
@@ -600,7 +780,17 @@
         "jessica-jones-s1"
       ],
       "canon": "related",
-      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/luke-cage"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-0e8ba0c3-47da-44d4-bab5-1c6f5d6e61a0"
+        }
+      ]
     },
     {
       "id": "doctor-strange",
@@ -628,7 +818,17 @@
       "positioning": "事故で手の自由を失った天才外科医が、魔術を学んで世界を守る。魔術の物語の始まり。",
       "prerequisites": [],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/dr-strange"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-43a741e8-2369-4577-9bec-ef94f4aaae0b"
+        }
+      ]
     },
     {
       "id": "iron-fist-s1",
@@ -655,7 +855,17 @@
       "positioning": "死んだと思われていたダニーが15年ぶりにニューヨークへ戻る。『ザ・ディフェンダーズ』の4人目の物語。",
       "prerequisites": [],
       "canon": "related",
-      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/iron-fist"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-d251acf8-4a1a-48d1-b3b7-d9513afeaac0"
+        }
+      ]
     },
     {
       "id": "guardians-of-the-galaxy-vol-2",
@@ -686,7 +896,17 @@
         "guardians-of-the-galaxy"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/gog-remix"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-9fcd7087-c151-49dc-aeb9-b2f9943fd4e6"
+        }
+      ]
     },
     {
       "id": "spider-man-homecoming",
@@ -714,7 +934,17 @@
         "captain-america-civil-war"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "ソニー・ピクチャーズ公式サイト",
+          "url": "https://www.sonypictures.jp/he/2004803"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-d285316b-e1ea-4b50-933a-bb5fd13549c1"
+        }
+      ]
     },
     {
       "id": "defenders-s1",
@@ -747,7 +977,13 @@
         "iron-fist-s1"
       ],
       "canon": "related",
-      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-61687bed-4a66-4657-9252-df80ca1d1fbc"
+        }
+      ]
     },
     {
       "id": "thor-ragnarok",
@@ -779,7 +1015,17 @@
         "avengers-age-of-ultron"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/thor-br"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-766280de-0c00-4781-a388-2c85c5b4e259"
+        }
+      ]
     },
     {
       "id": "punisher-s1",
@@ -809,7 +1055,13 @@
         "daredevil-s2"
       ],
       "canon": "related",
-      "relatedNote": "旧Netflixドラマの関連作で、『パニッシャー：ワン・ラスト・キル』の前提になる作品。"
+      "relatedNote": "旧Netflixドラマの関連作で、『パニッシャー：ワン・ラスト・キル』の前提になる作品。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-bbe154ae-af21-49dd-8129-90077e61c991"
+        }
+      ]
     },
     {
       "id": "black-panther",
@@ -839,7 +1091,17 @@
         "captain-america-civil-war"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/blackpanther"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-8904b1b5-da2c-4ff1-b389-dc81825559fd"
+        }
+      ]
     },
     {
       "id": "jessica-jones-s2",
@@ -869,7 +1131,13 @@
         "defenders-s1"
       ],
       "canon": "related",
-      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-6e31f304-024a-41a2-97a5-5a7ced0345a8"
+        }
+      ]
     },
     {
       "id": "avengers-infinity-war",
@@ -904,7 +1172,17 @@
         "black-panther"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/avengers-iw"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-9a136e06-852a-41bf-b71d-fa061cb43225"
+        }
+      ]
     },
     {
       "id": "luke-cage-s2",
@@ -935,7 +1213,13 @@
         "defenders-s1"
       ],
       "canon": "related",
-      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-0e8ba0c3-47da-44d4-bab5-1c6f5d6e61a0"
+        }
+      ]
     },
     {
       "id": "ant-man-and-the-wasp",
@@ -966,7 +1250,17 @@
         "avengers-infinity-war"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/antman-wasp"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-3533ca7b-e187-4bf5-a65c-7c903cd2d4ad"
+        }
+      ]
     },
     {
       "id": "iron-fist-s2",
@@ -997,7 +1291,13 @@
         "defenders-s1"
       ],
       "canon": "related",
-      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-d251acf8-4a1a-48d1-b3b7-d9513afeaac0"
+        }
+      ]
     },
     {
       "id": "daredevil-s3",
@@ -1027,7 +1327,13 @@
         "defenders-s1"
       ],
       "canon": "related",
-      "relatedNote": "旧Netflixドラマの関連作で、『デアデビル：ボーン・アゲイン』の前提になる作品。"
+      "relatedNote": "旧Netflixドラマの関連作で、『デアデビル：ボーン・アゲイン』の前提になる作品。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-b03f0bdc-ebd5-44df-a16a-1a180a88873a"
+        }
+      ]
     },
     {
       "id": "punisher-s2",
@@ -1056,7 +1362,13 @@
         "punisher-s1"
       ],
       "canon": "related",
-      "relatedNote": "旧Netflixドラマの関連作で、『パニッシャー：ワン・ラスト・キル』の前提になる作品。"
+      "relatedNote": "旧Netflixドラマの関連作で、『パニッシャー：ワン・ラスト・キル』の前提になる作品。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-bbe154ae-af21-49dd-8129-90077e61c991"
+        }
+      ]
     },
     {
       "id": "captain-marvel",
@@ -1085,7 +1397,17 @@
         "avengers-infinity-war"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/captain-marvel"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-1e383a14-1ea6-4345-9ab8-fd37618669af"
+        }
+      ]
     },
     {
       "id": "avengers-endgame",
@@ -1118,7 +1440,17 @@
         "captain-marvel"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/avengers-endgame"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-b39aa962-be56-4b09-a536-98617031717f"
+        }
+      ]
     },
     {
       "id": "jessica-jones-s3",
@@ -1147,7 +1479,13 @@
         "jessica-jones-s2"
       ],
       "canon": "related",
-      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。"
+      "relatedNote": "Netflixで配信された旧マーベルドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-6e31f304-024a-41a2-97a5-5a7ced0345a8"
+        }
+      ]
     },
     {
       "id": "spider-man-far-from-home",
@@ -1177,7 +1515,17 @@
         "avengers-endgame"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "ソニー・ピクチャーズ公式サイト",
+          "url": "https://www.sonypictures.jp/he/2313346"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-6e497c43-d4da-4e12-b100-d4d38dc2a7ff"
+        }
+      ]
     },
     {
       "id": "wandavision-s1",
@@ -1209,7 +1557,17 @@
         "avengers-endgame"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/wandavision"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-90affd1f-0851-48bc-9cab-c142d5c9c20c"
+        }
+      ]
     },
     {
       "id": "falcon-and-the-winter-soldier-s1",
@@ -1242,7 +1600,17 @@
         "avengers-endgame"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/falcon-and-winter-soldier"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-3c08a31a-2350-4aaf-90d0-88def4c551bf"
+        }
+      ]
     },
     {
       "id": "loki-s1",
@@ -1272,7 +1640,17 @@
         "avengers-endgame"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/loki"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+        }
+      ]
     },
     {
       "id": "black-widow",
@@ -1303,7 +1681,17 @@
         "avengers-endgame"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/blackwidow"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-d9cd6bd1-bcf8-4a3b-8f92-0fdd4f79ac08"
+        }
+      ]
     },
     {
       "id": "what-if-s1",
@@ -1333,7 +1721,13 @@
         "avengers-endgame"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-fc588cfe-ff2b-4a44-abbd-d76359ce778f"
+        }
+      ]
     },
     {
       "id": "shang-chi-and-the-legend-of-the-ten-rings",
@@ -1361,7 +1755,17 @@
       "positioning": "過去から逃げて暮らすシャン・チーが、父と伝説の腕輪テン・リングスに向き合う、新ヒーローの始まり。",
       "prerequisites": [],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/shang-chi"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-92243dd0-bcfe-4365-ae76-1fa3cf1a2ab9"
+        }
+      ]
     },
     {
       "id": "eternals",
@@ -1392,7 +1796,17 @@
         "avengers-endgame"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/eternals"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-b042efa2-6650-48fd-bf35-ea285a5a5649"
+        }
+      ]
     },
     {
       "id": "hawkeye-s1",
@@ -1423,7 +1837,17 @@
         "black-widow"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/hawkeye"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-128482e8-a9bc-4289-9c0d-83a975d823f3"
+        }
+      ]
     },
     {
       "id": "spider-man-no-way-home",
@@ -1455,7 +1879,17 @@
         "doctor-strange"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "ソニー・ピクチャーズ公式サイト",
+          "url": "https://www.sonypictures.jp/he/11166654"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-295fb45a-c8bb-477e-816f-b0706b4d9984"
+        }
+      ]
     },
     {
       "id": "moon-knight-s1",
@@ -1483,7 +1917,17 @@
       "positioning": "夢と現実の区別に悩むスティーヴンが、エジプトの神々をめぐる戦いに巻き込まれる。新ヒーローの始まり。",
       "prerequisites": [],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/moon-knight"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-330062c7-20c5-45e1-b6c5-e1e096055d75"
+        }
+      ]
     },
     {
       "id": "doctor-strange-in-the-multiverse-of-madness",
@@ -1517,7 +1961,17 @@
         "spider-man-no-way-home"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/dr-strange2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-6fe6062c-2499-4f44-a48a-fc93f59cb504"
+        }
+      ]
     },
     {
       "id": "ms-marvel-s1",
@@ -1547,7 +2001,13 @@
         "avengers-endgame"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-7bf8d7e6-9739-4fee-86c0-f4afc48b152c"
+        }
+      ]
     },
     {
       "id": "thor-love-and-thunder",
@@ -1579,7 +2039,17 @@
         "avengers-endgame"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/thor-love-and-thunder"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-0007d7a0-2515-411e-9294-2de6a7b8d00e"
+        }
+      ]
     },
     {
       "id": "i-am-groot-s1",
@@ -1605,7 +2075,13 @@
         "guardians-of-the-galaxy"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-38f451b9-22df-4784-b580-4e4db4b92dba"
+        }
+      ]
     },
     {
       "id": "she-hulk-attorney-at-law-s1",
@@ -1636,7 +2112,13 @@
         "avengers-endgame"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-b1c3c897-b925-4236-88e4-1ceed3623a46"
+        }
+      ]
     },
     {
       "id": "werewolf-by-night",
@@ -1662,7 +2144,13 @@
       "positioning": "強力な遺品の後継者を決める夜に、モンスターハンターたちが集う。MCUの怪奇な一面を描く特別編。",
       "prerequisites": [],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-ad2fd4e8-062b-45b9-b2c5-8b8779873e48"
+        }
+      ]
     },
     {
       "id": "black-panther-wakanda-forever",
@@ -1694,7 +2182,17 @@
         "avengers-endgame"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/blackpanther-wf"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-86e14fdb-3841-4282-ad38-07c8c4aab4b6"
+        }
+      ]
     },
     {
       "id": "guardians-of-the-galaxy-holiday-special",
@@ -1726,7 +2224,13 @@
         "avengers-endgame"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-1a15fe60-3236-4242-a699-a4e3392cf112"
+        }
+      ]
     },
     {
       "id": "ant-man-and-the-wasp-quantumania",
@@ -1760,7 +2264,17 @@
         "loki-s1"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/antman-wasp-qm"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-eb1453f3-48aa-4af0-85f5-8ca4916c7415"
+        }
+      ]
     },
     {
       "id": "guardians-of-the-galaxy-vol-3",
@@ -1794,7 +2308,17 @@
         "guardians-of-the-galaxy-holiday-special"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/gog-vol3"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-820f0ded-3254-42c5-a7e4-7c044ff6dd65"
+        }
+      ]
     },
     {
       "id": "secret-invasion-s1",
@@ -1824,7 +2348,13 @@
         "spider-man-far-from-home"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-4cfe6313-7f5e-4544-af84-d31bf718f65a"
+        }
+      ]
     },
     {
       "id": "i-am-groot-s2",
@@ -1851,7 +2381,13 @@
         "guardians-of-the-galaxy-vol-2"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-38f451b9-22df-4784-b580-4e4db4b92dba"
+        }
+      ]
     },
     {
       "id": "loki-s2",
@@ -1880,7 +2416,17 @@
         "loki-s1"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/loki2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+        }
+      ]
     },
     {
       "id": "the-marvels",
@@ -1912,7 +2458,17 @@
         "ms-marvel-s1"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/marvels"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-75c90eca-8969-4edb-ac1a-7165cff2671c"
+        }
+      ]
     },
     {
       "id": "what-if-s2",
@@ -1941,7 +2497,13 @@
         "what-if-s1"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-fc588cfe-ff2b-4a44-abbd-d76359ce778f"
+        }
+      ]
     },
     {
       "id": "echo-s1",
@@ -1969,7 +2531,13 @@
         "hawkeye-s1"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-3c9aa47d-88c2-455b-a63b-4be76b666a55"
+        }
+      ]
     },
     {
       "id": "x-men-97-s1",
@@ -1994,7 +2562,13 @@
       "positioning": "1990年代を舞台に、人類を守ってきたX-MENの新たな戦いが始まるアニメシリーズ。",
       "prerequisites": [],
       "canon": "non_canon",
-      "relatedNote": "1990年代のアニメ版『X-MEN』の続編で、MCU本編とは別の時間軸の作品。"
+      "relatedNote": "1990年代のアニメ版『X-MEN』の続編で、MCU本編とは別の時間軸の作品。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-8dc91ed4-cdca-4fab-9723-d3d42f382d34"
+        }
+      ]
     },
     {
       "id": "deadpool-and-wolverine",
@@ -2024,7 +2598,17 @@
         "loki-s2"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/deadpool-and-wolverine"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-120ae1e6-2240-4924-a4ce-f8de6e28b0b1"
+        }
+      ]
     },
     {
       "id": "agatha-all-along-s1",
@@ -2054,7 +2638,13 @@
         "wandavision-s1"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-5e474669-a4a2-4b90-a928-5ae7f845090c"
+        }
+      ]
     },
     {
       "id": "what-if-s3",
@@ -2083,7 +2673,13 @@
         "what-if-s2"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-fc588cfe-ff2b-4a44-abbd-d76359ce778f"
+        }
+      ]
     },
     {
       "id": "your-friendly-neighborhood-spider-man-s1",
@@ -2107,7 +2703,13 @@
       "positioning": "高校生のピーターがスパイダーマンへの道を歩み始める、新たなアニメシリーズの第1作。",
       "prerequisites": [],
       "canon": "non_canon",
-      "relatedNote": "MCU本編とは別の世界を舞台にした、独立したスパイダーマンの物語。"
+      "relatedNote": "MCU本編とは別の世界を舞台にした、独立したスパイダーマンの物語。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-b1417e49-48ad-4827-bfd6-94580ecbecd7"
+        }
+      ]
     },
     {
       "id": "captain-america-brave-new-world",
@@ -2138,7 +2740,17 @@
         "eternals"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/captain-america-bnw"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-3064ac7f-ef4d-4f89-b92f-b5524da92a72"
+        }
+      ]
     },
     {
       "id": "daredevil-born-again-s1",
@@ -2170,7 +2782,13 @@
         "echo-s1"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-85e7a914-c8e6-41db-95df-c740dc2cf1b7"
+        }
+      ]
     },
     {
       "id": "thunderbolts",
@@ -2203,7 +2821,17 @@
         "ant-man-and-the-wasp"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/thunderbolts"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-f51dce23-7d8f-490a-9f0c-be1b5432c2a9"
+        }
+      ]
     },
     {
       "id": "ironheart-s1",
@@ -2231,7 +2859,13 @@
         "black-panther-wakanda-forever"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-b2b50b9a-a055-4b31-a609-8ec46f3add98"
+        }
+      ]
     },
     {
       "id": "fantastic-four-first-steps",
@@ -2260,7 +2894,17 @@
       "positioning": "フェーズ6の映画第1作。別の地球で活躍する4人が脅威に挑む。『ドゥームズデイ』の前に観たい。",
       "prerequisites": [],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/fantastic4"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-2142a7a9-4c49-438d-a492-296c4e08b714"
+        }
+      ]
     },
     {
       "id": "eyes-of-wakanda-s1",
@@ -2288,7 +2932,13 @@
         "black-panther"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-8d16eb3d-b7e5-4c43-abda-a281be4d284a"
+        }
+      ]
     },
     {
       "id": "marvel-zombies-s1",
@@ -2317,7 +2967,13 @@
         "what-if-s1"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-d274138a-7c29-4ddf-9ea2-2f9d3c1a24a0"
+        }
+      ]
     },
     {
       "id": "wonder-man-s1",
@@ -2346,7 +3002,13 @@
         "shang-chi-and-the-legend-of-the-ten-rings"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-25ee768f-06e3-491c-ad8f-876b4c87ac42"
+        }
+      ]
     },
     {
       "id": "daredevil-born-again-s2",
@@ -2376,7 +3038,13 @@
         "daredevil-born-again-s1"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-85e7a914-c8e6-41db-95df-c740dc2cf1b7"
+        }
+      ]
     },
     {
       "id": "punisher-one-last-kill",
@@ -2405,7 +3073,13 @@
         "daredevil-born-again-s1"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-c5b69f75-f159-4749-873d-9a1d1a4eb878"
+        }
+      ]
     },
     {
       "id": "x-men-97-s2",
@@ -2432,7 +3106,13 @@
         "x-men-97-s1"
       ],
       "canon": "non_canon",
-      "relatedNote": "1990年代のアニメ版『X-MEN』の続編で、MCU本編とは別の時間軸の作品。"
+      "relatedNote": "1990年代のアニメ版『X-MEN』の続編で、MCU本編とは別の時間軸の作品。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-8dc91ed4-cdca-4fab-9723-d3d42f382d34"
+        }
+      ]
     },
     {
       "id": "spider-man-brand-new-day",
@@ -2464,7 +3144,13 @@
         "spider-man-no-way-home"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "ソニー・ピクチャーズ公式サイト",
+          "url": "https://www.sonypictures.jp/he/11346502"
+        }
+      ]
     },
     {
       "id": "visionquest-s1",
@@ -2493,7 +3179,13 @@
         "agatha-all-along-s1"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-8744ec55-8d14-4631-99b4-c889a2d6013f"
+        }
+      ]
     },
     {
       "id": "avengers-doomsday",
@@ -2528,7 +3220,13 @@
         "loki-s2"
       ],
       "canon": "main",
-      "relatedNote": null
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/movie/avengers-doomsday"
+        }
+      ]
     }
   ],
   "defaults": {
