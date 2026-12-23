@@ -1,0 +1,74 @@
+import { boxProgress, groupProgress, type Progress } from '../lib/progress';
+import type { Section } from '../lib/sort';
+import type { Work } from '../schema';
+import { CANON_LABEL } from './labels';
+import { WorkRow, type RowContext } from './WorkRow';
+
+type Props = RowContext & {
+  sections: readonly Section[];
+  /** 見出しの進捗は、絞り込む前の全作品から出す */
+  allWorks: readonly Work[];
+};
+
+function headingOf(
+  section: Section,
+  allWorks: readonly Work[],
+  context: RowContext,
+): { title: string; progress: Progress } | null {
+  switch (section.kind) {
+    case 'group':
+      return {
+        title: section.group.label,
+        progress: groupProgress(allWorks, section.group.id, context.watched),
+      };
+    case 'related':
+    case 'non_canon':
+      return {
+        title: CANON_LABEL[section.kind],
+        progress: boxProgress(allWorks, section.kind, context.watched),
+      };
+    case 'ungrouped':
+    case 'main':
+    case 'timeline':
+      return null;
+  }
+}
+
+const parentOf = (section: Section | undefined) =>
+  section?.kind === 'group' ? section.parent : null;
+
+export function WorkList({ sections, allWorks, ...context }: Props) {
+  return sections.map((section, index) => {
+    const heading = headingOf(section, allWorks, context);
+    const parent = parentOf(section);
+    const startsParent = parent !== null && parent.id !== parentOf(sections[index - 1])?.id;
+    const key = section.kind === 'group' ? `group:${section.group.id}` : section.kind;
+
+    return (
+      <section key={key}>
+        {startsParent && (
+          <h2 className="px-4 pt-8 pb-1 font-display text-xl font-bold">{parent.label}</h2>
+        )}
+        {heading && (
+          <h3 className="sticky top-0 z-10 mt-4 flex items-baseline justify-between gap-3 border-b-2 border-ink bg-bg px-4 py-2 font-display text-lg font-bold">
+            {heading.title}
+            <span className="shrink-0 text-base tabular-nums">
+              <span className="sr-only">視聴済み </span>
+              {heading.progress.done} / {heading.progress.total}
+            </span>
+          </h3>
+        )}
+        <ul>
+          {section.works.map((work) => (
+            <WorkRow
+              key={work.id}
+              work={work}
+              showCanon={section.kind === 'timeline'}
+              {...context}
+            />
+          ))}
+        </ul>
+      </section>
+    );
+  });
+}

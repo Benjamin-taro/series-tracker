@@ -28,6 +28,20 @@ export const NO_FILTERS: Filters = {
   routeOnly: false,
 };
 
+const CATEGORY_ORDER: readonly TypeCategory[] = ['movie', 'live', 'animation', 'special'];
+
+/** 作品にある種別だけを返す。押しても何も出ないフィルタを画面に置かないため */
+export function availableCategories(works: readonly Work[]): TypeCategory[] {
+  const present = new Set(works.map((w) => CATEGORY_OF[w.type]));
+  return CATEGORY_ORDER.filter((category) => present.has(category));
+}
+
+/** 効いているフィルタの数。種別は選んだ数を数える */
+export function activeFilterCount(filters: Filters): number {
+  const flags = [filters.unwatchedOnly, filters.mainOnly, filters.routeOnly];
+  return flags.filter(Boolean).length + filters.types.length;
+}
+
 export type FilterContext = {
   watched: WatchedMap;
   routes: readonly Route[];
@@ -61,4 +75,8 @@ export function filterSections(
   return sections
     .map((section) => ({ ...section, works: section.works.filter(matches) }))
     .filter((section) => section.works.length > 0);
+}
+
+export function countWorks(sections: readonly Section[]): number {
+  return sections.reduce((sum, section) => sum + section.works.length, 0);
 }

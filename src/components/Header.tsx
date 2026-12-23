@@ -1,0 +1,60 @@
+import { opensElsewhere } from '../lib/click';
+import { formatHash } from '../lib/hashRoute';
+import type { Progress } from '../lib/progress';
+import type { Series } from '../schema';
+
+type Props = {
+  series: readonly Series[];
+  current: Series;
+  progress: Progress;
+  onSelect: (seriesId: string) => void;
+};
+
+export function Header({ series, current, progress, onSelect }: Props) {
+  const percent = progress.total === 0 ? 0 : (progress.done / progress.total) * 100;
+
+  return (
+    <header className="px-4 pt-3">
+      <h1 className="sr-only">{current.title} の視聴状況</h1>
+      <nav aria-label="シリーズ" className="flex gap-1 overflow-x-auto border-b border-line">
+        {series.map((s) => (
+          <a
+            key={s.id}
+            href={formatHash({ seriesId: s.id, workId: null })}
+            aria-current={s.id === current.id ? 'page' : undefined}
+            onClick={(event) => {
+              if (opensElsewhere(event)) return;
+              event.preventDefault();
+              onSelect(s.id);
+            }}
+            className="flex min-h-12 shrink-0 items-center border-b-4 border-transparent px-4 text-lg font-bold text-muted aria-[current=page]:border-accent aria-[current=page]:text-ink"
+          >
+            {s.title}
+          </a>
+        ))}
+      </nav>
+
+      <div className="mt-4 flex items-baseline justify-between gap-3">
+        <p className="text-sm text-muted">本編の視聴済み</p>
+        <p className="font-display tabular-nums">
+          <span className="text-4xl font-bold">{progress.done}</span>
+          <span className="ml-1 text-lg text-muted">/ {progress.total} 件</span>
+        </p>
+      </div>
+      <div
+        role="progressbar"
+        aria-label="シリーズ全体の進捗"
+        aria-valuemin={0}
+        aria-valuemax={progress.total}
+        aria-valuenow={progress.done}
+        aria-valuetext={`${progress.total}件中${progress.done}件`}
+        className="mt-1 h-2.5 overflow-hidden rounded-full bg-line"
+      >
+        <div
+          className="h-full rounded-full bg-accent motion-safe:transition-[width]"
+          style={{ width: `${percent}%` }}
+        />
+      </div>
+    </header>
+  );
+}

@@ -1,1 +1,98 @@
 @import "tailwindcss";
+
+/*
+ * 色は明暗で変数を差し替える。文字は背景に対して 4.5:1 以上、
+ * チェックの枠などの図形は 3:1 以上にする。
+ */
+:root {
+  color-scheme: light dark;
+  --bg: #f1f2f4;
+  --surface: #ffffff;
+  --ink: #171a21;
+  --muted: #505766;
+  --line: #d7dae1;
+  --control: #727988;
+  --accent: #0b6b55;
+  --accent-ink: #ffffff;
+  --movie: #1d52b0;
+  --live: #743a9f;
+  --animation: #855000;
+  --special: #a92346;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101318;
+    --surface: #191d25;
+    --ink: #eceef2;
+    --muted: #a8afbd;
+    --line: #2e343f;
+    --control: #767f90;
+    --accent: #5ccfac;
+    --accent-ink: #07241c;
+    --movie: #92b8ff;
+    --live: #d3a8f4;
+    --animation: #f0ba62;
+    --special: #ff9aae;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-control: var(--control);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-movie: var(--movie);
+  --color-live: var(--live);
+  --color-animation: var(--animation);
+  --color-special: var(--special);
+  /* 見出しと数字だけ明朝にする。端末にある書体だけを使う */
+  --font-display: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--ink);
+    scrollbar-gutter: stable;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  /* シートを開いている間は後ろの一覧を動かさない */
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  button,
+  a,
+  summary,
+  label {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sheet[open] {
+    animation: sheet-up 220ms cubic-bezier(0.2, 0.8, 0.3, 1);
+  }
+}
+
+@keyframes sheet-up {
+  from {
+    transform: translateY(2.5rem);
+  }
+}
