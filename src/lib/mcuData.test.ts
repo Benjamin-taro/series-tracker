@@ -56,4 +56,25 @@ describe('MCU の実データ', () => {
       expect(byId.get(id)).toMatchObject({ canon: 'related', timeline: null });
     }
   });
+
+  it('ABC のドラマは全シーズンが関連作で、時系列に並ぶ', () => {
+    const seasons = { 'agent-carter': 2, 'agents-of-shield': 7, inhumans: 1 };
+    for (const [name, count] of Object.entries(seasons)) {
+      const works = data.works.filter((w) => new RegExp(`^${name}-s\\d+$`).test(w.id));
+      expect(works.length, name).toBe(count);
+      for (const w of works) {
+        expect(w.canon, w.id).toBe('related');
+        expect(w.timeline, w.id).not.toBeNull();
+      }
+    }
+  });
+
+  it('全シーズンに出る人物は、人物の画面の本数から先を察せないようにそろえる (D-022)', () => {
+    const seasons = data.works.filter((w) => /^agents-of-shield-s\d+$/.test(w.id));
+    for (const w of seasons) {
+      expect(w.characters, w.id).toEqual(
+        expect.arrayContaining(['フィル・コールソン', 'メリンダ・メイ', 'レオ・フィッツ', 'ジェマ・シモンズ']),
+      );
+    }
+  });
 });

@@ -57,7 +57,8 @@
     { "names": ["トレヴァー・スラッタリー", "マンダリン"], "after": "iron-man-3" },
     { "names": ["マーク・スペクター", "スティーヴン・グラント"], "after": "moon-knight-s1" },
     { "names": ["ワスプ", "ホープ・ヴァン・ダイン"], "after": "ant-man-and-the-wasp" },
-    { "names": ["キャプテン・カーター", "ペギー・カーター"], "after": "what-if-s1" }
+    { "names": ["キャプテン・カーター", "ペギー・カーター"], "after": "what-if-s1" },
+    { "names": ["デイジー・ジョンソン", "スカイ"], "after": "agents-of-shield-s2" }
   ],
   "works": [
     {
@@ -409,6 +410,47 @@
       ]
     },
     {
+      "id": "agents-of-shield-s1",
+      "titleJa": "エージェント・オブ・シールド シーズン1",
+      "titleOriginal": "Agents of S.H.I.E.L.D. Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2013-09-24",
+      "releaseDateJp": "2014-09-03",
+      "runtimeMinutes": null,
+      "episodes": 22,
+      "group": null,
+      "timeline": {
+        "order": 115,
+        "label": "2013〜2014年",
+        "note": null
+      },
+      "characters": [
+        "フィル・コールソン",
+        "メリンダ・メイ",
+        "スカイ",
+        "レオ・フィッツ",
+        "ジェマ・シモンズ"
+      ],
+      "positioning": "コールソンの特命チームが、世界各地で起こる不可解な事件を追う。シールドの現場を描くシリーズの始まり。",
+      "prerequisites": [
+        "avengers",
+        "captain-america-the-winter-soldier"
+      ],
+      "canon": "related",
+      "relatedNote": "米国のテレビ局 ABC で放送されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/aos1"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb"
+        }
+      ]
+    },
+    {
       "id": "thor-the-dark-world",
       "titleJa": "マイティ・ソー／ダーク・ワールド",
       "titleOriginal": "Thor: The Dark World",
@@ -524,6 +566,85 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-c9ee959b-7249-4a4c-9708-9ffd1ddb00f1"
+        }
+      ]
+    },
+    {
+      "id": "agents-of-shield-s2",
+      "titleJa": "エージェント・オブ・シールド シーズン2",
+      "titleOriginal": "Agents of S.H.I.E.L.D. Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2014-09-23",
+      "releaseDateJp": "2015-08-15",
+      "runtimeMinutes": null,
+      "episodes": 22,
+      "group": null,
+      "timeline": {
+        "order": 185,
+        "label": "2014〜2015年",
+        "note": null
+      },
+      "characters": [
+        "フィル・コールソン",
+        "メリンダ・メイ",
+        "スカイ",
+        "レオ・フィッツ",
+        "ジェマ・シモンズ"
+      ],
+      "positioning": "コールソンのチームに新たな仲間が加わり、ヒドラとの戦いが続く。",
+      "prerequisites": [
+        "agents-of-shield-s1",
+        "avengers-age-of-ultron"
+      ],
+      "canon": "related",
+      "relatedNote": "米国のテレビ局 ABC で放送されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/aos2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb"
+        }
+      ]
+    },
+    {
+      "id": "agent-carter-s1",
+      "titleJa": "エージェント・カーター シーズン1",
+      "titleOriginal": "Agent Carter Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2015-01-06",
+      "releaseDateJp": "2016-01-20",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": null,
+      "timeline": {
+        "order": 22,
+        "label": "1946年",
+        "note": null
+      },
+      "characters": [
+        "ペギー・カーター",
+        "エドウィン・ジャーヴィス",
+        "ハワード・スターク"
+      ],
+      "positioning": "1946年のニューヨーク。秘密機関で雑用扱いのペギーが、内密の捜査に乗り出す。『ザ・ファースト・アベンジャー』の後の物語。",
+      "prerequisites": [
+        "captain-america-the-first-avenger"
+      ],
+      "canon": "related",
+      "relatedNote": "米国のテレビ局 ABC で放送されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/agent-carter1"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-e4cbebda-a890-4e99-9a29-40d2162f7d46"
         }
       ]
     },
@@ -645,6 +766,47 @@
       ]
     },
     {
+      "id": "agents-of-shield-s3",
+      "titleJa": "エージェント・オブ・シールド シーズン3",
+      "titleOriginal": "Agents of S.H.I.E.L.D. Season 3",
+      "type": "live_series",
+      "season": 3,
+      "releaseDate": "2015-09-29",
+      "releaseDateJp": "2016-08-27",
+      "runtimeMinutes": null,
+      "episodes": 22,
+      "group": null,
+      "timeline": {
+        "order": 245,
+        "label": "2015〜2016年",
+        "note": null
+      },
+      "characters": [
+        "フィル・コールソン",
+        "メリンダ・メイ",
+        "デイジー・ジョンソン",
+        "レオ・フィッツ",
+        "ジェマ・シモンズ"
+      ],
+      "positioning": "世界中で特殊な能力に目覚める人々が現れ、シールドは新たな任務に挑む。",
+      "prerequisites": [
+        "agents-of-shield-s2",
+        "captain-america-civil-war"
+      ],
+      "canon": "related",
+      "relatedNote": "米国のテレビ局 ABC で放送されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/aos3"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb"
+        }
+      ]
+    },
+    {
       "id": "jessica-jones-s1",
       "titleJa": "マーベル／ジェシカ・ジョーンズ シーズン1",
       "titleOriginal": "Jessica Jones Season 1",
@@ -679,6 +841,45 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-6e31f304-024a-41a2-97a5-5a7ced0345a8"
+        }
+      ]
+    },
+    {
+      "id": "agent-carter-s2",
+      "titleJa": "エージェント・カーター シーズン2",
+      "titleOriginal": "Agent Carter Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2016-01-19",
+      "releaseDateJp": "2017-03-03",
+      "runtimeMinutes": null,
+      "episodes": 10,
+      "group": null,
+      "timeline": {
+        "order": 24,
+        "label": "1947年",
+        "note": null
+      },
+      "characters": [
+        "ペギー・カーター",
+        "エドウィン・ジャーヴィス",
+        "ダニエル・スーザ",
+        "ジャック・トンプソン"
+      ],
+      "positioning": "舞台はロサンゼルスへ。ペギーが、未知の物質をめぐる陰謀に立ち向かう。",
+      "prerequisites": [
+        "agent-carter-s1"
+      ],
+      "canon": "related",
+      "relatedNote": "米国のテレビ局 ABC で放送されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/agent-carter2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-e4cbebda-a890-4e99-9a29-40d2162f7d46"
         }
       ]
     },
@@ -761,6 +962,47 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-2bd19267-1387-4b51-98e6-5189ff28e9c9"
+        }
+      ]
+    },
+    {
+      "id": "agents-of-shield-s4",
+      "titleJa": "エージェント・オブ・シールド シーズン4",
+      "titleOriginal": "Agents of S.H.I.E.L.D. Season 4",
+      "type": "live_series",
+      "season": 4,
+      "releaseDate": "2016-09-20",
+      "releaseDateJp": "2017-08-19",
+      "runtimeMinutes": null,
+      "episodes": 22,
+      "group": null,
+      "timeline": {
+        "order": 295,
+        "label": "2016〜2017年",
+        "note": null
+      },
+      "characters": [
+        "フィル・コールソン",
+        "メリンダ・メイ",
+        "デイジー・ジョンソン",
+        "レオ・フィッツ",
+        "ジェマ・シモンズ",
+        "ゴーストライダー"
+      ],
+      "positioning": "炎の男ゴーストライダーが現れ、謎の書物をめぐる陰謀が動き出す。",
+      "prerequisites": [
+        "agents-of-shield-s3"
+      ],
+      "canon": "related",
+      "relatedNote": "米国のテレビ局 ABC で放送されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/aos4"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb"
         }
       ]
     },
@@ -998,6 +1240,38 @@
       ]
     },
     {
+      "id": "inhumans-s1",
+      "titleJa": "インヒューマンズ シーズン1",
+      "titleOriginal": "Inhumans Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2017-09-29",
+      "releaseDateJp": "2018-03-03",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": null,
+      "timeline": {
+        "order": 335,
+        "label": "2017年",
+        "note": null
+      },
+      "characters": [
+        "ブラックボルト",
+        "メデューサ",
+        "マクシマス"
+      ],
+      "positioning": "クーデターで都を追われた特殊能力者の王族が、ハワイで離れ離れになりながら帰還を目指す。",
+      "prerequisites": [],
+      "canon": "related",
+      "relatedNote": "米国のテレビ局 ABC で放送されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-f93e8212-c6c0-4a2f-a147-ad220f3481c8"
+        }
+      ]
+    },
+    {
       "id": "thor-ragnarok",
       "titleJa": "マイティ・ソー バトルロイヤル",
       "titleOriginal": "Thor: Ragnarok",
@@ -1072,6 +1346,46 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-bbe154ae-af21-49dd-8129-90077e61c991"
+        }
+      ]
+    },
+    {
+      "id": "agents-of-shield-s5",
+      "titleJa": "エージェント・オブ・シールド シーズン5",
+      "titleOriginal": "Agents of S.H.I.E.L.D. Season 5",
+      "type": "live_series",
+      "season": 5,
+      "releaseDate": "2017-12-01",
+      "releaseDateJp": "2018-08-04",
+      "runtimeMinutes": null,
+      "episodes": 22,
+      "group": null,
+      "timeline": {
+        "order": 375,
+        "label": "2017〜2018年ほか",
+        "note": null
+      },
+      "characters": [
+        "フィル・コールソン",
+        "メリンダ・メイ",
+        "デイジー・ジョンソン",
+        "レオ・フィッツ",
+        "ジェマ・シモンズ"
+      ],
+      "positioning": "チームは見知らぬ未来へ飛ばされる。人類に何が起きたのかを探り、帰る道を求める。",
+      "prerequisites": [
+        "agents-of-shield-s4"
+      ],
+      "canon": "related",
+      "relatedNote": "米国のテレビ局 ABC で放送されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/aos5"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb"
         }
       ]
     },
@@ -1465,6 +1779,46 @@
       ]
     },
     {
+      "id": "agents-of-shield-s6",
+      "titleJa": "エージェント・オブ・シールド シーズン6",
+      "titleOriginal": "Agents of S.H.I.E.L.D. Season 6",
+      "type": "live_series",
+      "season": 6,
+      "releaseDate": "2019-05-10",
+      "releaseDateJp": "2019-09-14",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 393,
+        "label": "2019年",
+        "note": null
+      },
+      "characters": [
+        "フィル・コールソン",
+        "メリンダ・メイ",
+        "デイジー・ジョンソン",
+        "レオ・フィッツ",
+        "ジェマ・シモンズ"
+      ],
+      "positioning": "前作から1年後。異空間の扉から現れた謎の敵に、シールドが立ち向かう。",
+      "prerequisites": [
+        "agents-of-shield-s5"
+      ],
+      "canon": "related",
+      "relatedNote": "米国のテレビ局 ABC で放送されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/aos6"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb"
+        }
+      ]
+    },
+    {
       "id": "jessica-jones-s3",
       "titleJa": "マーベル／ジェシカ・ジョーンズ シーズン3",
       "titleOriginal": "Jessica Jones Season 3",
@@ -1536,6 +1890,46 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-6e497c43-d4da-4e12-b100-d4d38dc2a7ff"
+        }
+      ]
+    },
+    {
+      "id": "agents-of-shield-s7",
+      "titleJa": "エージェント・オブ・シールド シーズン7",
+      "titleOriginal": "Agents of S.H.I.E.L.D. Season 7",
+      "type": "live_series",
+      "season": 7,
+      "releaseDate": "2020-05-27",
+      "releaseDateJp": "2021-02-26",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 396,
+        "label": "1931年ほか",
+        "note": null
+      },
+      "characters": [
+        "フィル・コールソン",
+        "メリンダ・メイ",
+        "デイジー・ジョンソン",
+        "レオ・フィッツ",
+        "ジェマ・シモンズ"
+      ],
+      "positioning": "1931年へ飛んだチームが、歴史を狙う敵を追って時代を渡る。シリーズの最終章。",
+      "prerequisites": [
+        "agents-of-shield-s6"
+      ],
+      "canon": "related",
+      "relatedNote": "米国のテレビ局 ABC で放送されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "マーベル公式サイト",
+          "url": "https://marvel.disney.co.jp/drama/aos7"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb"
         }
       ]
     },

@@ -16,7 +16,6 @@
       "Bash(node *)"
     ],
     "deny": [
-      "Bash(git push *)",
       "Bash(ssh *)",
       "Bash(scp *)",
       "Bash(sudo *)",
