@@ -14,7 +14,7 @@ npm run dev
 
 視聴状態の保存先は、使っているブラウザの中だけ。ブラウザのデータを消すとなくなるので、ときどき設定からエクスポートしておく。別の端末へも、エクスポートしたファイルで移す。
 
-公開の手順は `docs/DEPLOY.md` にある。
+公開先は https://benjamin-taro.github.io/series-tracker/ 。更新のしかたは `docs/DEPLOY.md` にある。
 
 ## 構成
 - `src/data/` — シリーズごとの作品データ（JSON）。1ファイル足すとシリーズが増える

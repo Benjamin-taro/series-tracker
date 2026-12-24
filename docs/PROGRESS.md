@@ -1,7 +1,7 @@
 # PROGRESS
 
 ## 現在の Phase
-**計画した Phase はすべて終わった（2026-12-24）。** Yuki が公開を決めた。リポジトリの作成と Pages の設定は済み、push は Yuki が行う。
+**計画した Phase はすべて終わった（2026-12-24）。** 同じ日に公開した（https://benjamin-taro.github.io/series-tracker/ ）。
 
 ## チェックリスト
 完了条件の詳細は DESIGN.md §8。終わったら [x] にして、テスト件数と Yuki の確認の有無を書き足す。

@@ -4,8 +4,8 @@ GitHub Pages で公開する。`main` に push すると、データの検証、
 
 push は Yuki が行う。
 
-## 公開する前に確かめること
-無料プランで GitHub Pages を使うには、リポジトリを公開にする必要がある。公開すると、次のものが誰でも見られる。
+## 公開しているもの
+無料プランで GitHub Pages を使うには、リポジトリを公開にする必要がある。次のものは誰でも見られる。
 
 - 作品データと、すべてのコードと文書。`docs/` には開発の記録と、Yuki が決めたことも書いてある
 - 初期状態で視聴済みの2本（『アイアンマン』『デッドプール＆ウルヴァリン』）と、「Doomsday予習」のルート
@@ -13,17 +13,11 @@ push は Yuki が行う。
 
 画面で付けたチェック、ルートの編集、メモは公開されない。使っているブラウザの中だけに残る。
 
-## 最初の公開
-リポジトリの作成と、Pages の公開元を「GitHub Actions」にする設定は、2026-12-24 に済ませた。残りは push だけ。
+## 公開先
+2026-12-24 に公開した。サイトは https://benjamin-taro.github.io/series-tracker/ 、公開の進み具合は [Actions](https://github.com/Benjamin-taro/series-tracker/actions) で見られる。
 
-```bash
-git push -u origin main
-```
-
-2分ほど待ち、https://benjamin-taro.github.io/series-tracker/ を開く。進み具合は、[Actions](https://github.com/Benjamin-taro/series-tracker/actions) で見られる。
-
-## 2回目から
-`main` に push するだけでよい。検証かテストが失敗したときは公開されず、前の版が残る。
+## 更新するとき
+`main` に push すると、1、2分で反映される。検証かテストが失敗したときは公開されず、前の版が残る。
 
 作品を足したときは、push の前に `src/test/publishedIds.json` にも `id` を足す。一度公開した `id` は変えない。視聴記録とつながらなくなるため。
 
