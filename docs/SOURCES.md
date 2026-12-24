@@ -141,7 +141,6 @@
 - 主要キャラクターが3人に満たない: `tales-of-the-underworld`、`visions-s2`。日本語の公式表記を確かめられた人物だけを入れた
 - 『九人目のジェダイ』が正史でないことは、公式の時代区分に載っていないことからの判断で、公式の声明は見つかっていない
 - 話数の数え方が出典で違う: `rebels-s1`〜`rebels-s3` は前後編を分けて数え、`rebels-s4` は Disney+ の15話を使った（英語版 Wikipedia は16話）
-- 日本の配信日を、日本語の出典で裏付けられていない: `mandalorian-s2`、`mandalorian-s3`、`bad-batch-s1`、`bad-batch-s2`、`tales-of-the-jedi`、`tales-of-the-underworld`、`young-jedi-adventures-s3`、`acolyte-s1`
 
 ### 公式ページへのリンク
 2026-12-23 に確かめた。Disney+ が50件、スター・ウォーズ公式サイトが28件ある。Disney+ の多くは直接開けず、公式の記事のリンク、検索結果、web.archive.org の保存版で題名を確かめた。いま日本で再生できるかは確かめていない。

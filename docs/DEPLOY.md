@@ -26,6 +26,12 @@ GitHub Pages で公開する。`main` に push すると、データの検証、
    git push -u origin main
    ```
 
+   `workflow` の権限がないと断られたら、次を実行してから push し直す。
+
+   ```bash
+   gh auth refresh -s workflow
+   ```
+
 3. GitHub のリポジトリで Settings → Pages を開き、Source を「GitHub Actions」にする。設定する前の push で動いた公開は失敗するが、問題ない。
 
 4. 公開をもう一度動かす。
@@ -45,4 +51,11 @@ GitHub Pages で公開する。`main` に push すると、データの検証、
 `localhost` で付けた記録は、公開したサイトには出ない。`localhost` の「設定」でエクスポートし、公開したサイトの「設定」でインポートする。スマホに移すときも同じようにする。インポートすると、移した先の記録はすべて置き換わる。
 
 ## 公開をやめる
-リポジトリの Settings → Pages で「Unpublish site」を選ぶ。リポジトリも見せたくないときは、Settings → General で非公開にする。
+リポジトリの Settings → General で、リポジトリを非公開にする。無料プランでは、公開したサイトも一緒に取り下げられる。
+
+リポジトリは公開したまま、サイトだけをやめるときは、次の順に行う。
+
+1. Actions でワークフロー「公開」を開き、「Disable workflow」を選ぶ
+2. Settings → Pages で「Unpublish site」を選ぶ
+
+1 を飛ばすと、次に `main` へ push したときにまた公開される。

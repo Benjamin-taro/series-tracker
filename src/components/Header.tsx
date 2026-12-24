@@ -20,8 +20,12 @@ export function Header({ series, current, progress, onSelect, onOpenSettings }: 
     const nav = tab?.parentElement;
     if (!tab || !nav) return;
     const [tabBox, navBox] = [tab.getBoundingClientRect(), nav.getBoundingClientRect()];
-    if (tabBox.right > navBox.right) nav.scrollLeft += tabBox.right - navBox.right;
-    if (tabBox.left < navBox.left) nav.scrollLeft -= navBox.left - tabBox.left;
+    // 欄より広いタブは、名前の先頭を見せる
+    if (tabBox.left < navBox.left || tabBox.width > navBox.width) {
+      nav.scrollLeft += tabBox.left - navBox.left;
+    } else if (tabBox.right > navBox.right) {
+      nav.scrollLeft += tabBox.right - navBox.right;
+    }
   }, [current.id]);
 
   const percent = progress.total === 0 ? 0 : (progress.done / progress.total) * 100;

@@ -1,7 +1,7 @@
 # PROGRESS
 
 ## 現在の Phase
-**Phase 8（作業中）。** Phase 7 は 2026-12-24 に終わり、Yuki の確認待ち。Yuki の指示で、Phase 7 のあとは止まらずに Phase 8 まで進める。確認は最後にまとめて頼む。リポジトリの作成と push は Yuki が行う。
+**計画した Phase はすべて終わった（2026-12-24）。** Phase 7 と 8 は Yuki の確認待ち。リポジトリの作成と push は、`docs/DEPLOY.md` の手順で Yuki が行う。
 
 ## チェックリスト
 完了条件の詳細は DESIGN.md §8。終わったら [x] にして、テスト件数と Yuki の確認の有無を書き足す。
@@ -14,8 +14,8 @@
 - [x] Phase 5: ルート（「Doomsday予習」の分母が 8、編集が保存される）— テスト 214 件、Yuki 確認済み（2026-12-23）
 - [x] Phase 6: MCU 版の通し確認（Yuki の OK が出る）— テスト 238 件、Yuki 確認済み（2026-12-23）
 - [x] Phase 7: スター・ウォーズのデータ（コードを変えずに動く）— 50 件、テスト 238 件、Yuki の確認待ち
-- [ ] Phase 8: GitHub Pages の公開設定（リポジトリの作成と push は Yuki）
+- [x] Phase 8: GitHub Pages の公開設定（リポジトリの作成と push は Yuki）— テスト 241 件、Yuki の確認待ち。まだ公開していない
 
 ## 申し送り（最新が上）
+- 作品やシリーズを足すときは、公開の前に `src/test/publishedIds.json` にも `id` を足す
 - 設定項目を増やすときは、スキーマで `.default()` を付ける
-- Phase 8: 公開の手順に `npm run validate` を入れる
