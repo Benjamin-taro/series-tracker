@@ -1,0 +1,1921 @@
+{
+  "schemaVersion": 1,
+  "id": "starwars",
+  "title": "スター・ウォーズ",
+  "timelineLabel": "作中の年（BBY / ABY）",
+  "grouping": {
+    "label": "時代区分"
+  },
+  "groups": [
+    {
+      "id": "high-republic",
+      "label": "ハイ・リパブリック"
+    },
+    {
+      "id": "fall-of-the-jedi",
+      "label": "ジェダイの滅亡"
+    },
+    {
+      "id": "reign-of-the-empire",
+      "label": "帝国による支配"
+    },
+    {
+      "id": "age-of-rebellion",
+      "label": "反乱の時代"
+    },
+    {
+      "id": "new-republic",
+      "label": "新共和国"
+    },
+    {
+      "id": "rise-of-the-first-order",
+      "label": "ファースト・オーダーの台頭"
+    }
+  ],
+  "works": [
+    {
+      "id": "a-new-hope",
+      "titleJa": "スター・ウォーズ エピソード4／新たなる希望",
+      "titleOriginal": "Star Wars: Episode IV – A New Hope",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "1977-05-25",
+      "releaseDateJp": "1978-07-01",
+      "runtimeMinutes": 121,
+      "episodes": null,
+      "group": "age-of-rebellion",
+      "timeline": {
+        "order": 320,
+        "label": "0 BBY",
+        "note": null
+      },
+      "characters": [
+        "ルーク・スカイウォーカー",
+        "レイア・オーガナ",
+        "ハン・ソロ",
+        "オビ＝ワン・ケノービ",
+        "ダース・ベイダー"
+      ],
+      "positioning": "シリーズで最初に公開された映画。青年ルークが帝国と反乱軍の戦いに加わり、壮大な物語が始まる。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/movie/episode4"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-9a280e53-fcc0-4e17-a02c-b1f40913eb0b"
+        }
+      ]
+    },
+    {
+      "id": "empire-strikes-back",
+      "titleJa": "スター・ウォーズ エピソード5／帝国の逆襲",
+      "titleOriginal": "Star Wars: Episode V – The Empire Strikes Back",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "1980-05-21",
+      "releaseDateJp": "1980-06-28",
+      "runtimeMinutes": 124,
+      "episodes": null,
+      "group": "age-of-rebellion",
+      "timeline": {
+        "order": 330,
+        "label": "3 ABY",
+        "note": null
+      },
+      "characters": [
+        "ルーク・スカイウォーカー",
+        "レイア・オーガナ",
+        "ハン・ソロ",
+        "チューバッカ",
+        "ダース・ベイダー"
+      ],
+      "positioning": "『新たなる希望』の続編。反乱軍を追う帝国との戦いと、ルークの新たな試練を描く3部作の中編。",
+      "prerequisites": [
+        "a-new-hope"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/movie/episode5"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-0f5c5223-f4f6-46ef-ba8a-69cb0e17d8d3"
+        }
+      ]
+    },
+    {
+      "id": "return-of-the-jedi",
+      "titleJa": "スター・ウォーズ エピソード6／ジェダイの帰還",
+      "titleOriginal": "Star Wars: Episode VI – Return of the Jedi",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "1983-05-25",
+      "releaseDateJp": "1983-07-02",
+      "runtimeMinutes": 132,
+      "episodes": null,
+      "group": "age-of-rebellion",
+      "timeline": {
+        "order": 340,
+        "label": "4 ABY",
+        "note": null
+      },
+      "characters": [
+        "ルーク・スカイウォーカー",
+        "レイア・オーガナ",
+        "ハン・ソロ",
+        "ダース・ベイダー",
+        "C-3PO"
+      ],
+      "positioning": "ルークたちと帝国の戦いが大きな山場を迎える、エピソード4から続く3部作の完結編。",
+      "prerequisites": [
+        "a-new-hope",
+        "empire-strikes-back"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/movie/episode6"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-4b6e7cda-daa5-4f2d-9b61-35bbe562c69c"
+        }
+      ]
+    },
+    {
+      "id": "phantom-menace",
+      "titleJa": "スター・ウォーズ エピソード1／ファントム・メナス",
+      "titleOriginal": "Star Wars: Episode I – The Phantom Menace",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "1999-05-19",
+      "releaseDateJp": "1999-07-10",
+      "runtimeMinutes": 133,
+      "episodes": null,
+      "group": "fall-of-the-jedi",
+      "timeline": {
+        "order": 50,
+        "label": "32 BBY",
+        "note": null
+      },
+      "characters": [
+        "クワイ＝ガン・ジン",
+        "オビ＝ワン・ケノービ",
+        "アナキン・スカイウォーカー",
+        "パドメ・アミダラ",
+        "ダース・モール"
+      ],
+      "positioning": "前日譚3部作の始まり。惑星ナブーの危機に向かうジェダイが、少年アナキンと出会う。",
+      "prerequisites": [
+        "return-of-the-jedi"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/movie/episode1"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-e0a9fee4-2959-4077-ad8c-8fab4fd6e4d1"
+        }
+      ]
+    },
+    {
+      "id": "attack-of-the-clones",
+      "titleJa": "スター・ウォーズ エピソード2／クローンの攻撃",
+      "titleOriginal": "Star Wars: Episode II – Attack of the Clones",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2002-05-16",
+      "releaseDateJp": "2002-07-13",
+      "runtimeMinutes": 142,
+      "episodes": null,
+      "group": "fall-of-the-jedi",
+      "timeline": {
+        "order": 60,
+        "label": "22 BBY",
+        "note": null
+      },
+      "characters": [
+        "アナキン・スカイウォーカー",
+        "パドメ・アミダラ",
+        "オビ＝ワン・ケノービ",
+        "ドゥークー伯爵",
+        "メイス・ウィンドゥ"
+      ],
+      "positioning": "前作から10年後、成長したアナキンを描く第2作。共和国を揺るがす戦乱、クローン戦争へとつながる。",
+      "prerequisites": [
+        "phantom-menace"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/movie/episode2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-39cbdf17-1bbe-4de2-b4a4-8e342875c2c6"
+        }
+      ]
+    },
+    {
+      "id": "revenge-of-the-sith",
+      "titleJa": "スター・ウォーズ エピソード3／シスの復讐",
+      "titleOriginal": "Star Wars: Episode III – Revenge of the Sith",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2005-05-19",
+      "releaseDateJp": "2005-07-09",
+      "runtimeMinutes": 140,
+      "episodes": null,
+      "group": "fall-of-the-jedi",
+      "timeline": {
+        "order": 160,
+        "label": "19 BBY",
+        "note": null
+      },
+      "characters": [
+        "アナキン・スカイウォーカー",
+        "オビ＝ワン・ケノービ",
+        "パドメ・アミダラ",
+        "パルパティーン",
+        "ヨーダ"
+      ],
+      "positioning": "クローン戦争のさなか、アナキンの心が大きく揺れる。前日譚3部作を締めくくる第3作。",
+      "prerequisites": [
+        "attack-of-the-clones"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/movie/episode3"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-eb1e2c5f-69bf-4240-a61f-7ffc4e0311b3"
+        }
+      ]
+    },
+    {
+      "id": "clone-wars-movie",
+      "titleJa": "スター・ウォーズ／クローン・ウォーズ",
+      "titleOriginal": "Star Wars: The Clone Wars",
+      "type": "animated_movie",
+      "season": null,
+      "releaseDate": "2008-08-15",
+      "releaseDateJp": "2008-08-23",
+      "runtimeMinutes": 98,
+      "episodes": null,
+      "group": "fall-of-the-jedi",
+      "timeline": {
+        "order": 70,
+        "label": "22 BBY",
+        "note": null
+      },
+      "characters": [
+        "アナキン・スカイウォーカー",
+        "アソーカ・タノ",
+        "オビ＝ワン・ケノービ",
+        "ドゥークー伯爵",
+        "アサージ・ヴェントレス"
+      ],
+      "positioning": "エピソード2と3の間を描くアニメ映画。アナキンと弟子アソーカの物語が始まり、TVシリーズへつながる。",
+      "prerequisites": [
+        "attack-of-the-clones"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/animation/starwars_clone_wars_movie"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-24a03eff-e68a-4743-828d-32ba9ffc0c7f"
+        }
+      ]
+    },
+    {
+      "id": "clone-wars-s1",
+      "titleJa": "スター・ウォーズ：クローン・ウォーズ シーズン1",
+      "titleOriginal": "Star Wars: The Clone Wars Season 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2008-10-03",
+      "releaseDateJp": "2009-03-31",
+      "runtimeMinutes": null,
+      "episodes": 22,
+      "group": "fall-of-the-jedi",
+      "timeline": {
+        "order": 80,
+        "label": "22〜19 BBY",
+        "note": "エピソード2と3の間の戦争を描く。"
+      },
+      "characters": [
+        "アナキン・スカイウォーカー",
+        "アソーカ・タノ",
+        "オビ＝ワン・ケノービ",
+        "ヨーダ",
+        "キャプテン・レックス"
+      ],
+      "positioning": "映画版に続くTVシリーズの始まり。アナキンと弟子アソーカら、クローン戦争を戦うジェダイたちを描く。",
+      "prerequisites": [
+        "attack-of-the-clones",
+        "clone-wars-movie"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/animation/starwars_clone_wars_1"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-314f14b4-b70a-4ec6-b634-2559f0b1f77e"
+        }
+      ]
+    },
+    {
+      "id": "clone-wars-s2",
+      "titleJa": "スター・ウォーズ：クローン・ウォーズ シーズン2",
+      "titleOriginal": "Star Wars: The Clone Wars Season 2",
+      "type": "animated_series",
+      "season": 2,
+      "releaseDate": "2009-10-02",
+      "releaseDateJp": "2010-04-04",
+      "runtimeMinutes": null,
+      "episodes": 22,
+      "group": "fall-of-the-jedi",
+      "timeline": {
+        "order": 90,
+        "label": "22〜19 BBY",
+        "note": null
+      },
+      "characters": [
+        "アナキン・スカイウォーカー",
+        "アソーカ・タノ",
+        "オビ＝ワン・ケノービ",
+        "キャド・ベイン"
+      ],
+      "positioning": "副題は「賞金稼ぎの台頭」。戦争の裏で動く賞金稼ぎたちが、ジェダイの新たな脅威になる。",
+      "prerequisites": [
+        "clone-wars-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/animation/starwars_clone_wars_2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-314f14b4-b70a-4ec6-b634-2559f0b1f77e"
+        }
+      ]
+    },
+    {
+      "id": "clone-wars-s3",
+      "titleJa": "スター・ウォーズ：クローン・ウォーズ シーズン3",
+      "titleOriginal": "Star Wars: The Clone Wars Season 3",
+      "type": "animated_series",
+      "season": 3,
+      "releaseDate": "2010-09-17",
+      "releaseDateJp": "2011-08-08",
+      "runtimeMinutes": null,
+      "episodes": 22,
+      "group": "fall-of-the-jedi",
+      "timeline": {
+        "order": 100,
+        "label": "22〜19 BBY",
+        "note": null
+      },
+      "characters": [
+        "アナキン・スカイウォーカー",
+        "アソーカ・タノ",
+        "オビ＝ワン・ケノービ",
+        "パドメ・アミダラ"
+      ],
+      "positioning": "副題は「暴かれた秘密」。戦火が広がるなか新たな脅威が現れ、アソーカはジェダイとしての真価を試される。",
+      "prerequisites": [
+        "clone-wars-s2"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/animation/starwars_clone_wars_3"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-314f14b4-b70a-4ec6-b634-2559f0b1f77e"
+        }
+      ]
+    },
+    {
+      "id": "clone-wars-s4",
+      "titleJa": "スター・ウォーズ：クローン・ウォーズ シーズン4",
+      "titleOriginal": "Star Wars: The Clone Wars Season 4",
+      "type": "animated_series",
+      "season": 4,
+      "releaseDate": "2011-09-16",
+      "releaseDateJp": "2012-11-09",
+      "runtimeMinutes": null,
+      "episodes": 22,
+      "group": "fall-of-the-jedi",
+      "timeline": {
+        "order": 110,
+        "label": "22〜19 BBY",
+        "note": null
+      },
+      "characters": [
+        "アナキン・スカイウォーカー",
+        "アソーカ・タノ",
+        "オビ＝ワン・ケノービ",
+        "キャプテン・レックス"
+      ],
+      "positioning": "副題は「バトル・ライン」。水中や闇に包まれた星へと戦場が広がり、戦いがいっそう激しくなる。",
+      "prerequisites": [
+        "clone-wars-s3"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/animation/starwars_clone_wars_4"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-314f14b4-b70a-4ec6-b634-2559f0b1f77e"
+        }
+      ]
+    },
+    {
+      "id": "clone-wars-s5",
+      "titleJa": "スター・ウォーズ：クローン・ウォーズ シーズン5",
+      "titleOriginal": "Star Wars: The Clone Wars Season 5",
+      "type": "animated_series",
+      "season": 5,
+      "releaseDate": "2012-09-29",
+      "releaseDateJp": "2013-09-06",
+      "runtimeMinutes": null,
+      "episodes": 20,
+      "group": "fall-of-the-jedi",
+      "timeline": {
+        "order": 120,
+        "label": "22〜19 BBY",
+        "note": null
+      },
+      "characters": [
+        "アナキン・スカイウォーカー",
+        "アソーカ・タノ",
+        "オビ＝ワン・ケノービ",
+        "ヨーダ"
+      ],
+      "positioning": "戦いは危険な局面へ。反乱に立ち上がる人々や若いジェダイの卵も登場し、アソーカに大きな試練が訪れる。",
+      "prerequisites": [
+        "clone-wars-s4"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/animation/starwars_clone_wars_5"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-314f14b4-b70a-4ec6-b634-2559f0b1f77e"
+        }
+      ]
+    },
+    {
+      "id": "clone-wars-s6",
+      "titleJa": "スター・ウォーズ：クローン・ウォーズ シーズン6",
+      "titleOriginal": "Star Wars: The Clone Wars Season 6",
+      "type": "animated_series",
+      "season": 6,
+      "releaseDate": "2014-03-07",
+      "releaseDateJp": "2015-12-23",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": "fall-of-the-jedi",
+      "timeline": {
+        "order": 130,
+        "label": "22〜19 BBY",
+        "note": "副題は「ザ・ロスト・ミッション」。"
+      },
+      "characters": [
+        "アナキン・スカイウォーカー",
+        "オビ＝ワン・ケノービ",
+        "ヨーダ",
+        "パドメ・アミダラ"
+      ],
+      "positioning": "クローン兵に起きた異変を発端に、アナキンやヨーダがそれぞれの謎や試練に向き合う。",
+      "prerequisites": [
+        "clone-wars-s5"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/animation/starwars_clone_wars_6"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-314f14b4-b70a-4ec6-b634-2559f0b1f77e"
+        }
+      ]
+    },
+    {
+      "id": "rebels-s1",
+      "titleJa": "スター・ウォーズ 反乱者たち シーズン1",
+      "titleOriginal": "Star Wars Rebels Season 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2014-10-03",
+      "releaseDateJp": "2015-02-08",
+      "runtimeMinutes": null,
+      "episodes": 15,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 270,
+        "label": "5〜4 BBY",
+        "note": null
+      },
+      "characters": [
+        "エズラ・ブリッジャー",
+        "ケイナン・ジャラス",
+        "ヘラ・シンドゥーラ",
+        "サビーヌ・レン",
+        "ゼブ・オレリオス",
+        "チョッパー"
+      ],
+      "positioning": "帝国が支配する銀河で、少年エズラが宇宙船ゴーストの仲間と出会い、立ち上がるシリーズの始まり。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-08249c74-0178-4861-a1e4-dfc7b168dce5"
+        }
+      ]
+    },
+    {
+      "id": "rebels-s2",
+      "titleJa": "スター・ウォーズ 反乱者たち シーズン2",
+      "titleOriginal": "Star Wars Rebels Season 2",
+      "type": "animated_series",
+      "season": 2,
+      "releaseDate": "2015-06-20",
+      "releaseDateJp": "2015-12-13",
+      "runtimeMinutes": null,
+      "episodes": 22,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 280,
+        "label": "4〜3 BBY",
+        "note": null
+      },
+      "characters": [
+        "エズラ・ブリッジャー",
+        "ケイナン・ジャラス",
+        "ヘラ・シンドゥーラ",
+        "サビーヌ・レン",
+        "ゼブ・オレリオス",
+        "チョッパー"
+      ],
+      "positioning": "ゴーストの仲間たちの戦いが続く第2章。帝国の追及が強まり、活動の場はより大きく広がる。",
+      "prerequisites": [
+        "rebels-s1",
+        "revenge-of-the-sith",
+        "clone-wars-s5"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-08249c74-0178-4861-a1e4-dfc7b168dce5"
+        }
+      ]
+    },
+    {
+      "id": "force-awakens",
+      "titleJa": "スター・ウォーズ エピソード7／フォースの覚醒",
+      "titleOriginal": "Star Wars: Episode VII – The Force Awakens",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2015-12-18",
+      "releaseDateJp": "2015-12-18",
+      "runtimeMinutes": 136,
+      "episodes": null,
+      "group": "rise-of-the-first-order",
+      "timeline": {
+        "order": 430,
+        "label": "34 ABY",
+        "note": null
+      },
+      "characters": [
+        "レイ",
+        "フィン",
+        "ポー・ダメロン",
+        "カイロ・レン",
+        "BB-8"
+      ],
+      "positioning": "『ジェダイの帰還』から約30年後を描く新3部作の始まり。レイとフィンが新たな戦いに巻き込まれる。",
+      "prerequisites": [
+        "return-of-the-jedi"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/movie/force"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-2854a94d-3702-40bd-97a4-12d55a809188"
+        }
+      ]
+    },
+    {
+      "id": "rebels-s3",
+      "titleJa": "スター・ウォーズ 反乱者たち シーズン3",
+      "titleOriginal": "Star Wars Rebels Season 3",
+      "type": "animated_series",
+      "season": 3,
+      "releaseDate": "2016-09-24",
+      "releaseDateJp": "2016-12-11",
+      "runtimeMinutes": null,
+      "episodes": 22,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 290,
+        "label": "2 BBY",
+        "note": null
+      },
+      "characters": [
+        "エズラ・ブリッジャー",
+        "ケイナン・ジャラス",
+        "ヘラ・シンドゥーラ",
+        "サビーヌ・レン",
+        "ゼブ・オレリオス",
+        "スローン大提督"
+      ],
+      "positioning": "成長したエズラたちの前に、戦略家のスローン大提督が立ちはだかる第3章。",
+      "prerequisites": [
+        "rebels-s2"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-08249c74-0178-4861-a1e4-dfc7b168dce5"
+        }
+      ]
+    },
+    {
+      "id": "rogue-one",
+      "titleJa": "ローグ・ワン／スター・ウォーズ・ストーリー",
+      "titleOriginal": "Rogue One: A Star Wars Story",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2016-12-16",
+      "releaseDateJp": "2016-12-16",
+      "runtimeMinutes": 134,
+      "episodes": null,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 310,
+        "label": "1 BBY",
+        "note": null
+      },
+      "characters": [
+        "ジン・アーソ",
+        "キャシアン・アンドー",
+        "K-2SO",
+        "オーソン・クレニック",
+        "チアルート・イムウェ"
+      ],
+      "positioning": "エピソード4の直前を描くスピンオフ。帝国の兵器デス・スターの設計図をめぐる作戦に挑む。",
+      "prerequisites": [
+        "a-new-hope"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/movie/r1"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-5ec74210-f970-42b7-a39f-8653c0a9eab8"
+        }
+      ]
+    },
+    {
+      "id": "rebels-s4",
+      "titleJa": "スター・ウォーズ 反乱者たち シーズン4",
+      "titleOriginal": "Star Wars Rebels Season 4",
+      "type": "animated_series",
+      "season": 4,
+      "releaseDate": "2017-10-16",
+      "releaseDateJp": "2017-12-16",
+      "runtimeMinutes": null,
+      "episodes": 15,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 300,
+        "label": "1 BBY",
+        "note": null
+      },
+      "characters": [
+        "エズラ・ブリッジャー",
+        "ケイナン・ジャラス",
+        "ヘラ・シンドゥーラ",
+        "サビーヌ・レン",
+        "ゼブ・オレリオス",
+        "スローン大提督"
+      ],
+      "positioning": "エズラの故郷の星をめぐり、ゴーストの仲間たちが帝国との戦いに臨む、『反乱者たち』の最終シーズン。",
+      "prerequisites": [
+        "rebels-s3"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-08249c74-0178-4861-a1e4-dfc7b168dce5"
+        }
+      ]
+    },
+    {
+      "id": "last-jedi",
+      "titleJa": "スター・ウォーズ エピソード8／最後のジェダイ",
+      "titleOriginal": "Star Wars: Episode VIII – The Last Jedi",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2017-12-15",
+      "releaseDateJp": "2017-12-15",
+      "runtimeMinutes": 152,
+      "episodes": null,
+      "group": "rise-of-the-first-order",
+      "timeline": {
+        "order": 450,
+        "label": "34 ABY",
+        "note": null
+      },
+      "characters": [
+        "レイ",
+        "カイロ・レン",
+        "フィン",
+        "ポー・ダメロン",
+        "ローズ・ティコ"
+      ],
+      "positioning": "『フォースの覚醒』に続く新3部作の第2作。レイの修行と、レジスタンスの苦しい戦いを描く。",
+      "prerequisites": [
+        "force-awakens"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/movie/lastjedi"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-50c1aff5-3051-4839-9ebf-e332c635e216"
+        }
+      ]
+    },
+    {
+      "id": "solo",
+      "titleJa": "ハン・ソロ／スター・ウォーズ・ストーリー",
+      "titleOriginal": "Solo: A Star Wars Story",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2018-05-25",
+      "releaseDateJp": "2018-06-29",
+      "runtimeMinutes": 135,
+      "episodes": null,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 230,
+        "label": "13〜10 BBY",
+        "note": "冒頭は本筋より数年前を描く。"
+      },
+      "characters": [
+        "ハン・ソロ",
+        "チューバッカ",
+        "ランド・カルリジアン",
+        "キーラ",
+        "ベケット"
+      ],
+      "positioning": "若き日のハン・ソロを描くスピンオフ。相棒チューバッカとの出会いや、危険な強盗計画に挑む姿を追う。",
+      "prerequisites": [
+        "a-new-hope"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/movie/hansolo"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-791bc772-d930-40c9-83ec-5ef85923573e"
+        }
+      ]
+    },
+    {
+      "id": "resistance-s1",
+      "titleJa": "スター・ウォーズ レジスタンス シーズン1",
+      "titleOriginal": "Star Wars Resistance Season 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2018-10-07",
+      "releaseDateJp": "2018-12-09",
+      "runtimeMinutes": null,
+      "episodes": 21,
+      "group": "rise-of-the-first-order",
+      "timeline": {
+        "order": 420,
+        "label": "34 ABY",
+        "note": null
+      },
+      "characters": [
+        "カズーダ・ジオノ",
+        "ジャレク・イェーガー",
+        "ポー・ダメロン",
+        "BB-8",
+        "キャプテン・ファズマ"
+      ],
+      "positioning": "若きパイロットのカズが、勢力を広げるファースト・オーダーを探るスパイになるシリーズの始まり。",
+      "prerequisites": [
+        "force-awakens"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/tv/resistance"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-01ad3367-1b24-458c-a8fb-a245226ea237"
+        }
+      ]
+    },
+    {
+      "id": "resistance-s2",
+      "titleJa": "スター・ウォーズ レジスタンス シーズン2",
+      "titleOriginal": "Star Wars Resistance Season 2",
+      "type": "animated_series",
+      "season": 2,
+      "releaseDate": "2019-10-06",
+      "releaseDateJp": "2019-12-21",
+      "runtimeMinutes": null,
+      "episodes": 19,
+      "group": "rise-of-the-first-order",
+      "timeline": {
+        "order": 440,
+        "label": "34〜35 ABY",
+        "note": null
+      },
+      "characters": [
+        "カズーダ・ジオノ",
+        "ジャレク・イェーガー",
+        "タム・リヴォーラ",
+        "トーラ・ドーザ",
+        "ニーク・ヴォゾ"
+      ],
+      "positioning": "カズと仲間たちの冒険を描く『レジスタンス』の最終シーズン。ファースト・オーダーとの対立が深まる。",
+      "prerequisites": [
+        "resistance-s1",
+        "force-awakens",
+        "last-jedi"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/tv/resistance"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-01ad3367-1b24-458c-a8fb-a245226ea237"
+        }
+      ]
+    },
+    {
+      "id": "mandalorian-s1",
+      "titleJa": "マンダロリアン シーズン1",
+      "titleOriginal": "The Mandalorian Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2019-11-12",
+      "releaseDateJp": "2019-12-26",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": "new-republic",
+      "timeline": {
+        "order": 350,
+        "label": "9 ABY",
+        "note": null
+      },
+      "characters": [
+        "マンダロリアン",
+        "グリーフ・カルガ",
+        "キャラ・デューン",
+        "クイール",
+        "IG-11"
+      ],
+      "positioning": "実写ドラマの第1弾。辺境を旅する孤高の賞金稼ぎが、ある依頼を引き受けることから物語が始まる。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/mandalorian/season1"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/series/the-mandalorian/3jLIGMDYINqD"
+        }
+      ]
+    },
+    {
+      "id": "rise-of-skywalker",
+      "titleJa": "スター・ウォーズ エピソード9／スカイウォーカーの夜明け",
+      "titleOriginal": "Star Wars: Episode IX – The Rise of Skywalker",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2019-12-20",
+      "releaseDateJp": "2019-12-20",
+      "runtimeMinutes": 142,
+      "episodes": null,
+      "group": "rise-of-the-first-order",
+      "timeline": {
+        "order": 460,
+        "label": "35 ABY",
+        "note": null
+      },
+      "characters": [
+        "レイ",
+        "カイロ・レン",
+        "フィン",
+        "ポー・ダメロン",
+        "C-3PO"
+      ],
+      "positioning": "レイたちの戦いが最後の局面へ。新3部作と、全9作のスカイウォーカー・サーガの完結編。",
+      "prerequisites": [
+        "return-of-the-jedi",
+        "force-awakens",
+        "last-jedi"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/movie/skywalker"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-43f9c275-e7e8-4ab3-802d-00d06a8ad841"
+        }
+      ]
+    },
+    {
+      "id": "clone-wars-s7",
+      "titleJa": "スター・ウォーズ：クローン・ウォーズ シーズン7",
+      "titleOriginal": "Star Wars: The Clone Wars Season 7",
+      "type": "animated_series",
+      "season": 7,
+      "releaseDate": "2020-02-21",
+      "releaseDateJp": "2020-06-11",
+      "runtimeMinutes": null,
+      "episodes": 12,
+      "group": "fall-of-the-jedi",
+      "timeline": {
+        "order": 140,
+        "label": "22〜19 BBY",
+        "note": null
+      },
+      "characters": [
+        "アナキン・スカイウォーカー",
+        "アソーカ・タノ",
+        "オビ＝ワン・ケノービ",
+        "キャプテン・レックス"
+      ],
+      "positioning": "シリーズの最終章。クローン戦争を戦ってきたジェダイとクローン兵たちの物語を締めくくる。",
+      "prerequisites": [
+        "revenge-of-the-sith",
+        "clone-wars-s5",
+        "clone-wars-s6"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-314f14b4-b70a-4ec6-b634-2559f0b1f77e"
+        }
+      ]
+    },
+    {
+      "id": "mandalorian-s2",
+      "titleJa": "マンダロリアン シーズン2",
+      "titleOriginal": "The Mandalorian Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2020-10-30",
+      "releaseDateJp": "2020-10-30",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": "new-republic",
+      "timeline": {
+        "order": 360,
+        "label": "9 ABY",
+        "note": null
+      },
+      "characters": [
+        "マンダロリアン",
+        "ザ・チャイルド",
+        "グリーフ・カルガ",
+        "キャラ・デューン"
+      ],
+      "positioning": "マンダロリアンがザ・チャイルドを仲間のもとへ返すため、手がかりを求めて銀河を旅する続編。",
+      "prerequisites": [
+        "mandalorian-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/mandalorian/season2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/series/the-mandalorian/3jLIGMDYINqD"
+        }
+      ]
+    },
+    {
+      "id": "bad-batch-s1",
+      "titleJa": "スター・ウォーズ：バッド・バッチ シーズン1",
+      "titleOriginal": "Star Wars: The Bad Batch Season 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2021-05-04",
+      "releaseDateJp": "2021-05-04",
+      "runtimeMinutes": null,
+      "episodes": 16,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 190,
+        "label": "19 BBY",
+        "note": null
+      },
+      "characters": [
+        "ハンター",
+        "オメガ",
+        "レッカー",
+        "テク",
+        "エコー",
+        "クロスヘアー"
+      ],
+      "positioning": "個性的なクローン兵の特殊部隊が、クローン戦争後の銀河で新たな生き方を探すシリーズの始まり。",
+      "prerequisites": [
+        "clone-wars-s7"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-c93113fb-94ec-43b6-9d38-308825f7cd94"
+        }
+      ]
+    },
+    {
+      "id": "visions-s1",
+      "titleJa": "スター・ウォーズ：ビジョンズ シーズン1",
+      "titleOriginal": "Star Wars: Visions Volume 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2021-09-22",
+      "releaseDateJp": "2021-09-22",
+      "runtimeMinutes": null,
+      "episodes": 9,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ローニン",
+        "カーラ",
+        "エフ",
+        "T0-B1"
+      ],
+      "positioning": "日本のアニメスタジオが自由な発想で描く短編集の第1弾。各話は独立した物語。",
+      "prerequisites": [],
+      "canon": "non_canon",
+      "relatedNote": "正史の時系列に縛られない短編集で、本編を知らなくても楽しめる。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-2bd9a5cd-ab23-40ec-b211-4c87f2e94528"
+        }
+      ]
+    },
+    {
+      "id": "book-of-boba-fett-s1",
+      "titleJa": "ボバ・フェット／The Book of Boba Fett シーズン1",
+      "titleOriginal": "The Book of Boba Fett Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2021-12-29",
+      "releaseDateJp": "2021-12-29",
+      "runtimeMinutes": null,
+      "episodes": 7,
+      "group": "new-republic",
+      "timeline": {
+        "order": 370,
+        "label": "9 ABY",
+        "note": null
+      },
+      "characters": [
+        "ボバ・フェット",
+        "フェネック・シャンド",
+        "ガーザ・フウィップ"
+      ],
+      "positioning": "『マンダロリアン』から派生した物語。賞金稼ぎだったボバ・フェットが、砂の惑星の裏社会で縄張りを築こうとする。",
+      "prerequisites": [
+        "return-of-the-jedi",
+        "mandalorian-s2"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/series/the-book-of-boba-fett/57TL7zLNu2wf"
+        }
+      ]
+    },
+    {
+      "id": "obi-wan-kenobi-s1",
+      "titleJa": "オビ＝ワン・ケノービ シーズン1",
+      "titleOriginal": "Obi-Wan Kenobi Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2022-05-27",
+      "releaseDateJp": "2022-05-27",
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 240,
+        "label": "9 BBY",
+        "note": null
+      },
+      "characters": [
+        "オビ＝ワン・ケノービ",
+        "ダース・ベイダー",
+        "サード・シスター",
+        "オーウェン・ラーズ",
+        "大尋問官"
+      ],
+      "positioning": "エピソード3の10年後が舞台。帝国の追跡を逃れて身を隠すオビ＝ワンが、新たな任務に向かう。",
+      "prerequisites": [
+        "revenge-of-the-sith",
+        "a-new-hope"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/drama/obi-wan-kenobi"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/series/obi-wan-kenobi/2JYKcHv9fRJb"
+        }
+      ]
+    },
+    {
+      "id": "andor-s1",
+      "titleJa": "キャシアン・アンドー シーズン1",
+      "titleOriginal": "Andor Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2022-09-21",
+      "releaseDateJp": "2022-09-21",
+      "runtimeMinutes": null,
+      "episodes": 12,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 250,
+        "label": "5 BBY",
+        "note": null
+      },
+      "characters": [
+        "キャシアン・アンドー",
+        "ルーセン・レイエル",
+        "モン・モスマ",
+        "ビックス・カリーン",
+        "デドラ・ミーロ",
+        "シリル・カーン"
+      ],
+      "positioning": "映画『ローグ・ワン』の5年前から、キャシアンが反乱へと身を投じていく道のりを描く始まりの物語。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/drama/cassian-andor"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/series/star-wars-andor/3xsQKWG00GL5"
+        }
+      ]
+    },
+    {
+      "id": "tales-of-the-jedi",
+      "titleJa": "スター・ウォーズ：テイルズ・オブ・ジェダイ",
+      "titleOriginal": "Star Wars: Tales of the Jedi",
+      "type": "animated_series",
+      "season": null,
+      "releaseDate": "2022-10-26",
+      "releaseDateJp": "2022-10-26",
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "fall-of-the-jedi",
+      "timeline": {
+        "order": 150,
+        "label": "68〜17 BBYごろ",
+        "note": "前日譚3部作の時代を中心にした短編集で、話ごとに年代が変わる。"
+      },
+      "characters": [
+        "アソーカ・タノ",
+        "ドゥークー伯爵",
+        "クワイ＝ガン・ジン"
+      ],
+      "positioning": "アソーカとドゥークー、二人のジェダイの人生の節目を描く短編集。それぞれが下す選択を追う。",
+      "prerequisites": [
+        "attack-of-the-clones",
+        "revenge-of-the-sith",
+        "clone-wars-s7"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-da8eb910-7fba-44ae-a37e-edd4b4d6630b"
+        }
+      ]
+    },
+    {
+      "id": "bad-batch-s2",
+      "titleJa": "スター・ウォーズ：バッド・バッチ シーズン2",
+      "titleOriginal": "Star Wars: The Bad Batch Season 2",
+      "type": "animated_series",
+      "season": 2,
+      "releaseDate": "2023-01-04",
+      "releaseDateJp": "2023-01-04",
+      "runtimeMinutes": null,
+      "episodes": 16,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 200,
+        "label": "19〜18 BBYごろ",
+        "note": null
+      },
+      "characters": [
+        "ハンター",
+        "オメガ",
+        "レッカー",
+        "テク",
+        "エコー",
+        "クロスヘアー"
+      ],
+      "positioning": "帝国の支配が広がる銀河で、仕事を請け負って暮らすバッド・バッチが、この先の生き方を問われる第2章。",
+      "prerequisites": [
+        "bad-batch-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-c93113fb-94ec-43b6-9d38-308825f7cd94"
+        }
+      ]
+    },
+    {
+      "id": "mandalorian-s3",
+      "titleJa": "マンダロリアン シーズン3",
+      "titleOriginal": "The Mandalorian Season 3",
+      "type": "live_series",
+      "season": 3,
+      "releaseDate": "2023-03-01",
+      "releaseDateJp": "2023-03-01",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": "new-republic",
+      "timeline": {
+        "order": 380,
+        "label": "9 ABY",
+        "note": null
+      },
+      "characters": [
+        "マンダロリアン",
+        "グローグー",
+        "ボ＝カターン・クライズ",
+        "グリーフ・カルガ"
+      ],
+      "positioning": "マンダロリアンがグローグーとともに、一族の故郷の星マンダロアを目指す。シーズン2と『ボバ・フェット』に続く物語。",
+      "prerequisites": [
+        "mandalorian-s2",
+        "book-of-boba-fett-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/mandalorian/season3"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/series/the-mandalorian/3jLIGMDYINqD"
+        }
+      ]
+    },
+    {
+      "id": "visions-s2",
+      "titleJa": "スター・ウォーズ：ビジョンズ シーズン2",
+      "titleOriginal": "Star Wars: Visions Volume 2",
+      "type": "animated_series",
+      "season": 2,
+      "releaseDate": "2023-05-04",
+      "releaseDateJp": "2023-05-04",
+      "runtimeMinutes": null,
+      "episodes": 9,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "アンニ"
+      ],
+      "positioning": "世界各国のアニメスタジオが、それぞれの作風で描く短編集の第2弾。",
+      "prerequisites": [],
+      "canon": "non_canon",
+      "relatedNote": "本編の流れから独立した短編集で、各話が別々の物語になっている。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-2bd9a5cd-ab23-40ec-b211-4c87f2e94528"
+        }
+      ]
+    },
+    {
+      "id": "young-jedi-adventures-s1",
+      "titleJa": "スター・ウォーズ：ヤング・ジェダイ・アドベンチャー シーズン1",
+      "titleOriginal": "Star Wars: Young Jedi Adventures Season 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2023-05-04",
+      "releaseDateJp": "2023-05-04",
+      "runtimeMinutes": null,
+      "episodes": 25,
+      "group": "high-republic",
+      "timeline": {
+        "order": 10,
+        "label": "232 BBYごろ",
+        "note": "エピソード1のおよそ200年前。"
+      },
+      "characters": [
+        "カイ・ブライトスター",
+        "リス・ソレイ",
+        "ナブス",
+        "ヨーダ",
+        "ナッシュ・デュランゴ"
+      ],
+      "positioning": "ジェダイを目指すカイたち3人の子どもの冒険が始まる、幼い子ども向けのアニメ。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-faa35b37-3287-4a7c-9d42-a3a5f9ad9185"
+        }
+      ]
+    },
+    {
+      "id": "ahsoka-s1",
+      "titleJa": "スター・ウォーズ：アソーカ シーズン1",
+      "titleOriginal": "Ahsoka Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2023-08-22",
+      "releaseDateJp": "2023-08-23",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": "new-republic",
+      "timeline": {
+        "order": 390,
+        "label": "9 ABY",
+        "note": null
+      },
+      "characters": [
+        "アソーカ・タノ",
+        "サビーヌ・レン",
+        "ヘラ・シンドゥーラ",
+        "ベイラン・スコール",
+        "シン・ハティ"
+      ],
+      "positioning": "アニメ『反乱者たち』の流れをくむ物語。アソーカが、銀河に迫る新たな脅威を追う。",
+      "prerequisites": [
+        "rebels-s4",
+        "mandalorian-s2"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/drama/ahsoka"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/series/ahsoka/pdpjs2TO4zJ4"
+        }
+      ]
+    },
+    {
+      "id": "bad-batch-s3",
+      "titleJa": "スター・ウォーズ：バッド・バッチ シーズン3",
+      "titleOriginal": "Star Wars: The Bad Batch Season 3",
+      "type": "animated_series",
+      "season": 3,
+      "releaseDate": "2024-02-21",
+      "releaseDateJp": "2024-02-21",
+      "runtimeMinutes": null,
+      "episodes": 15,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 210,
+        "label": "18 BBYごろ",
+        "note": null
+      },
+      "characters": [
+        "ハンター",
+        "オメガ",
+        "レッカー",
+        "クロスヘアー"
+      ],
+      "positioning": "クローン部隊バッド・バッチとオメガの物語を締めくくるファイナル・シーズン。",
+      "prerequisites": [
+        "bad-batch-s2"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-c93113fb-94ec-43b6-9d38-308825f7cd94"
+        }
+      ]
+    },
+    {
+      "id": "tales-of-the-empire",
+      "titleJa": "スター・ウォーズ：テイルズ・オブ・エンパイア",
+      "titleOriginal": "Star Wars: Tales of the Empire",
+      "type": "animated_series",
+      "season": null,
+      "releaseDate": "2024-05-04",
+      "releaseDateJp": "2024-05-04",
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 170,
+        "label": "20 BBY〜9 ABY",
+        "note": "話ごとに年代が大きく変わる短編集。"
+      },
+      "characters": [
+        "モーガン・エルズベス",
+        "バリス・オフィー",
+        "グリーヴァス将軍"
+      ],
+      "positioning": "帝国の支配が広がる銀河を、モーガンとバリスの二人の視点で描く短編集。それぞれの選択を追う。",
+      "prerequisites": [
+        "revenge-of-the-sith",
+        "clone-wars-s5",
+        "mandalorian-s2"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-b9acb4dc-2c55-4829-9ecf-37d1f96ff29f"
+        }
+      ]
+    },
+    {
+      "id": "acolyte-s1",
+      "titleJa": "スター・ウォーズ：アコライト シーズン1",
+      "titleOriginal": "The Acolyte Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2024-06-04",
+      "releaseDateJp": "2024-06-05",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": "high-republic",
+      "timeline": {
+        "order": 40,
+        "label": "132 BBY",
+        "note": null
+      },
+      "characters": [
+        "ソル",
+        "オーシャ・アニセヤ",
+        "ヨード・ファンダー",
+        "ジェキ・ロン"
+      ],
+      "positioning": "エピソード1の約100年前が舞台。連続する事件を調べるジェダイ・マスターが、過去と向き合うミステリー。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/series/the-acolyte/39RAA0bOYXQ0"
+        }
+      ]
+    },
+    {
+      "id": "young-jedi-adventures-s2",
+      "titleJa": "スター・ウォーズ：ヤング・ジェダイ・アドベンチャー シーズン2",
+      "titleOriginal": "Star Wars: Young Jedi Adventures Season 2",
+      "type": "animated_series",
+      "season": 2,
+      "releaseDate": "2024-08-14",
+      "releaseDateJp": "2024-08-14",
+      "runtimeMinutes": null,
+      "episodes": 23,
+      "group": "high-republic",
+      "timeline": {
+        "order": 20,
+        "label": "232 BBYごろ",
+        "note": null
+      },
+      "characters": [
+        "カイ・ブライトスター",
+        "リス・ソレイ",
+        "ナブス",
+        "ヨーダ"
+      ],
+      "positioning": "カイたちが訓練を続けながら、銀河のあちこちでより大きな任務に挑む。",
+      "prerequisites": [
+        "young-jedi-adventures-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-faa35b37-3287-4a7c-9d42-a3a5f9ad9185"
+        }
+      ]
+    },
+    {
+      "id": "skeleton-crew-s1",
+      "titleJa": "スター・ウォーズ：スケルトン・クルー シーズン1",
+      "titleOriginal": "Star Wars: Skeleton Crew Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2024-12-02",
+      "releaseDateJp": "2024-12-03",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": "new-republic",
+      "timeline": {
+        "order": 400,
+        "label": "9 ABYごろ",
+        "note": null
+      },
+      "characters": [
+        "ウィム",
+        "ファーン",
+        "KB",
+        "ニール",
+        "ジョッド・ナ・ナウッド"
+      ],
+      "positioning": "銀河で迷子になった4人の子どもたちが、故郷の星へ帰る道を探す冒険物語。",
+      "prerequisites": [],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/series/star-wars-skeleton-crew/5V2Mi4qOaO77"
+        }
+      ]
+    },
+    {
+      "id": "andor-s2",
+      "titleJa": "キャシアン・アンドー シーズン2",
+      "titleOriginal": "Andor Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2025-04-22",
+      "releaseDateJp": "2025-04-23",
+      "runtimeMinutes": null,
+      "episodes": 12,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 260,
+        "label": "4〜1 BBY",
+        "note": null
+      },
+      "characters": [
+        "キャシアン・アンドー",
+        "ルーセン・レイエル",
+        "モン・モスマ",
+        "ビックス・カリーン",
+        "デドラ・ミーロ",
+        "シリル・カーン"
+      ],
+      "positioning": "反乱の道を進むキャシアンを描く続編。映画『ローグ・ワン』へとつながっていく。",
+      "prerequisites": [
+        "andor-s1"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/drama/cassian-andor"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/series/star-wars-andor/3xsQKWG00GL5"
+        }
+      ]
+    },
+    {
+      "id": "tales-of-the-underworld",
+      "titleJa": "スター・ウォーズ：テイルズ・オブ・アンダーワールド",
+      "titleOriginal": "Star Wars: Tales of the Underworld",
+      "type": "animated_series",
+      "season": null,
+      "releaseDate": "2025-05-04",
+      "releaseDateJp": "2025-05-04",
+      "runtimeMinutes": null,
+      "episodes": 6,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 180,
+        "label": "18 BBYごろ",
+        "note": "それより前の時代の話も含む短編集。"
+      },
+      "characters": [
+        "アサージ・ヴェントレス",
+        "キャド・ベイン"
+      ],
+      "positioning": "銀河の裏社会が舞台の短編集。ヴェントレスの新たな道と、キャド・ベインの過去との対峙を描く。",
+      "prerequisites": [
+        "clone-wars-s3",
+        "clone-wars-s4",
+        "bad-batch-s3"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-421b732e-fe78-4cfc-93e9-d3fbca13bb91"
+        }
+      ]
+    },
+    {
+      "id": "visions-s3",
+      "titleJa": "スター・ウォーズ：ビジョンズ シーズン3",
+      "titleOriginal": "Star Wars: Visions Volume 3",
+      "type": "animated_series",
+      "season": 3,
+      "releaseDate": "2025-10-29",
+      "releaseDateJp": "2025-10-29",
+      "runtimeMinutes": null,
+      "episodes": 9,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ローニン",
+        "カーラ",
+        "エフ",
+        "ユコ"
+      ],
+      "positioning": "日本のアニメスタジオが再び集結した短編集の第3弾。第1弾の続編と新作が並ぶ。",
+      "prerequisites": [
+        "visions-s1"
+      ],
+      "canon": "non_canon",
+      "relatedNote": "本編の時系列から独立した短編集で、一部の話は第1弾から続く。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-2bd9a5cd-ab23-40ec-b211-4c87f2e94528"
+        }
+      ]
+    },
+    {
+      "id": "young-jedi-adventures-s3",
+      "titleJa": "スター・ウォーズ：ヤング・ジェダイ・アドベンチャー シーズン3",
+      "titleOriginal": "Star Wars: Young Jedi Adventures Season 3",
+      "type": "animated_series",
+      "season": 3,
+      "releaseDate": "2025-12-08",
+      "releaseDateJp": "2025-12-08",
+      "runtimeMinutes": null,
+      "episodes": 7,
+      "group": "high-republic",
+      "timeline": {
+        "order": 30,
+        "label": "232 BBYごろ",
+        "note": null
+      },
+      "characters": [
+        "カイ・ブライトスター",
+        "リス・ソレイ",
+        "ナブス",
+        "ヨーダ"
+      ],
+      "positioning": "カイたちが新しいドロイドの仲間と出会い、いたずら好きのドロイド職人に立ち向かう。",
+      "prerequisites": [
+        "young-jedi-adventures-s2"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-faa35b37-3287-4a7c-9d42-a3a5f9ad9185"
+        }
+      ]
+    },
+    {
+      "id": "maul-shadow-lord-s1",
+      "titleJa": "スター・ウォーズ：モール／シャドウ・ロード シーズン1",
+      "titleOriginal": "Star Wars: Maul – Shadow Lord Season 1",
+      "type": "animated_series",
+      "season": 1,
+      "releaseDate": "2026-04-06",
+      "releaseDateJp": "2026-04-06",
+      "runtimeMinutes": null,
+      "episodes": 10,
+      "group": "reign-of-the-empire",
+      "timeline": {
+        "order": 220,
+        "label": "18 BBYごろ",
+        "note": null
+      },
+      "characters": [
+        "モール",
+        "デヴォン・イザラ",
+        "ブランダー・ローソン",
+        "2B0T"
+      ],
+      "positioning": "帝国の時代の初め、モールが裏社会で勢力を立て直そうとする新シリーズの始まり。",
+      "prerequisites": [
+        "phantom-menace",
+        "clone-wars-s7"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-9ba0f41b-6173-4ff1-8967-71cad0620244"
+        }
+      ]
+    },
+    {
+      "id": "mandalorian-and-grogu",
+      "titleJa": "スター・ウォーズ／マンダロリアン・アンド・グローグー",
+      "titleOriginal": "The Mandalorian and Grogu",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2026-05-22",
+      "releaseDateJp": "2026-05-22",
+      "runtimeMinutes": 132,
+      "episodes": null,
+      "group": "new-republic",
+      "timeline": {
+        "order": 410,
+        "label": "14 ABYごろ",
+        "note": null
+      },
+      "characters": [
+        "マンダロリアン",
+        "グローグー",
+        "ウォード大佐",
+        "ロッタ・ザ・ハット"
+      ],
+      "positioning": "ドラマ『マンダロリアン』の映画版。賞金稼ぎマンダロリアンとグローグーの新たな任務を描く。",
+      "prerequisites": [
+        "mandalorian-s1",
+        "mandalorian-s2",
+        "mandalorian-s3"
+      ],
+      "canon": "main",
+      "relatedNote": null,
+      "links": [
+        {
+          "label": "スター・ウォーズ公式サイト",
+          "url": "https://starwars.disney.co.jp/movie/mandalorian-grogu"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-d830ec57-499e-498c-b6b3-2b85a18a5f51"
+        }
+      ]
+    },
+    {
+      "id": "visions-presents-the-ninth-jedi",
+      "titleJa": "スター・ウォーズ：ビジョンズ／九人目のジェダイ",
+      "titleOriginal": "Star Wars: Visions Presents – The Ninth Jedi",
+      "type": "animated_series",
+      "season": null,
+      "releaseDate": "2026-08-05",
+      "releaseDateJp": "2026-08-05",
+      "runtimeMinutes": null,
+      "episodes": 8,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "カーラ",
+        "ジーマ",
+        "ジューロ",
+        "ナワーム"
+      ],
+      "positioning": "『ビジョンズ』の短編から生まれた長編シリーズ。さらわれた父を救うため、カーラが戦いに身を投じる。",
+      "prerequisites": [
+        "visions-s1",
+        "visions-s3"
+      ],
+      "canon": "non_canon",
+      "relatedNote": "『ビジョンズ』の短編から広がった物語で、本編の時系列とは独立している。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-921588f0-9a3b-4cd6-80d6-0a7cc9ed388a"
+        }
+      ]
+    }
+  ],
+  "defaults": {
+    "watched": [],
+    "routes": []
+  }
+}

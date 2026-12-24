@@ -59,7 +59,7 @@ Disney 買収後の正史だけを対象にする。エピソード1〜9、ス�
   "schemaVersion": 1,
   "id": "mcu",
   "title": "MCU",
-  "timelineLabel": "作中の年",                 // スター・ウォーズでは「BBY / ABY」
+  "timelineLabel": "作中の年",                 // スター・ウォーズでは「作中の年（BBY / ABY）」
   "grouping": { "label": "フェーズ", "parentLabel": "サーガ" },
   "groups": [
     { "id": "phase1", "label": "フェーズ1", "parent": "infinity" }
