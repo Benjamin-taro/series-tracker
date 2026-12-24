@@ -7,7 +7,7 @@ import { isWatched } from '../lib/watched';
 import type { Route, Series, Work } from '../schema';
 import { Badge } from './Badge';
 import { CheckMark } from './CheckMark';
-import { CANON_LABEL } from './labels';
+import { CANON_LABEL, OTHER_WORLD_LABEL } from './labels';
 import { Sheet } from './Sheet';
 import { TypeTag } from './TypeTag';
 import type { RowContext } from './WorkRow';
@@ -43,6 +43,11 @@ function SpoilerFields({ series, work }: { series: Series; work: Work }) {
           <span className="mt-1 block text-sm text-muted">{work.timeline.note}</span>
         )}
       </Field>
+      {work.otherWorld && (
+        <Field label="舞台">
+          <Badge>{OTHER_WORLD_LABEL}</Badge>
+        </Field>
+      )}
       {work.relatedNote && <Field label="本編との関係">{work.relatedNote}</Field>}
     </dl>
   );

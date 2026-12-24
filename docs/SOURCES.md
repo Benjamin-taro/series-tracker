@@ -198,3 +198,31 @@
 | maul-shadow-lord-s1 | [1](https://en.wikipedia.org/wiki/Star_Wars:_Maul_%E2%80%93_Shadow_Lord) [2](https://www.disneyplus.com/ja-jp/explore/articles/star-wars-maul-shadow-lord) [3](https://starwars.fandom.com/wiki/Maul_-_Shadow_Lord_Season_1) [4](https://starwars.disney.co.jp/) | 作中年は英語版Wikipedia「クローン戦争の約1年後」からの換算（推定）。Wookieepediaは17〜13 BBYで食い違う。Disney+作品ページは接続エラーで、公式記事と公式サイトのリンクで対応を確認。日本語版Wikipediaの記事は見つからず、突き合わせは公式記事と英語版 |
 | mandalorian-and-grogu | [1](https://starwars.disney.co.jp/movie/mandalorian-grogu) [2](https://en.wikipedia.org/wiki/The_Mandalorian_and_Grogu) [3](https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%B3%E3%83%80%E3%83%AD%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%B3%E3%83%89%E3%83%BB%E3%82%B0%E3%83%AD%E3%83%BC%E3%82%B0%E3%83%BC) [4](https://starwars.fandom.com/wiki/Timeline_of_canon_media) [5](https://starwars.disney.co.jp/titlelist) [6](https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_and_Grogu) | 作中年は推定。Wookieepediaはc. 14 ABY(非公式)、他の媒体には12 ABY前後とする記述もある。公式の明示は未確認。Disney+の作品ページは直接開けていないため、公式の記事のリンクか検索結果で題名とURLの対応を確認 |
 | visions-presents-the-ninth-jedi | [1](https://www.disneyplus.com/ja-jp/browse/entity-921588f0-9a3b-4cd6-80d6-0a7cc9ed388a) [2](https://en.wikipedia.org/wiki/Star_Wars:_Visions_Presents) [3](https://dengekionline.com/article/202607/80266) [4](https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA:_%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%BA) | 邦題はDisney+作品ページと電撃の発表記事で確認。Anime Expoでの先行上映(2026-07)はあるが配信開始日を採用。非正史のため timeline は null |
+
+## 別の世界の印と、名前のつながり
+2026-12-24 に確かめた。根拠は主に英語版 Wikipedia で、公式サイトが「別の世界」と明言するページは、ほとんど見つからなかった。
+
+### 別の世界が舞台（`otherWorld`）
+上映時間か話数の大半が、本編と別の世界や時間軸の作品に付けた。割合は、あらすじの分量などからの判断。
+
+| 作品 | 出典 |
+|---|---|
+| x-men | [1](https://en.wikipedia.org/wiki/Avengers:_Doomsday) |
+| x2 | [1](https://en.wikipedia.org/wiki/Avengers:_Doomsday) |
+| what-if-s1 | [1](https://en.wikipedia.org/wiki/What_If...%3F_(TV_series)) |
+| what-if-s2 | [1](https://en.wikipedia.org/wiki/What_If...%3F_(TV_series)) |
+| what-if-s3 | [1](https://en.wikipedia.org/wiki/What_If...%3F_season_3) |
+| marvel-zombies-s1 | [1](https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)) |
+| deadpool-and-wolverine | [1](https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine) |
+| fantastic-four-first-steps | [1](https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps) |
+| x-men-97-s1 | [1](https://en.wikipedia.org/wiki/X-Men_%2797) |
+| x-men-97-s2 | [1](https://en.wikipedia.org/wiki/X-Men_%2797) |
+| your-friendly-neighborhood-spider-man-s1 | [1](https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man) |
+
+判断が割れた作品には付けていない: [`avengers-doomsday`](https://en.wikipedia.org/wiki/Avengers:_Doomsday)、[`doctor-strange-in-the-multiverse-of-madness`](https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness)、[`loki-s1`・`loki-s2`](https://en.wikipedia.org/wiki/Loki_(TV_series))。
+
+### 名前のつながり（`aliases`）
+先の展開がわかる組があるので、組の中身はデータだけに書く。
+
+- MCU（データの順）: [1](https://en.wikipedia.org/wiki/Steve_Rogers_(Marvel_Cinematic_Universe))、[2](https://en.wikipedia.org/wiki/T%27Challa_(Marvel_Cinematic_Universe))、[3](https://en.wikipedia.org/wiki/Bucky_Barnes_(Marvel_Cinematic_Universe))、[4](https://en.wikipedia.org/wiki/Agatha_Harkness_(Marvel_Cinematic_Universe))、[5](https://en.wikipedia.org/wiki/Trevor_Slattery)、[6](https://en.wikipedia.org/wiki/Moon_Knight_(Marvel_Cinematic_Universe))、[7](https://en.wikipedia.org/wiki/Hope_van_Dyne_(Marvel_Cinematic_Universe))、[8](https://en.wikipedia.org/wiki/Peggy_Carter_(Marvel_Cinematic_Universe))
+- スター・ウォーズ（データの順）: [1](https://en.wikipedia.org/wiki/Darth_Vader)、[2](https://en.wikipedia.org/wiki/Darth_Maul)、[3](https://en.wikipedia.org/wiki/Grogu)

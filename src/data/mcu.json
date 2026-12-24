@@ -49,6 +49,16 @@
       "label": "マルチバース・サーガ"
     }
   ],
+  "aliases": [
+    { "names": ["キャプテン・アメリカ", "スティーブ・ロジャース"], "after": null },
+    { "names": ["ブラックパンサー", "ティ・チャラ"], "after": "captain-america-civil-war" },
+    { "names": ["ウィンター・ソルジャー", "バッキー・バーンズ"], "after": "captain-america-the-winter-soldier" },
+    { "names": ["アガサ・ハークネス", "アグネス"], "after": "wandavision-s1" },
+    { "names": ["トレヴァー・スラッタリー", "マンダリン"], "after": "iron-man-3" },
+    { "names": ["マーク・スペクター", "スティーヴン・グラント"], "after": "moon-knight-s1" },
+    { "names": ["ワスプ", "ホープ・ヴァン・ダイン"], "after": "ant-man-and-the-wasp" },
+    { "names": ["キャプテン・カーター", "ペギー・カーター"], "after": "what-if-s1" }
+  ],
   "works": [
     {
       "id": "x-men",
@@ -73,6 +83,7 @@
       "positioning": "ミュータントのチームX-MENの戦いを描く映画シリーズの第1作。人類との共存をめぐる対立が始まる。",
       "prerequisites": [],
       "canon": "related",
+      "otherWorld": true,
       "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。『ドゥームズデイ』に登場するプロフェッサーXが出ている。",
       "links": [
         {
@@ -110,6 +121,7 @@
         "x-men"
       ],
       "canon": "related",
+      "otherWorld": true,
       "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。『ドゥームズデイ』に登場するプロフェッサーXが出ている。",
       "links": [
         {
@@ -1721,6 +1733,7 @@
         "avengers-endgame"
       ],
       "canon": "main",
+      "otherWorld": true,
       "relatedNote": null,
       "links": [
         {
@@ -2497,6 +2510,7 @@
         "what-if-s1"
       ],
       "canon": "main",
+      "otherWorld": true,
       "relatedNote": null,
       "links": [
         {
@@ -2562,6 +2576,7 @@
       "positioning": "1990年代を舞台に、人類を守ってきたX-MENの新たな戦いが始まるアニメシリーズ。",
       "prerequisites": [],
       "canon": "non_canon",
+      "otherWorld": true,
       "relatedNote": "1990年代のアニメ版『X-MEN』の続編で、MCU本編とは別の時間軸の作品。",
       "links": [
         {
@@ -2598,6 +2613,7 @@
         "loki-s2"
       ],
       "canon": "main",
+      "otherWorld": true,
       "relatedNote": null,
       "links": [
         {
@@ -2673,6 +2689,7 @@
         "what-if-s2"
       ],
       "canon": "main",
+      "otherWorld": true,
       "relatedNote": null,
       "links": [
         {
@@ -2703,6 +2720,7 @@
       "positioning": "高校生のピーターがスパイダーマンへの道を歩み始める、新たなアニメシリーズの第1作。",
       "prerequisites": [],
       "canon": "non_canon",
+      "otherWorld": true,
       "relatedNote": "MCU本編とは別の世界を舞台にした、独立したスパイダーマンの物語。",
       "links": [
         {
@@ -2894,6 +2912,7 @@
       "positioning": "フェーズ6の映画第1作。別の地球で活躍する4人が脅威に挑む。『ドゥームズデイ』の前に観たい。",
       "prerequisites": [],
       "canon": "main",
+      "otherWorld": true,
       "relatedNote": null,
       "links": [
         {
@@ -2967,6 +2986,7 @@
         "what-if-s1"
       ],
       "canon": "main",
+      "otherWorld": true,
       "relatedNote": null,
       "links": [
         {
@@ -3106,6 +3126,7 @@
         "x-men-97-s1"
       ],
       "canon": "non_canon",
+      "otherWorld": true,
       "relatedNote": "1990年代のアニメ版『X-MEN』の続編で、MCU本編とは別の時間軸の作品。",
       "links": [
         {

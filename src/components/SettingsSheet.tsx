@@ -131,7 +131,7 @@ export function SettingsSheet({ series, state, store, getToday, notice, onClose 
           <span>
             <span className="block font-bold">未視聴の作品の内容を隠す</span>
             <span className="block text-sm text-muted">
-              作中の年代、位置付け、主要キャラクター、本編との関係
+              作中の年代、位置付け、主要キャラクター、別の世界の印、本編との関係。「人物」では、未視聴の作品にだけ出る人物も隠します
             </span>
           </span>
         </label>

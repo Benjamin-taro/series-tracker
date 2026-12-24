@@ -12,6 +12,7 @@ import type { TrackerStore } from '../lib/store';
 import { nextUndo, stillStands, type UndoSpot } from '../lib/undo';
 import { isWatched } from '../lib/watched';
 import type { Route, Series, WatchedEntry } from '../schema';
+import { CharacterView } from './CharacterView';
 import { DetailSheet } from './DetailSheet';
 import { RouteView } from './RouteView';
 import { Toolbar } from './Toolbar';
@@ -21,11 +22,12 @@ import { useUndo } from './useUndo';
 import { WorkList } from './WorkList';
 import type { RowContext } from './WorkRow';
 
-export type ViewMode = 'list' | 'route';
+export type ViewMode = 'list' | 'route' | 'characters';
 
 const VIEWS: { mode: ViewMode; label: string }[] = [
   { mode: 'list', label: '一覧' },
   { mode: 'route', label: 'ルート' },
+  { mode: 'characters', label: '人物' },
 ];
 
 const ignore = () => {};
@@ -53,7 +55,7 @@ type Props = {
   sheetWarning: ReactNode;
 };
 
-/** 1シリーズ分の一覧、ルート、詳細。フィルタはシリーズを切り替えると外れる */
+/** 1シリーズ分の一覧、ルート、人物、詳細。フィルタはシリーズを切り替えると外れる */
 export function SeriesView(props: Props) {
   const { series, routes, sortKey, onSortChange, row, generation, viewMode } = props;
   const openedWork = series.works.find((w) => w.id === props.openedWorkId);
@@ -114,7 +116,7 @@ export function SeriesView(props: Props) {
     if (removesRow) focusAfterRemoval(neighbor, fromKeyboard);
   };
 
-  // ルートでは、チェックしても行は消えない
+  // ルートと人物の画面では、チェックしても行は消えない
   const toggleOnRoute = (workId: string) => {
     const written = props.onToggle(workId);
     setUndo((current) =>
@@ -159,14 +161,15 @@ export function SeriesView(props: Props) {
   return (
     <>
       {placed === 'top' && floating}
-      <div role="group" aria-label="表示" className="mx-4 mt-3 grid grid-cols-2 border-b border-line">
+      {/* 文字を大きくしても3つの名前が1行に収まるように、大きさは画面の幅で抑える */}
+      <div role="group" aria-label="表示" className="mx-[16px] mt-3 grid grid-cols-3 border-b border-line">
         {VIEWS.map(({ mode, label }) => (
           <button
             key={mode}
             type="button"
             aria-pressed={viewMode === mode}
             onClick={() => props.onViewModeChange(mode)}
-            className="-mb-px min-h-11 border-b-4 border-transparent font-display text-lg font-bold text-muted aria-pressed:border-ink aria-pressed:text-ink"
+            className="-mb-px min-h-11 border-b-4 border-transparent font-display text-[min(1.125rem,7.5vw)] font-bold text-muted aria-pressed:border-ink aria-pressed:text-ink"
           >
             {label}
           </button>
@@ -186,12 +189,19 @@ export function SeriesView(props: Props) {
           totalCount={series.works.length}
         />
       )}
-      {row.hideSpoilers && (
+      {/* 人物の画面は、作品の行があるときだけ自分で出す */}
+      {row.hideSpoilers && viewMode !== 'characters' && (
         <p className="px-4 pt-2 pb-1 text-xs text-muted">
           未視聴の作品では「{series.timelineLabel}」を隠しています。
         </p>
       )}
-      {viewMode === 'route' ? (
+      {viewMode === 'characters' ? (
+        <CharacterView
+          series={series}
+          generation={generation}
+          row={{ ...row, onToggle: toggleOnRoute }}
+        />
+      ) : viewMode === 'route' ? (
         <RouteView
           series={series}
           routes={routes}

@@ -55,6 +55,8 @@ export const workSchema = z.strictObject({
   canon: canonSchema,
   relatedNote: z.string().nullable(),
   links: z.array(linkSchema).default([]),
+  /** 主な舞台が本編と別の世界 (D-021) */
+  otherWorld: z.boolean().default(false),
 });
 
 export const groupSchema = z.strictObject({
@@ -68,6 +70,14 @@ export const parentSchema = z.strictObject({
   label: z.string().min(1),
 });
 
+/** 作品によって名前が違う同じ人物 (ARCHITECTURE §3.1) */
+export const aliasSchema = z.strictObject({
+  /** 先頭を画面に出す */
+  names: z.array(z.string().min(1)).min(2, 'names は2つ以上書く'),
+  /** この作品を観るまでは別の人物として扱う。null ならいつでもつなぐ */
+  after: idSchema.nullable(),
+});
+
 export const seriesSchema = z.strictObject({
   schemaVersion: z.literal(1),
   id: idSchema,
@@ -79,6 +89,7 @@ export const seriesSchema = z.strictObject({
   }),
   groups: z.array(groupSchema),
   parents: z.array(parentSchema).default([]),
+  aliases: z.array(aliasSchema).default([]),
   works: z.array(workSchema),
   defaults: z.strictObject({
     watched: z.array(idSchema),
@@ -89,6 +100,7 @@ export const seriesSchema = z.strictObject({
 export type WorkType = z.infer<typeof workTypeSchema>;
 export type Canon = z.infer<typeof canonSchema>;
 export type Work = z.infer<typeof workSchema>;
+export type Alias = z.infer<typeof aliasSchema>;
 export type Group = z.infer<typeof groupSchema>;
 export type Parent = z.infer<typeof parentSchema>;
 export type Series = z.infer<typeof seriesSchema>;

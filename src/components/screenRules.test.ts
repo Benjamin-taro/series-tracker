@@ -6,12 +6,14 @@ import { describe, expect, it } from 'vitest';
 import type { Series, Work } from '../schema';
 import { sample } from '../test/sample';
 import { createTrackerStore } from '../lib/store';
+import { CharacterView } from './CharacterView';
 import { DetailSheet } from './DetailSheet';
 import { RouteView } from './RouteView';
 import { WorkList } from './WorkList';
 import type { RowContext } from './WorkRow';
 
-const SECRETS = ['秘密の位置付け', '秘密の人物', '秘密の年代', '秘密の補足', '秘密の関係'];
+// 「別の世界」は、印の文と畳んだ所の説明のどちらからも漏らさない
+const SECRETS = ['秘密の位置付け', '秘密の人物', '秘密の年代', '秘密の補足', '秘密の関係', '別の世界'];
 
 const base = sample.works[0]!;
 const secret: Work = {
@@ -24,6 +26,7 @@ const secret: Work = {
   timeline: { order: 1, label: SECRETS[2]!, note: SECRETS[3]! },
   relatedNote: SECRETS[4]!,
   prerequisites: [base.id],
+  otherWorld: true,
 };
 const series: Series = { ...sample, works: [base, secret] };
 const routes = [
@@ -65,6 +68,11 @@ describe('一覧の行', () => {
   it('視聴済みか、ネタバレ設定を切ると作中の年代を出す', () => {
     expect(list(context({ watched }))).toContain('秘密の年代');
     expect(list(context({ hideSpoilers: false }))).toContain('秘密の年代');
+  });
+
+  it('別の世界の印は、作中の年代と同じ条件で出す', () => {
+    expect(list(context({ watched }))).toContain('別の世界が舞台');
+    expect(list(context({ hideSpoilers: false }))).toContain('別の世界が舞台');
   });
 
   it('公開日当日には「公開前」を出さず、前日には出す', () => {
@@ -172,5 +180,40 @@ describe('ルートの表示の文字と欠けた作品', () => {
     expect(html).toContain('1<span class="sr-only">番目</span>');
     expect(html).not.toContain('2<span class="sr-only">番目</span>');
     expect(html).toContain('aria-valuetext="1件中0件"');
+  });
+});
+
+describe('人物の一覧', () => {
+  const people: Series = {
+    ...series,
+    aliases: [{ names: ['架空の甲', '架空の乙'], after: 'secret' }],
+    works: [
+      { ...base, characters: ['架空の甲'] },
+      { ...secret, characters: ['架空の乙', '架空の丙'] },
+    ],
+  };
+  const view = (row: RowContext) =>
+    renderToStaticMarkup(createElement(CharacterView, { series: people, generation: 0, row }));
+
+  it('視聴済みがなければ案内だけを出す', () => {
+    const html = view(context());
+    expect(html).toContain('作品をチェックすると');
+    expect(html).not.toContain('架空の');
+  });
+
+  it('未視聴の作品だけの人物と、つながりは出さない', () => {
+    const html = view(context({ watched: { [base.id]: { at: null } } }));
+    expect(html).toContain('主要キャラクターとして載っている作品');
+    expect(html).toContain('出演作が1本の人物（1人）');
+    expect(html).not.toContain('架空の乙');
+    expect(html).not.toContain('架空の丙');
+  });
+
+  it('設定を切ると全員をまとめて出し、出演作1本の人物は畳む', () => {
+    const html = view(context({ hideSpoilers: false }));
+    expect(html).toContain('架空の甲');
+    expect(html).toContain('aria-expanded="false"');
+    expect(html).not.toContain('架空の乙');
+    expect(html).not.toContain('架空の丙');
   });
 });

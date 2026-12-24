@@ -32,6 +32,11 @@
       "label": "ファースト・オーダーの台頭"
     }
   ],
+  "aliases": [
+    { "names": ["ダース・ベイダー", "アナキン・スカイウォーカー"], "after": "return-of-the-jedi" },
+    { "names": ["ダース・モール", "モール"], "after": "clone-wars-s4" },
+    { "names": ["グローグー", "ザ・チャイルド"], "after": "mandalorian-s2" }
+  ],
   "works": [
     {
       "id": "a-new-hope",

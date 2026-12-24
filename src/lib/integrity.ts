@@ -110,6 +110,34 @@ function checkLinks(
   });
 }
 
+/** aliases の names は characters にある名前で、どの組とも重ならないようにする */
+function checkAliases(
+  data: Json,
+  workIds: Set<string>,
+  report: (path: string, message: string) => void,
+): void {
+  const characters = new Set<unknown>(
+    asArray(data.works).flatMap((work) => (isObject(work) ? asArray(work.characters) : [])),
+  );
+  /** 名前と、それが最初に出た組の番号 */
+  const used = new Map<string, number>();
+  asArray(data.aliases).forEach((alias, i) => {
+    if (!isObject(alias)) return;
+    asArray(alias.names).forEach((name, j) => {
+      if (typeof name !== 'string') return;
+      const at = `aliases[${i}].names[${j}]`;
+      if (!characters.has(name)) report(at, `人物 "${name}" がどの作品の characters にもない`);
+      const first = used.get(name);
+      if (first === undefined) used.set(name, i);
+      else if (first === i) report(at, `人物 "${name}" が2回ある`);
+      else report(at, `人物 "${name}" は aliases[${first}] にもある`);
+    });
+    if (typeof alias.after === 'string' && !workIds.has(alias.after)) {
+      report(`aliases[${i}].after`, `作品 "${alias.after}" が見つからない`);
+    }
+  });
+}
+
 /**
  * id の重複、リンク切れ、書き間違いを調べる。
  * スキーマ違反があっても残りを一度に表示できるよう、形を決めつけずに読む。
@@ -139,6 +167,8 @@ function checkContent(data: unknown, report: (path: string, message: string) => 
       checkRef(id, workIds, `works[${i}].prerequisites[${j}]`, '作品');
     });
   });
+
+  checkAliases(data, workIds, report);
 
   if (!isObject(data.defaults)) return;
   asArray(data.defaults.watched).forEach((id, i) => {

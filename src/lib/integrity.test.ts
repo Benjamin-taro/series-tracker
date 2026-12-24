@@ -55,6 +55,41 @@ describe('整合検査', () => {
     expect(result.series).toHaveLength(1);
   });
 
+  it('aliases の名前と作品の間違いを報告する', () => {
+    const [first, ...rest] = valid.works;
+    const data = {
+      ...valid,
+      works: [{ ...first, characters: ['甲', '乙', '丙'] }, ...rest],
+      aliases: [
+        { names: ['甲', '乙', '甲'], after: 'alpha' },
+        { names: ['乙', '丁'], after: 'nothing' },
+      ],
+    };
+    const { issues, series } = checkSeries([{ file: 'a.json', data }]);
+    expect(series).toEqual([]);
+    expect(issues.map((i) => [i.path, i.message])).toEqual([
+      ['aliases[0].names[2]', '人物 "甲" が2回ある'],
+      ['aliases[1].names[0]', '人物 "乙" は aliases[0] にもある'],
+      ['aliases[1].names[1]', '人物 "丁" がどの作品の characters にもない'],
+      ['aliases[1].after', '作品 "nothing" が見つからない'],
+    ]);
+  });
+
+  it('aliases と otherWorld は省略でき、names は2つ以上', () => {
+    const result = checkSeries([{ file: 'a.json', data: valid }]);
+    expect(result.series[0]?.aliases).toEqual([]);
+    expect(result.series[0]?.works[0]?.otherWorld).toBe(false);
+    const [first, ...rest] = valid.works;
+    const data = {
+      ...valid,
+      works: [{ ...first, characters: ['甲'] }, ...rest],
+      aliases: [{ names: ['甲'], after: null }],
+    };
+    expect(checkSeries([{ file: 'a.json', data }]).issues).toEqual([
+      { file: 'a.json', path: 'aliases[0].names', message: 'names は2つ以上書く' },
+    ]);
+  });
+
   it('つづりを間違えた項目を見つける', () => {
     const data = { ...valid, timeLineLabel: 'x' };
     expect(checkSeries([{ file: 'a.json', data }]).issues).toHaveLength(1);

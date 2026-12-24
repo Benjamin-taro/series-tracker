@@ -8,7 +8,7 @@ import { isWatched } from '../lib/watched';
 import type { WatchedMap, Work } from '../schema';
 import { Badge } from './Badge';
 import { CheckMark } from './CheckMark';
-import { CANON_LABEL } from './labels';
+import { CANON_LABEL, OTHER_WORLD_LABEL } from './labels';
 import { TypeTag } from './TypeTag';
 
 export type RowContext = {
@@ -75,6 +75,7 @@ export function WorkRow({ work, showCanon, position, extra, ...context }: Props)
           <TypeTag type={work.type} />
           <span className="tabular-nums">{yearOf(work.releaseDate)}年公開</span>
           {!concealed && work.timeline && <span>作中 {work.timeline.label}</span>}
+          {!concealed && work.otherWorld && <Badge>{OTHER_WORLD_LABEL}</Badge>}
           {isUnreleased(work, context.today) && <Badge>公開前</Badge>}
           {showCanon && work.canon !== 'main' && <Badge>{CANON_LABEL[work.canon]}</Badge>}
         </span>

@@ -29,3 +29,5 @@ export const CANON_LABEL: Record<Canon, string> = {
   related: '関連作',
   non_canon: '非正史',
 };
+
+export const OTHER_WORLD_LABEL = '別の世界が舞台';
