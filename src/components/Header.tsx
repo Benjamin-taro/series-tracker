@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { opensElsewhere } from '../lib/click';
 import { formatHash } from '../lib/hashRoute';
 import type { Progress } from '../lib/progress';
@@ -12,16 +13,28 @@ type Props = {
 };
 
 export function Header({ series, current, progress, onSelect, onOpenSettings }: Props) {
+  const currentTab = useRef<HTMLAnchorElement>(null);
+  // シリーズが増えて欄からはみ出しても、選んでいるタブは見えるようにする
+  useEffect(() => {
+    const tab = currentTab.current;
+    const nav = tab?.parentElement;
+    if (!tab || !nav) return;
+    const [tabBox, navBox] = [tab.getBoundingClientRect(), nav.getBoundingClientRect()];
+    if (tabBox.right > navBox.right) nav.scrollLeft += tabBox.right - navBox.right;
+    if (tabBox.left < navBox.left) nav.scrollLeft -= navBox.left - tabBox.left;
+  }, [current.id]);
+
   const percent = progress.total === 0 ? 0 : (progress.done / progress.total) * 100;
 
   return (
     <header className="px-4 pt-3">
       <h1 className="sr-only">{current.title} の視聴状況</h1>
       <div className="flex items-center gap-2 border-b border-line">
-        <nav aria-label="シリーズ" className="flex min-w-0 flex-1 gap-1 overflow-x-auto">
+        <nav aria-label="シリーズ" className="flex min-w-0 flex-1 gap-1 overflow-x-auto max-[359px]:gap-0">
           {series.map((s) => (
             <a
               key={s.id}
+              ref={s.id === current.id ? currentTab : undefined}
               href={formatHash({ seriesId: s.id, workId: null })}
               aria-current={s.id === current.id ? 'page' : undefined}
               onClick={(event) => {
@@ -29,7 +42,7 @@ export function Header({ series, current, progress, onSelect, onOpenSettings }: 
                 event.preventDefault();
                 onSelect(s.id);
               }}
-              className="flex min-h-12 shrink-0 items-center border-b-4 border-transparent px-4 text-lg font-bold text-muted aria-[current=page]:border-accent aria-[current=page]:text-ink"
+              className="flex min-h-12 shrink-0 items-center border-b-4 border-transparent px-4 text-lg max-[359px]:px-2 font-bold text-muted aria-[current=page]:border-accent aria-[current=page]:text-ink"
             >
               {s.title}
             </a>
