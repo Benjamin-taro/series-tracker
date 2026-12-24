@@ -2,7 +2,7 @@
 
 GitHub Pages で公開する。`main` に push すると、データの検証、テスト、ビルドを通したものだけが公開される。設定は `.github/workflows/deploy.yml` にある。
 
-リポジトリの作成と push は Yuki が行う。
+push は Yuki が行う。
 
 ## 公開する前に確かめること
 無料プランで GitHub Pages を使うには、リポジトリを公開にする必要がある。公開すると、次のものが誰でも見られる。
@@ -14,33 +14,13 @@ GitHub Pages で公開する。`main` に push すると、データの検証、
 画面で付けたチェック、ルートの編集、メモは公開されない。使っているブラウザの中だけに残る。
 
 ## 最初の公開
-1. GitHub にリポジトリを作る。まだ push はしない。
+リポジトリの作成と、Pages の公開元を「GitHub Actions」にする設定は、2026-12-24 に済ませた。残りは push だけ。
 
-   ```bash
-   gh repo create series-tracker --public --source=. --remote=origin
-   ```
+```bash
+git push -u origin main
+```
 
-2. push する。
-
-   ```bash
-   git push -u origin main
-   ```
-
-   `workflow` の権限がないと断られたら、次を実行してから push し直す。
-
-   ```bash
-   gh auth refresh -s workflow
-   ```
-
-3. GitHub のリポジトリで Settings → Pages を開き、Source を「GitHub Actions」にする。設定する前の push で動いた公開は失敗するが、問題ない。
-
-4. 公開をもう一度動かす。
-
-   ```bash
-   gh workflow run deploy.yml
-   ```
-
-5. 2分ほど待ち、`https://<GitHub のユーザー名>.github.io/series-tracker/` を開く。進み具合は、リポジトリの Actions で見られる。
+2分ほど待ち、https://benjamin-taro.github.io/series-tracker/ を開く。進み具合は、[Actions](https://github.com/Benjamin-taro/series-tracker/actions) で見られる。
 
 ## 2回目から
 `main` に push するだけでよい。検証かテストが失敗したときは公開されず、前の版が残る。
