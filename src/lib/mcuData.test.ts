@@ -69,6 +69,15 @@ describe('MCU の実データ', () => {
     }
   });
 
+  it('別の世界の関連作は、時系列に置かず末尾に並べる (D-023)', () => {
+    const others = data.works.filter((w) => w.canon === 'related' && w.otherWorld);
+    expect(others.length).toBe(39);
+    for (const w of others) expect(w.timeline, w.id).toBeNull();
+    for (const id of ['deadpool', 'deadpool-2', 'logan', 'blade', 'spider-man', 'venom']) {
+      expect(byId.get(id)?.canon, id).toBe('related');
+    }
+  });
+
   it('全シーズンに出る人物は、人物の画面の本数から先を察せないようにそろえる (D-022)', () => {
     const seasons = data.works.filter((w) => /^agents-of-shield-s\d+$/.test(w.id));
     for (const w of seasons) {

@@ -58,9 +58,34 @@
     { "names": ["マーク・スペクター", "スティーヴン・グラント"], "after": "moon-knight-s1" },
     { "names": ["ワスプ", "ホープ・ヴァン・ダイン"], "after": "ant-man-and-the-wasp" },
     { "names": ["キャプテン・カーター", "ペギー・カーター"], "after": "what-if-s1" },
-    { "names": ["デイジー・ジョンソン", "スカイ"], "after": "agents-of-shield-s2" }
+    { "names": ["デイジー・ジョンソン", "スカイ"], "after": "agents-of-shield-s2" },
+    { "names": ["ドクター・オクトパス", "オットー・オクタビアス"], "after": "spider-man-no-way-home" }
   ],
   "works": [
+    {
+      "id": "blade",
+      "titleJa": "ブレイド",
+      "titleOriginal": "Blade",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "1998-08-21",
+      "releaseDateJp": "1999-05-22",
+      "runtimeMinutes": 120,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ブレイド",
+        "ディーコン・フロスト",
+        "カレン・ジェンソン"
+      ],
+      "positioning": "人間とヴァンパイアの血を引くブレイドが、人類を脅かすヴァンパイアたちに立ち向かう。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "ニュー・ライン・シネマ製作で、MCU本編とは別の世界の作品。",
+      "links": []
+    },
     {
       "id": "x-men",
       "titleJa": "X-MEN",
@@ -94,6 +119,98 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d"
+        }
+      ]
+    },
+    {
+      "id": "blade-2",
+      "titleJa": "ブレイド2",
+      "titleOriginal": "Blade II",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2002-03-22",
+      "releaseDateJp": "2002-06-15",
+      "runtimeMinutes": 117,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ブレイド",
+        "ニッサ",
+        "ジャレド・ノーマック"
+      ],
+      "positioning": "ヴァンパイアを狩るブレイドが、新たな脅威を前に、宿敵であるヴァンパイア側と手を組むことになる。",
+      "prerequisites": [
+        "blade"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "ニュー・ライン・シネマ製作で、MCU本編とは別の世界の作品。",
+      "links": []
+    },
+    {
+      "id": "spider-man",
+      "titleJa": "スパイダーマン",
+      "titleOriginal": "Spider-Man",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2002-05-03",
+      "releaseDateJp": "2002-05-11",
+      "runtimeMinutes": 121,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "スパイダーマン",
+        "メリー・ジェーン",
+        "ハリー・オズボーン",
+        "ノーマン・オズボーン",
+        "メイ・パーカー"
+      ],
+      "positioning": "特殊なクモに噛まれた青年ピーターがヒーローになる映画シリーズの第1作。力と責任に向き合う。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ（ソニー・ピクチャーズ）製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "ソニー・ピクチャーズ公式サイト",
+          "url": "https://www.sonypictures.jp/he/72680"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-f82b95f5-13da-4acd-b378-7d3f6864919f"
+        }
+      ]
+    },
+    {
+      "id": "daredevil-2003",
+      "titleJa": "デアデビル",
+      "titleOriginal": "Daredevil",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2003-02-14",
+      "releaseDateJp": "2003-04-05",
+      "runtimeMinutes": 103,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "デアデビル",
+        "エレクトラ",
+        "ウィルソン・フィスク",
+        "ブルズアイ",
+        "フォギー・ネルソン"
+      ],
+      "positioning": "盲目の弁護士マット・マードックが、夜はデアデビルとして街の悪に立ち向かう。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/daredevil"
         }
       ]
     },
@@ -132,6 +249,322 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-54748282-5bf7-496c-8db9-a9aa3b7f57ac"
+        }
+      ]
+    },
+    {
+      "id": "hulk",
+      "titleJa": "ハルク",
+      "titleOriginal": "Hulk",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2003-06-20",
+      "releaseDateJp": "2003-08-02",
+      "runtimeMinutes": 138,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ハルク",
+        "ベティ・ロス",
+        "サディアス・ロス"
+      ],
+      "positioning": "実験中の事故を境に、科学者ブルース・バナーは怒ると緑の巨人に変身するようになる。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "ユニバーサル・ピクチャーズ製作で、MCU本編とは別の世界の作品。",
+      "links": []
+    },
+    {
+      "id": "punisher-2004",
+      "titleJa": "パニッシャー",
+      "titleOriginal": "The Punisher",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2004-04-16",
+      "releaseDateJp": "2004-11-13",
+      "runtimeMinutes": 123,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "パニッシャー",
+        "ハワード・セイント",
+        "ジョアン"
+      ],
+      "positioning": "家族を奪われた元捜査官フランク・キャッスルが、パニッシャーとして犯罪組織への復讐に挑む。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "ライオンズゲートとマーベル製作で、MCU本編とは別の世界の作品。",
+      "links": []
+    },
+    {
+      "id": "spider-man-2",
+      "titleJa": "スパイダーマン2",
+      "titleOriginal": "Spider-Man 2",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2004-06-30",
+      "releaseDateJp": "2004-07-10",
+      "runtimeMinutes": 127,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "スパイダーマン",
+        "メリー・ジェーン",
+        "ハリー・オズボーン",
+        "オットー・オクタビアス",
+        "メイ・パーカー"
+      ],
+      "positioning": "『スパイダーマン』の続編。ヒーローと学生生活の両立に悩むピーターの前に、ドクター・オクトパスが現れる。",
+      "prerequisites": [
+        "spider-man"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ（ソニー・ピクチャーズ）製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "ソニー・ピクチャーズ公式サイト",
+          "url": "https://www.sonypictures.jp/he/747626"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-939fab6f-224f-43cb-8c38-aa454aa89e2b"
+        }
+      ]
+    },
+    {
+      "id": "blade-trinity",
+      "titleJa": "ブレイド3",
+      "titleOriginal": "Blade: Trinity",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2004-12-08",
+      "releaseDateJp": "2005-05-07",
+      "runtimeMinutes": 113,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ブレイド",
+        "アビゲイル・ウィスラー",
+        "ハンニバル・キング",
+        "ダニカ・タロス"
+      ],
+      "positioning": "ヴァンパイアの罠で追われる身になったブレイドが、若いハンターたちと組んで最強の敵に挑む。",
+      "prerequisites": [
+        "blade-2"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "ニュー・ライン・シネマ製作で、MCU本編とは別の世界の作品。",
+      "links": []
+    },
+    {
+      "id": "elektra",
+      "titleJa": "エレクトラ",
+      "titleOriginal": "Elektra",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2005-01-14",
+      "releaseDateJp": "2005-06-04",
+      "runtimeMinutes": 97,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "エレクトラ",
+        "アビー・ミラー",
+        "マーク・ミラー"
+      ],
+      "positioning": "暗殺者となったエレクトラが、標的の父娘との出会いをきっかけに、追っ手との戦いに身を投じる。",
+      "prerequisites": [
+        "daredevil-2003"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/elektra"
+        }
+      ]
+    },
+    {
+      "id": "fantastic-four-2005",
+      "titleJa": "ファンタスティック・フォー［超能力ユニット］",
+      "titleOriginal": "Fantastic Four",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2005-07-08",
+      "releaseDateJp": "2005-09-17",
+      "runtimeMinutes": 106,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "リード・リチャーズ",
+        "スー・ストーム",
+        "ジョニー・ストーム",
+        "ベン・グリム",
+        "ドクター・ドゥーム"
+      ],
+      "positioning": "宇宙で異変に遭い特殊な力を得た4人が、チームとして脅威に立ち向かう。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/fantasticfour"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-d6592baa-0dc6-4549-a0cb-3b93a3b0e260"
+        }
+      ]
+    },
+    {
+      "id": "x-men-the-last-stand",
+      "titleJa": "X-MEN：ファイナル ディシジョン",
+      "titleOriginal": "X-Men: The Last Stand",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2006-05-26",
+      "releaseDateJp": "2006-09-09",
+      "runtimeMinutes": 104,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ウルヴァリン",
+        "ストーム",
+        "プロフェッサーX",
+        "マグニートー",
+        "ジーン・グレイ",
+        "ローグ"
+      ],
+      "positioning": "ミュータントの能力を消す新薬が開発され、X-MENも仲間たちも選択を迫られる。『X-MEN2』に続くシリーズ第3作。",
+      "prerequisites": [
+        "x2"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/x-men3"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-e0f6bbed-cea5-41c1-b787-478f21255898"
+        }
+      ]
+    },
+    {
+      "id": "ghost-rider",
+      "titleJa": "ゴーストライダー",
+      "titleOriginal": "Ghost Rider",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2007-02-16",
+      "releaseDateJp": "2007-03-03",
+      "runtimeMinutes": 110,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ジョニー・ブレイズ",
+        "ロクサーヌ",
+        "メフィストフェレス",
+        "ブラックハート"
+      ],
+      "positioning": "悪魔と契約を交わしたバイクスタントマンのジョニーが、炎のドクロの戦士ゴーストライダーとなる。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ製作で、MCU本編とは別の世界の作品。",
+      "links": []
+    },
+    {
+      "id": "spider-man-3",
+      "titleJa": "スパイダーマン3",
+      "titleOriginal": "Spider-Man 3",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2007-05-04",
+      "releaseDateJp": "2007-05-01",
+      "runtimeMinutes": 139,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "スパイダーマン",
+        "メリー・ジェーン",
+        "ハリー・オズボーン",
+        "サンドマン",
+        "メイ・パーカー"
+      ],
+      "positioning": "サム・ライミ監督版の第3作。黒いスーツの力に揺れるピーターが、新たな敵と自分の中の闇に向き合う。",
+      "prerequisites": [
+        "spider-man-2"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ（ソニー・ピクチャーズ）製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "ソニー・ピクチャーズ公式サイト",
+          "url": "https://www.sonypictures.jp/he/775794"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-e64ed3c8-1874-43cd-8ea7-9cf55237aa4b"
+        }
+      ]
+    },
+    {
+      "id": "fantastic-four-rise-of-the-silver-surfer",
+      "titleJa": "ファンタスティック・フォー：銀河の危機",
+      "titleOriginal": "Fantastic Four: Rise of the Silver Surfer",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2007-06-15",
+      "releaseDateJp": "2007-09-21",
+      "runtimeMinutes": 92,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "リード・リチャーズ",
+        "スー・ストーム",
+        "ジョニー・ストーム",
+        "ベン・グリム",
+        "シルバーサーファー",
+        "ドクター・ドゥーム"
+      ],
+      "positioning": "地球に現れた謎の銀色の存在シルバーサーファーに、ファンタスティック・フォーが挑む。",
+      "prerequisites": [
+        "fantastic-four-2005"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/f4-2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-06810fd3-a12e-4185-829b-36b3c814ce97"
         }
       ]
     },
@@ -205,6 +638,64 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-30d00f7b-331a-4f43-b9e1-1989d39cb1a3"
+        }
+      ]
+    },
+    {
+      "id": "punisher-war-zone",
+      "titleJa": "パニッシャー：ウォー・ゾーン",
+      "titleOriginal": "Punisher: War Zone",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2008-12-05",
+      "releaseDateJp": "2009-04-18",
+      "runtimeMinutes": 103,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "パニッシャー",
+        "ジグソウ",
+        "マイクロ"
+      ],
+      "positioning": "犯罪者を裁き続けるパニッシャーが、顔に傷を負い復讐に燃える敵ジグソウと激突する。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "ライオンズゲートとマーベル製作で、MCU本編とは別の世界の作品。",
+      "links": []
+    },
+    {
+      "id": "x-men-origins-wolverine",
+      "titleJa": "ウルヴァリン：X-MEN ZERO",
+      "titleOriginal": "X-Men Origins: Wolverine",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2009-05-01",
+      "releaseDateJp": "2009-09-11",
+      "runtimeMinutes": 107,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ウルヴァリン",
+        "ビクター・クリード",
+        "ストライカー",
+        "ケイラ・シルヴァーフォックス"
+      ],
+      "positioning": "ローガンがウルヴァリンになるまでを描く前日譚。兄ビクターとの因縁と、失われた記憶の始まりに迫る。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/x-men-origins-wolverine"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-82480f3f-6f11-4feb-8c4e-b32c0aca2c53"
         }
       ]
     },
@@ -287,6 +778,40 @@
       ]
     },
     {
+      "id": "x-men-first-class",
+      "titleJa": "X-MEN：ファースト・ジェネレーション",
+      "titleOriginal": "X-Men: First Class",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2011-06-03",
+      "releaseDateJp": "2011-06-11",
+      "runtimeMinutes": 131,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "プロフェッサーX",
+        "マグニートー",
+        "ミスティーク",
+        "ビースト"
+      ],
+      "positioning": "1960年代、若きチャールズとエリックが出会い、仲間を集めて世界の危機に挑む。X-MEN誕生の前日譚。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/x-men-first-class"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-9f9e9ae3-88d8-467b-8969-28d253cc4687"
+        }
+      ]
+    },
+    {
       "id": "captain-america-the-first-avenger",
       "titleJa": "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
       "titleOriginal": "Captain America: The First Avenger",
@@ -322,6 +847,34 @@
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-8e68c43a-117c-4f4d-b217-0db106a1a614"
         }
       ]
+    },
+    {
+      "id": "ghost-rider-spirit-of-vengeance",
+      "titleJa": "ゴーストライダー2",
+      "titleOriginal": "Ghost Rider: Spirit of Vengeance",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2012-02-17",
+      "releaseDateJp": "2013-02-08",
+      "runtimeMinutes": 95,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ジョニー・ブレイズ",
+        "ナディア",
+        "ダニー",
+        "ロアーク",
+        "モロー"
+      ],
+      "positioning": "呪いを背負って身を隠すジョニーが、悪魔に狙われる少年を守るため再びゴーストライダーになる。",
+      "prerequisites": [
+        "ghost-rider"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ製作で、MCU本編とは別の世界の作品。",
+      "links": []
     },
     {
       "id": "avengers",
@@ -369,6 +922,40 @@
       ]
     },
     {
+      "id": "amazing-spider-man",
+      "titleJa": "アメイジング・スパイダーマン",
+      "titleOriginal": "The Amazing Spider-Man",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2012-07-03",
+      "releaseDateJp": "2012-06-30",
+      "runtimeMinutes": 136,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "スパイダーマン",
+        "グウェン・ステイシー",
+        "リザード",
+        "メイ・パーカー"
+      ],
+      "positioning": "キャストを一新した別シリーズの第1作。両親の失踪の手がかりを追うピーターが、スパイダーマンになる。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ（ソニー・ピクチャーズ）製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "ソニー・ピクチャーズ公式サイト",
+          "url": "https://www.sonypictures.jp/he/915556"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-f43ffe63-2c96-4b6c-8fae-84d0d22d6466"
+        }
+      ]
+    },
+    {
       "id": "iron-man-3",
       "titleJa": "アイアンマン3",
       "titleOriginal": "Iron Man 3",
@@ -406,6 +993,41 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-e8569c2d-85ec-42a4-8811-b2618d494a40"
+        }
+      ]
+    },
+    {
+      "id": "wolverine",
+      "titleJa": "ウルヴァリン：SAMURAI",
+      "titleOriginal": "The Wolverine",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2013-07-26",
+      "releaseDateJp": "2013-09-13",
+      "runtimeMinutes": 126,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ウルヴァリン",
+        "マリコ",
+        "ユキオ"
+      ],
+      "positioning": "旧知の人物に請われて日本を訪れたローガンが、陰謀に巻き込まれ、不死身の力を失う危機に直面する。",
+      "prerequisites": [
+        "x-men-the-last-stand"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/wolverine-samurai"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-0f3b4bfe-aa16-43f2-8a11-d5586c6e6c8f"
         }
       ]
     },
@@ -528,6 +1150,82 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-ef333a5c-b855-4d3e-a7d9-d9e142b6dc7d"
+        }
+      ]
+    },
+    {
+      "id": "amazing-spider-man-2",
+      "titleJa": "アメイジング・スパイダーマン2",
+      "titleOriginal": "The Amazing Spider-Man 2",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2014-05-02",
+      "releaseDateJp": "2014-04-25",
+      "runtimeMinutes": 142,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "スパイダーマン",
+        "グウェン・ステイシー",
+        "エレクトロ",
+        "ハリー・オズボーン",
+        "メイ・パーカー"
+      ],
+      "positioning": "『アメイジング・スパイダーマン』の続編。旧友ハリーとの再会と、電気を操る敵エレクトロの出現がピーターを揺さぶる。",
+      "prerequisites": [
+        "amazing-spider-man"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ（ソニー・ピクチャーズ）製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "ソニー・ピクチャーズ公式サイト",
+          "url": "https://www.sonypictures.jp/he/906429"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-c21c733a-18f4-4cdc-b1e8-1ff6b996c0a3"
+        }
+      ]
+    },
+    {
+      "id": "x-men-days-of-future-past",
+      "titleJa": "X-MEN：フューチャー＆パスト",
+      "titleOriginal": "X-Men: Days of Future Past",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2014-05-23",
+      "releaseDateJp": "2014-05-30",
+      "runtimeMinutes": 131,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ウルヴァリン",
+        "プロフェッサーX",
+        "マグニートー",
+        "ミスティーク",
+        "ビースト",
+        "ストーム"
+      ],
+      "positioning": "滅亡の危機にある未来を変えるため、ウルヴァリンの意識が1973年へ。新旧のX-MENが2つの時代で戦う。",
+      "prerequisites": [
+        "x-men-the-last-stand",
+        "x-men-first-class"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/x-men-days-of-future-past-rogue-cut"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-5b3d1005-eb3b-41bb-8ac6-a025263d8106"
         }
       ]
     },
@@ -766,6 +1464,41 @@
       ]
     },
     {
+      "id": "fantastic-four-2015",
+      "titleJa": "ファンタスティック・フォー（2015）",
+      "titleOriginal": "Fantastic Four",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2015-08-07",
+      "releaseDateJp": "2015-10-09",
+      "runtimeMinutes": 100,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "リード・リチャーズ",
+        "スー・ストーム",
+        "ジョニー・ストーム",
+        "ベン・グリム",
+        "ドクター・ドゥーム"
+      ],
+      "positioning": "異次元への実験で体が変化した若者たちが、その力で脅威に立ち向かう。キャストを一新した仕切り直し版。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/f4-2015"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-f7f1d27d-6d5a-479d-8a06-fa53689bf61c"
+        }
+      ]
+    },
+    {
       "id": "agents-of-shield-s3",
       "titleJa": "エージェント・オブ・シールド シーズン3",
       "titleOriginal": "Agents of S.H.I.E.L.D. Season 3",
@@ -884,6 +1617,39 @@
       ]
     },
     {
+      "id": "deadpool",
+      "titleJa": "デッドプール",
+      "titleOriginal": "Deadpool",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2016-02-12",
+      "releaseDateJp": "2016-06-01",
+      "runtimeMinutes": 108,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "デッドプール",
+        "ヴァネッサ",
+        "コロッサス"
+      ],
+      "positioning": "人体実験で不死身の体を手にした元傭兵ウェイドが、赤いスーツをまとい、自分を変えた男を追う型破りなアクション。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/deadpool"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-17854bdb-0121-4327-80a0-699fdecd1aaa"
+        }
+      ]
+    },
+    {
       "id": "daredevil-s2",
       "titleJa": "マーベル／デアデビル シーズン2",
       "titleOriginal": "Daredevil Season 2",
@@ -962,6 +1728,44 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-2bd19267-1387-4b51-98e6-5189ff28e9c9"
+        }
+      ]
+    },
+    {
+      "id": "x-men-apocalypse",
+      "titleJa": "X-MEN：アポカリプス",
+      "titleOriginal": "X-Men: Apocalypse",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2016-05-27",
+      "releaseDateJp": "2016-08-11",
+      "runtimeMinutes": 144,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "プロフェッサーX",
+        "マグニートー",
+        "ミスティーク",
+        "アポカリプス",
+        "ジーン・グレイ",
+        "サイクロップス"
+      ],
+      "positioning": "1983年、太古のミュータント、アポカリプスが目覚める。世界の危機に、若きX-MENが立ち向かう。",
+      "prerequisites": [
+        "x-men-days-of-future-past"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/x-men-apocalypse"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-3ea207ed-b92e-4e71-9ce6-5c0d8afd4265"
         }
       ]
     },
@@ -1081,6 +1885,39 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-43a741e8-2369-4577-9bec-ef94f4aaae0b"
+        }
+      ]
+    },
+    {
+      "id": "logan",
+      "titleJa": "LOGAN／ローガン",
+      "titleOriginal": "Logan",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2017-03-03",
+      "releaseDateJp": "2017-06-01",
+      "runtimeMinutes": 137,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ウルヴァリン",
+        "プロフェッサーX",
+        "ローラ"
+      ],
+      "positioning": "ミュータントの大半が姿を消した2029年。衰えたローガンが、謎の少女を守って旅に出る。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/logan"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-7c1743ec-7cd6-4da4-9e8c-b713ad4e634a"
         }
       ]
     },
@@ -1350,6 +2187,36 @@
       ]
     },
     {
+      "id": "runaways-s1",
+      "titleJa": "ランナウェイズ シーズン1",
+      "titleOriginal": "Runaways Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2017-11-21",
+      "releaseDateJp": "2018-04-18",
+      "runtimeMinutes": null,
+      "episodes": 10,
+      "group": null,
+      "timeline": {
+        "order": 342,
+        "label": "2017年",
+        "note": null
+      },
+      "characters": [
+        "アレックス・ワイルダー",
+        "ニコ・ミノル",
+        "カロリーナ・ディーン",
+        "ガート・ヨークス",
+        "チェイス・ステイン",
+        "モリー・ハイエス"
+      ],
+      "positioning": "親たちの秘密を知った6人の若者が、真相を追ううちに力を合わせていく。",
+      "prerequisites": [],
+      "canon": "related",
+      "relatedNote": "米国の配信サービス Hulu で配信されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": []
+    },
+    {
       "id": "agents-of-shield-s5",
       "titleJa": "エージェント・オブ・シールド シーズン5",
       "titleOriginal": "Agents of S.H.I.E.L.D. Season 5",
@@ -1511,6 +2378,75 @@
       ]
     },
     {
+      "id": "deadpool-2",
+      "titleJa": "デッドプール2",
+      "titleOriginal": "Deadpool 2",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2018-05-18",
+      "releaseDateJp": "2018-06-01",
+      "runtimeMinutes": 119,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "デッドプール",
+        "ケーブル",
+        "ドミノ",
+        "コロッサス",
+        "ヴァネッサ"
+      ],
+      "positioning": "未来から来たケーブルに狙われる少年を守るため、デッドプールが仲間を集めてチームを結成する。",
+      "prerequisites": [
+        "deadpool"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/deadpool2"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-27e84e56-31d3-4813-91ba-602cb52890f1"
+        }
+      ]
+    },
+    {
+      "id": "cloak-and-dagger-s1",
+      "titleJa": "クローク＆ダガー シーズン1",
+      "titleOriginal": "Cloak & Dagger Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2018-06-07",
+      "releaseDateJp": "2018-09-07",
+      "runtimeMinutes": null,
+      "episodes": 10,
+      "group": null,
+      "timeline": {
+        "order": 298,
+        "label": "2017年",
+        "note": null
+      },
+      "characters": [
+        "タンディ・ボウエン",
+        "タイロン・ジョンソン",
+        "ブリジット・オライリー"
+      ],
+      "positioning": "ニューオーリンズで育った境遇の違う2人の若者が、目覚めた力と互いのつながりに向き合う。",
+      "prerequisites": [],
+      "canon": "related",
+      "relatedNote": "米国のテレビ局 Freeform で放送されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-b83bebc2-abcc-41fb-9e33-ec81d1bfcfba"
+        }
+      ]
+    },
+    {
       "id": "luke-cage-s2",
       "titleJa": "マーベル／ルーク・ケイジ シーズン2",
       "titleOriginal": "Luke Cage Season 2",
@@ -1626,6 +2562,34 @@
       ]
     },
     {
+      "id": "venom",
+      "titleJa": "ヴェノム",
+      "titleOriginal": "Venom",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2018-10-05",
+      "releaseDateJp": "2018-11-02",
+      "runtimeMinutes": 112,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ヴェノム",
+        "カールトン・ドレイク"
+      ],
+      "positioning": "地球外生命体に寄生された記者エディが、ヴェノムとして戦うシリーズの第1作。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ（ソニー・ピクチャーズ）製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-6f5b1fff-75da-44f6-9553-412699bf4065"
+        }
+      ]
+    },
+    {
       "id": "daredevil-s3",
       "titleJa": "マーベル／デアデビル シーズン3",
       "titleOriginal": "Daredevil Season 3",
@@ -1660,6 +2624,72 @@
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-b03f0bdc-ebd5-44df-a16a-1a180a88873a"
         }
       ]
+    },
+    {
+      "id": "spider-man-into-the-spider-verse",
+      "titleJa": "スパイダーマン：スパイダーバース",
+      "titleOriginal": "Spider-Man: Into the Spider-Verse",
+      "type": "animated_movie",
+      "season": null,
+      "releaseDate": "2018-12-14",
+      "releaseDateJp": "2019-03-08",
+      "runtimeMinutes": 117,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "マイルス・モラレス",
+        "グウェン・ステイシー",
+        "ピーター・B・パーカー",
+        "ウィルソン・フィスク"
+      ],
+      "positioning": "少年マイルスが、別の次元から集まったスパイダーマンたちと出会い、ヒーローを目指すアニメ映画。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "ソニー・ピクチャーズ アニメーション製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "ソニー・ピクチャーズ公式サイト",
+          "url": "https://www.sonypictures.jp/he/1342084"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-e4cd7619-7c84-4b4d-acf0-f53ca1b442a3"
+        }
+      ]
+    },
+    {
+      "id": "runaways-s2",
+      "titleJa": "ランナウェイズ シーズン2",
+      "titleOriginal": "Runaways Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2018-12-21",
+      "releaseDateJp": "2019-03-16",
+      "runtimeMinutes": null,
+      "episodes": 13,
+      "group": null,
+      "timeline": {
+        "order": 344,
+        "label": "2017年",
+        "note": null
+      },
+      "characters": [
+        "アレックス・ワイルダー",
+        "ニコ・ミノル",
+        "カロリーナ・ディーン",
+        "ガート・ヨークス",
+        "チェイス・ステイン",
+        "モリー・ハイエス"
+      ],
+      "positioning": "親たちのもとを離れた6人が、追われる身になりながら自分たちの居場所を探して戦う。",
+      "prerequisites": [
+        "runaways-s1"
+      ],
+      "canon": "related",
+      "relatedNote": "米国の配信サービス Hulu で配信されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": []
     },
     {
       "id": "punisher-s2",
@@ -1732,6 +2762,40 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-1e383a14-1ea6-4345-9ab8-fd37618669af"
+        }
+      ]
+    },
+    {
+      "id": "cloak-and-dagger-s2",
+      "titleJa": "クローク＆ダガー シーズン2",
+      "titleOriginal": "Cloak & Dagger Season 2",
+      "type": "live_series",
+      "season": 2,
+      "releaseDate": "2019-04-04",
+      "releaseDateJp": "2019-12-06",
+      "runtimeMinutes": null,
+      "episodes": 10,
+      "group": null,
+      "timeline": {
+        "order": 346,
+        "label": "2017年",
+        "note": null
+      },
+      "characters": [
+        "タンディ・ボウエン",
+        "タイロン・ジョンソン",
+        "ブリジット・オライリー"
+      ],
+      "positioning": "力を受け入れたタンディとタイロンが、街で起こる事件と新たな脅威に挑む。",
+      "prerequisites": [
+        "cloak-and-dagger-s1"
+      ],
+      "canon": "related",
+      "relatedNote": "米国のテレビ局 Freeform で放送されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-b83bebc2-abcc-41fb-9e33-ec81d1bfcfba"
         }
       ]
     },
@@ -1819,6 +2883,44 @@
       ]
     },
     {
+      "id": "dark-phoenix",
+      "titleJa": "X-MEN：ダーク・フェニックス",
+      "titleOriginal": "Dark Phoenix",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2019-06-07",
+      "releaseDateJp": "2019-06-21",
+      "runtimeMinutes": 113,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ジーン・グレイ",
+        "プロフェッサーX",
+        "マグニートー",
+        "ミスティーク",
+        "サイクロップス",
+        "ビースト"
+      ],
+      "positioning": "宇宙での任務中の事故を機に、ジーンの中の別の人格が覚醒する。X-MENは仲間の暴走に向き合う。",
+      "prerequisites": [
+        "x-men-apocalypse"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀フォックス製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/darkphoenix"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-180356b5-0596-4333-891f-e48c526a0803"
+        }
+      ]
+    },
+    {
       "id": "jessica-jones-s3",
       "titleJa": "マーベル／ジェシカ・ジョーンズ シーズン3",
       "titleOriginal": "Jessica Jones Season 3",
@@ -1894,6 +2996,38 @@
       ]
     },
     {
+      "id": "runaways-s3",
+      "titleJa": "ランナウェイズ シーズン3",
+      "titleOriginal": "Runaways Season 3",
+      "type": "live_series",
+      "season": 3,
+      "releaseDate": "2019-12-13",
+      "releaseDateJp": "2020-03-20",
+      "runtimeMinutes": null,
+      "episodes": 10,
+      "group": null,
+      "timeline": {
+        "order": 348,
+        "label": "2017〜2018年",
+        "note": null
+      },
+      "characters": [
+        "アレックス・ワイルダー",
+        "ニコ・ミノル",
+        "カロリーナ・ディーン",
+        "ガート・ヨークス",
+        "チェイス・ステイン",
+        "モリー・ハイエス"
+      ],
+      "positioning": "6人の若者が、新たな闇の脅威に立ち向かうシリーズの完結編。",
+      "prerequisites": [
+        "runaways-s2"
+      ],
+      "canon": "related",
+      "relatedNote": "米国の配信サービス Hulu で配信されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": []
+    },
+    {
       "id": "agents-of-shield-s7",
       "titleJa": "エージェント・オブ・シールド シーズン7",
       "titleOriginal": "Agents of S.H.I.E.L.D. Season 7",
@@ -1930,6 +3064,69 @@
         {
           "label": "Disney+",
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb"
+        }
+      ]
+    },
+    {
+      "id": "new-mutants",
+      "titleJa": "ニュー・ミュータント",
+      "titleOriginal": "The New Mutants",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2020-08-28",
+      "releaseDateJp": "2021-02-03",
+      "runtimeMinutes": 94,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ダニ・ムーンスター",
+        "イリアナ・ラスプーチン",
+        "レイン・シンクレア",
+        "サム・ガスリー",
+        "ロベルト・ダ・コスタ"
+      ],
+      "positioning": "特殊能力を持つ5人の若者が、極秘施設で過去の恐怖と向き合う、ホラー色の強い青春アクション。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "20世紀スタジオ配給のX-MEN映画で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "20世紀スタジオ公式サイト",
+          "url": "https://www.20thcenturystudios.jp/movies/the-new-mutants"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-8799f3bc-ac02-40ec-b7a2-174d51450d31"
+        }
+      ]
+    },
+    {
+      "id": "helstrom-s1",
+      "titleJa": "ヘルストローム シーズン1",
+      "titleOriginal": "Helstrom Season 1",
+      "type": "live_series",
+      "season": 1,
+      "releaseDate": "2020-10-16",
+      "releaseDateJp": "2021-10-27",
+      "runtimeMinutes": null,
+      "episodes": 10,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ダイモン・ヘルストローム",
+        "アナ・ヘルストローム",
+        "ガブリエラ・ロセッティ"
+      ],
+      "positioning": "連続殺人犯の子である兄妹ダイモンとアナが、それぞれのやり方で人に害をなす者を追う。",
+      "prerequisites": [],
+      "canon": "related",
+      "relatedNote": "米国の配信サービス Hulu で配信されたドラマで、MCU本編の進捗には数えない関連作。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-363e6454-0b7d-433c-b29b-d4a6059504e3"
         }
       ]
     },
@@ -2175,6 +3372,37 @@
       ]
     },
     {
+      "id": "venom-let-there-be-carnage",
+      "titleJa": "ヴェノム：レット・ゼア・ビー・カーネイジ",
+      "titleOriginal": "Venom: Let There Be Carnage",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2021-10-01",
+      "releaseDateJp": "2021-12-03",
+      "runtimeMinutes": 97,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ヴェノム",
+        "カーネイジ",
+        "シュリーク"
+      ],
+      "positioning": "『ヴェノム』の続編。共同生活に苦労するエディとヴェノムの前に、凶悪な敵カーネイジが現れる。",
+      "prerequisites": [
+        "venom"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ（ソニー・ピクチャーズ）製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-7736ef97-411a-469f-b333-b2eb51eabd18"
+        }
+      ]
+    },
+    {
       "id": "eternals",
       "titleJa": "エターナルズ",
       "titleOriginal": "Eternals",
@@ -2335,6 +3563,30 @@
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-330062c7-20c5-45e1-b6c5-e1e096055d75"
         }
       ]
+    },
+    {
+      "id": "morbius",
+      "titleJa": "モービウス",
+      "titleOriginal": "Morbius",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2022-04-01",
+      "releaseDateJp": "2022-04-01",
+      "runtimeMinutes": 104,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "モービウス",
+        "マイロ",
+        "マルティーヌ・バンクロフト"
+      ],
+      "positioning": "血液の難病を治そうとした医師モービウスが、吸血鬼のような力と渇きを抱えることになる。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ（ソニー・ピクチャーズ）製作で、MCU本編とは別の世界の作品。",
+      "links": []
     },
     {
       "id": "doctor-strange-in-the-multiverse-of-madness",
@@ -2728,6 +3980,43 @@
       ]
     },
     {
+      "id": "spider-man-across-the-spider-verse",
+      "titleJa": "スパイダーマン：アクロス・ザ・スパイダーバース",
+      "titleOriginal": "Spider-Man: Across the Spider-Verse",
+      "type": "animated_movie",
+      "season": null,
+      "releaseDate": "2023-06-02",
+      "releaseDateJp": "2023-06-16",
+      "runtimeMinutes": 140,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "マイルス・モラレス",
+        "グウェン・ステイシー",
+        "ピーター・B・パーカー",
+        "ミゲル・オハラ",
+        "ジェシカ・ドリュー"
+      ],
+      "positioning": "『スパイダーバース』の続編。グウェンと再会したマイルスが、無数のスパイダーマンが集う世界へ向かう。",
+      "prerequisites": [
+        "spider-man-into-the-spider-verse"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "ソニー・ピクチャーズ アニメーション製作で、MCU本編とは別の世界の作品。",
+      "links": [
+        {
+          "label": "ソニー・ピクチャーズ公式サイト",
+          "url": "https://www.sonypictures.jp/he/11022640"
+        },
+        {
+          "label": "Disney+",
+          "url": "https://www.disneyplus.com/ja-jp/browse/entity-70cc6534-1c7f-4462-87a4-3080c49ac9bc"
+        }
+      ]
+    },
+    {
       "id": "secret-invasion-s1",
       "titleJa": "シークレット・インベージョン シーズン1",
       "titleOriginal": "Secret Invasion Season 1",
@@ -2948,6 +4237,32 @@
       ]
     },
     {
+      "id": "madame-web",
+      "titleJa": "マダム・ウェブ",
+      "titleOriginal": "Madame Web",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2024-02-14",
+      "releaseDateJp": "2024-02-23",
+      "runtimeMinutes": 116,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "マダム・ウェブ",
+        "ジュリア・コーンウォール",
+        "アーニャ・コラソン",
+        "マティ・フランクリン",
+        "エゼキエル・シムズ"
+      ],
+      "positioning": "救命士のキャシーが未来を見る力に目覚め、謎の男に狙われる3人の少女を守ろうとする。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ（ソニー・ピクチャーズ）製作で、MCU本編とは別の世界の作品。",
+      "links": []
+    },
+    {
       "id": "x-men-97-s1",
       "titleJa": "X-Men '97 シーズン1",
       "titleOriginal": "X-Men '97 Season 1",
@@ -3003,6 +4318,8 @@
       ],
       "positioning": "デッドプールがMCUに合流する一作。TVAに呼び出され、ウルヴァリンと組んで世界の危機に挑む。",
       "prerequisites": [
+        "deadpool-2",
+        "logan",
         "loki-s1",
         "loki-s2"
       ],
@@ -3055,6 +4372,57 @@
           "url": "https://www.disneyplus.com/ja-jp/browse/entity-5e474669-a4a2-4b90-a928-5ae7f845090c"
         }
       ]
+    },
+    {
+      "id": "venom-the-last-dance",
+      "titleJa": "ヴェノム：ザ・ラストダンス",
+      "titleOriginal": "Venom: The Last Dance",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2024-10-25",
+      "releaseDateJp": "2024-11-01",
+      "runtimeMinutes": 109,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "ヴェノム",
+        "レックス・ストリックランド",
+        "テディ・ペイン"
+      ],
+      "positioning": "ヴェノムのシリーズ第3作。追われる身となったエディとヴェノムに、新たな脅威が迫る。",
+      "prerequisites": [
+        "venom-let-there-be-carnage"
+      ],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ（ソニー・ピクチャーズ）製作で、MCU本編とは別の世界の作品。",
+      "links": []
+    },
+    {
+      "id": "kraven-the-hunter",
+      "titleJa": "クレイヴン・ザ・ハンター",
+      "titleOriginal": "Kraven the Hunter",
+      "type": "movie",
+      "season": null,
+      "releaseDate": "2024-12-13",
+      "releaseDateJp": "2024-12-13",
+      "runtimeMinutes": 127,
+      "episodes": null,
+      "group": null,
+      "timeline": null,
+      "characters": [
+        "クレイヴン・ザ・ハンター",
+        "カリプソ",
+        "ディミトリ・クラヴィノフ",
+        "ニコライ・クラヴィノフ"
+      ],
+      "positioning": "冷酷な父との確執を抱えた男が、最強のハンター、クレイヴンになっていく姿を描く。",
+      "prerequisites": [],
+      "canon": "related",
+      "otherWorld": true,
+      "relatedNote": "コロンビア ピクチャーズ（ソニー・ピクチャーズ）製作で、MCU本編とは別の世界の作品。",
+      "links": []
     },
     {
       "id": "what-if-s3",

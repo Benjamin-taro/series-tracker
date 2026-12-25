@@ -1,7 +1,7 @@
 # PROGRESS
 
 ## 現在の Phase
-**Phase 9 まで終わり、公開している（2026-12-24）。** その後、ABC のドラマ10件を足した（D-022）。MCU は93件（https://benjamin-taro.github.io/series-tracker/ ）。
+**Phase 9 まで終わり、公開している（2026-12-24）。** その後、ABC のドラマ10件（D-022）と、MCU の外のマーベル作品43件（D-023）を足した。MCU は136件（https://benjamin-taro.github.io/series-tracker/ ）。
 
 ## チェックリスト
 完了条件の詳細は DESIGN.md §8。終わったら [x] にして、テスト件数と Yuki の確認の有無を書き足す。
