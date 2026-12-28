@@ -13,7 +13,7 @@ const [seriesExample, workExample, stateExample] = [...doc.matchAll(/```jsonc\n(
 /** 例が参照している作品とグループを、ダミーで補う */
 function completed() {
   const stub = (id: string) => ({ ...workExample, id, prerequisites: [] });
-  // aliases の名前と作品は説明の言葉なので、作品の例にある名前に置き換える
+  // aliases と people の名前と作品は説明の言葉なので、作品の例にある名前に置き換える
   const names = workExample.characters.slice(0, 2);
   return {
     ...seriesExample,
@@ -22,6 +22,12 @@ function completed() {
       names,
       after: workExample.id,
     })),
+    people: Object.fromEntries(
+      Object.values(seriesExample.people as Record<string, { aka: object[] }>).map((person) => [
+        names[0],
+        { ...person, aka: person.aka.map((aka) => ({ ...aka, after: workExample.id })) },
+      ]),
+    ),
     groups: [...seriesExample.groups, { id: workExample.group, label: 'x', parent: 'multiverse' }],
     works: [
       workExample,
@@ -39,12 +45,15 @@ describe('ARCHITECTURE §3 の JSON 例', () => {
 
   it('§3.1 の例そのままでは defaults のリンク切れになる', () => {
     const result = checkSeries([{ file: 'mcu.json', data: seriesExample }]);
-    // aliases も作品がないので切れる。after は説明の言葉なので、形の検査にもかかる
+    // aliases と people も作品がないので切れる。after は説明の言葉なので、形の検査にもかかる
     expect(result.issues.map((issue) => issue.path)).toEqual([
       'aliases[0].after',
+      'people.画面に出す名前.aka[0].after',
       'aliases[0].names[0]',
       'aliases[0].names[1]',
       'aliases[0].after',
+      'people["画面に出す名前"]',
+      'people["画面に出す名前"].aka[0].after',
       'defaults.watched[0]',
       'defaults.watched[1]',
     ]);

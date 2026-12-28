@@ -1,5 +1,5 @@
-import { useId, useState, type ReactNode } from 'react';
-import { visibleCast } from '../lib/characters';
+import { useId, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
+import { personInfo, visibleCast } from '../lib/characters';
 import { formatDateJa } from '../lib/date';
 import { prerequisiteWorks, routesContaining } from '../lib/detail';
 import { isUnreleased } from '../lib/release';
@@ -7,8 +7,10 @@ import { isConcealed } from '../lib/spoiler';
 import { isWatched } from '../lib/watched';
 import type { Route, Series, Work } from '../schema';
 import { Badge } from './Badge';
+import { BUTTON } from './buttonStyles';
 import { CheckMark } from './CheckMark';
 import { CANON_LABEL, OTHER_WORLD_LABEL } from './labels';
+import { PersonLabel } from './PersonLabel';
 import { Sheet } from './Sheet';
 import { TypeTag } from './TypeTag';
 import type { RowContext } from './WorkRow';
@@ -30,14 +32,50 @@ function Field({ label, children }: { label: string; children: ReactNode }) {
   );
 }
 
+/** 最初に出す登場人物の数。大作では60人を超える */
+const CAST_LIMIT = 12;
+
+function Cast({ series, work, row }: { series: Series; work: Work; row: RowContext }) {
+  const [all, setAll] = useState(false);
+  const firstRest = useRef<HTMLLIElement>(null);
+  const cast = visibleCast(work, row);
+  const shown = all ? cast : cast.slice(0, CAST_LIMIT);
+  useLayoutEffect(() => {
+    if (all) firstRest.current?.focus({ preventScroll: true });
+  }, [all]);
+
+  if (cast.length === 0) return <>情報なし</>;
+  return (
+    <>
+      <ul className="space-y-1.5 leading-snug">
+        {shown.map((name, i) => (
+          <li
+            key={name}
+            ref={i === CAST_LIMIT ? firstRest : undefined}
+            tabIndex={i === CAST_LIMIT ? -1 : undefined}
+            className="outline-none"
+          >
+            {name}{' '}
+            <PersonLabel info={personInfo(series.people, name, row)} />
+          </li>
+        ))}
+      </ul>
+      {shown.length < cast.length && (
+        <button type="button" onClick={() => setAll(true)} className={`${BUTTON} mt-3 text-sm`}>
+          ほか{cast.length - shown.length}人を表示
+        </button>
+      )}
+    </>
+  );
+}
+
 /** ネタバレになりうる項目 */
 export function SpoilerFields({ series, work, row }: { series: Series; work: Work; row: RowContext }) {
-  const cast = visibleCast(work, row);
   return (
     <dl>
       <Field label="位置付け">{work.positioning}</Field>
       <Field label="登場人物">
-        {cast.length > 0 ? cast.join('、') : '情報なし'}
+        <Cast key={work.id} series={series} work={work} row={row} />
       </Field>
       <Field label={series.timelineLabel}>
         {work.timeline ? work.timeline.label : '設定なし'}

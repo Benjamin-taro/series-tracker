@@ -4,12 +4,15 @@ import {
   followCharacter,
   listCharacters,
   openCharacter,
+  personInfo,
   watchedCountOf,
   type Character,
   type CharacterPage,
+  type PersonInfo,
 } from '../lib/characters';
 import type { Series } from '../schema';
 import { BUTTON } from './buttonStyles';
+import { PersonLabel } from './PersonLabel';
 import { WorkRow, type RowContext } from './WorkRow';
 
 type Props = {
@@ -25,7 +28,15 @@ type Target =
   | { kind: 'person'; name: string }
   | { kind: 'work'; workId: string; fromKeyboard: boolean };
 
-function PersonItem({ person, onSelect }: { person: Character; onSelect: () => void }) {
+function PersonItem({
+  person,
+  info,
+  onSelect,
+}: {
+  person: Character;
+  info: PersonInfo;
+  onSelect: () => void;
+}) {
   const total = person.works.length;
   return (
     <li className="border-b border-line">
@@ -42,6 +53,8 @@ function PersonItem({ person, onSelect }: { person: Character; onSelect: () => v
             <span className="sr-only">を視聴済み</span>
           </span>
         </span>
+        {' '}
+        <PersonLabel info={info} />
         {/* 本数は上の文で伝わるので、棒は読み上げない */}
         <span aria-hidden="true" className="mt-2 block h-1.5 overflow-hidden rounded-full bg-line">
           <span
@@ -140,6 +153,7 @@ export function CharacterView({ series, generation, row }: Props) {
         >
           {name}
         </h2>
+        <PersonLabel info={personInfo(series.people, name, view)} />
         <p className="mt-1 text-sm text-muted tabular-nums">
           出演作{page.works.length}本中{' '}
           <strong className="text-ink">{watchedCountOf(page.works, watched)}本</strong>を視聴済み
@@ -182,7 +196,11 @@ export function CharacterView({ series, generation, row }: Props) {
   const many = people.filter((p) => p.works.length > 1);
   const singles = people.filter((p) => p.works.length <= 1);
   const item = (person: Character) => (
-    <PersonItem key={person.name} person={person} onSelect={() => select(person)} />
+    <PersonItem
+      key={person.name}
+      person={person}
+      info={personInfo(series.people, person.name, view)}
+      onSelect={() => select(person)} />
   );
 
   return (

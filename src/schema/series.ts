@@ -80,6 +80,22 @@ export const aliasSchema = z.strictObject({
   after: idSchema.nullable(),
 });
 
+/** 人物の英語名と、本名や別名 (D-025) */
+export const personSchema = z.strictObject({
+  en: z.string().min(1),
+  aka: z
+    .array(
+      z.strictObject({
+        kind: z.enum(['real', 'other', 'host']),
+        ja: z.string().min(1),
+        en: z.string().min(1),
+        /** この作品を観るまで出さない。省略か null ならいつでも出す */
+        after: idSchema.nullable().default(null),
+      }),
+    )
+    .default([]),
+});
+
 export const seriesSchema = z.strictObject({
   schemaVersion: z.literal(1),
   id: idSchema,
@@ -92,6 +108,8 @@ export const seriesSchema = z.strictObject({
   groups: z.array(groupSchema),
   parents: z.array(parentSchema).default([]),
   aliases: z.array(aliasSchema).default([]),
+  /** 鍵は characters と surpriseCharacters の名前 */
+  people: z.record(z.string().min(1), personSchema).default({}),
   works: z.array(workSchema),
   defaults: z.strictObject({
     watched: z.array(idSchema),
@@ -103,6 +121,7 @@ export type WorkType = z.infer<typeof workTypeSchema>;
 export type Canon = z.infer<typeof canonSchema>;
 export type Work = z.infer<typeof workSchema>;
 export type Alias = z.infer<typeof aliasSchema>;
+export type Person = z.infer<typeof personSchema>;
 export type Group = z.infer<typeof groupSchema>;
 export type Parent = z.infer<typeof parentSchema>;
 export type Series = z.infer<typeof seriesSchema>;

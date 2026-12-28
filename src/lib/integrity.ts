@@ -119,17 +119,21 @@ function checkLinks(
   });
 }
 
+/** どれかの作品に出ている人物の名前 */
+const castNames = (data: Json): Set<unknown> =>
+  new Set(
+    asArray(data.works).flatMap((work) =>
+      isObject(work) ? [...asArray(work.characters), ...asArray(work.surpriseCharacters)] : [],
+    ),
+  );
+
 /** aliases の names は characters にある名前で、どの組とも重ならないようにする */
 function checkAliases(
   data: Json,
   workIds: Set<string>,
   report: (path: string, message: string) => void,
 ): void {
-  const characters = new Set<unknown>(
-    asArray(data.works).flatMap((work) =>
-      isObject(work) ? [...asArray(work.characters), ...asArray(work.surpriseCharacters)] : [],
-    ),
-  );
+  const characters = castNames(data);
   /** 名前と、それが最初に出た組の番号 */
   const used = new Map<string, number>();
   asArray(data.aliases).forEach((alias, i) => {
@@ -180,6 +184,20 @@ function checkContent(data: unknown, report: (path: string, message: string) => 
   });
 
   checkAliases(data, workIds, report);
+
+  if (isObject(data.people)) {
+    const cast = castNames(data);
+    for (const [name, person] of Object.entries(data.people)) {
+      const path = `people["${name}"]`;
+      if (!cast.has(name)) report(path, `人物 "${name}" がどの作品にも出ていない`);
+      if (!isObject(person)) continue;
+      asArray(person.aka).forEach((aka, i) => {
+        if (!isObject(aka)) return;
+        if (aka.ja === name) report(`${path}.aka[${i}].ja`, '人物の名前と同じ');
+        if (aka.after != null) checkRef(aka.after, workIds, `${path}.aka[${i}].after`, '作品');
+      });
+    }
+  }
 
   if (!isObject(data.defaults)) return;
   asArray(data.defaults.watched).forEach((id, i) => {

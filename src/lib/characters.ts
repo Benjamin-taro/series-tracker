@@ -1,5 +1,5 @@
 // 人物で追う表示の中身 (ARCHITECTURE §4.5、D-021)
-import type { Alias, WatchedMap, Work } from '../schema';
+import type { Alias, Person, WatchedMap, Work } from '../schema';
 import { sortByRelease } from './sort';
 import { isConcealed } from './spoiler';
 import { isWatched } from './watched';
@@ -22,6 +22,27 @@ export function visibleCast(
   return isConcealed(watched, work.id, hideSpoilers)
     ? work.characters
     : [...work.characters, ...work.surpriseCharacters];
+}
+
+export type PersonInfo = { en: string | null; aka: Person['aka'] };
+
+/**
+ * 名前に添える英語名と、本名や別名。名前と同じものは返さない。
+ * ネタバレを隠すときは、after の作品を観るまで、本名や別名があることも返さない。
+ */
+export function personInfo(
+  people: Readonly<Record<string, Person>>,
+  name: string,
+  { watched, hideSpoilers }: { watched: WatchedMap; hideSpoilers: boolean },
+): PersonInfo {
+  const person = Object.hasOwn(people, name) ? people[name] : undefined;
+  if (!person) return { en: null, aka: [] };
+  return {
+    en: person.en === name ? null : person.en,
+    aka: person.aka.filter(
+      ({ ja, after }) => ja !== name && (after === null || !isConcealed(watched, after, hideSpoilers)),
+    ),
+  };
 }
 
 type Input = {

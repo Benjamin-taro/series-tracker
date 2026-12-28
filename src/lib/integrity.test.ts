@@ -89,6 +89,26 @@ describe('整合検査', () => {
     ]);
   });
 
+  it('people の名前と作品の間違いを報告する', () => {
+    const [first, ...rest] = valid.works;
+    const aka = (ja: string, after: string) => [{ kind: 'real', ja, en: 'x', after }];
+    const data = {
+      ...valid,
+      works: [{ ...first, characters: ['甲', '乙'] }, ...rest],
+      people: {
+        甲: { en: 'A', aka: aka('甲', 'alpha') },
+        乙: { en: 'B', aka: aka('乙野', 'nothing') },
+        丁: { en: 'D' },
+      },
+    };
+    const { issues } = checkSeries([{ file: 'a.json', data }]);
+    expect(issues.map((i) => i.path)).toEqual([
+      'people["甲"].aka[0].ja',
+      'people["乙"].aka[0].after',
+      'people["丁"]',
+    ]);
+  });
+
   it('aliases と otherWorld は省略でき、names は2つ以上', () => {
     const result = checkSeries([{ file: 'a.json', data: valid }]);
     expect(result.series[0]?.aliases).toEqual([]);

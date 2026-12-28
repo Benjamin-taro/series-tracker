@@ -51,6 +51,7 @@ ARCHITECTURE §7 のとおり。`src/lib/` は React に依存させない。
 - `links` の `url` が `https` でない、または同じ作品の中で `url` か `label` が重なっている
 - `aliases` の `names` が2つ未満、`names` の名前がどの作品の出演者にもない、同じ名前が組の中や別の組と重なっている、`after` の作品がない
 - 同じ作品の `characters` と `surpriseCharacters` を合わせて、同じ人物が2回ある
+- `people` の人物がどの作品にも出ていない、`aka` の `ja` が人物の名前と同じ、`aka` の `after` の作品がない
 
 使う欄が `null` なのは、未確認の値として許す。
 

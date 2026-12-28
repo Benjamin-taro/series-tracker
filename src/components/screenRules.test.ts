@@ -32,7 +32,16 @@ const secret: Work = {
   prerequisites: [base.id],
   otherWorld: true,
 };
-const series: Series = { ...sample, works: [base, secret] };
+const series: Series = {
+  ...sample,
+  works: [base, secret],
+  people: {
+    秘密の人物: {
+      en: 'Secret Person',
+      aka: [{ kind: 'real', ja: '伏せた本名', en: 'Hidden Name', after: 'secret' }],
+    },
+  },
+};
 const routes = [
   { id: 'r', name: '見本ルート', items: [{ workId: 'secret', note: '見本メモ', optional: true }] },
 ];
@@ -111,6 +120,29 @@ describe('詳細シート', () => {
     expect(opened(context())).toContain('秘密の人物');
     expect(opened(context())).not.toContain(SURPRISE);
     expect(opened(context({ watched }))).toContain(SURPRISE);
+  });
+
+  it('登場人物は12人まで出し、伏せた出演は残りの人数にも入れない', () => {
+    const opened = (count: number, row: RowContext) => {
+      const cast = Array.from({ length: count }, (_, i) => `人物${i + 1}番`);
+      const work = { ...secret, characters: cast };
+      return renderToStaticMarkup(createElement(SpoilerFields, { series, work, row }));
+    };
+    expect(opened(12, context())).toContain('人物12番');
+    expect(opened(12, context())).not.toContain('人を表示');
+    expect(opened(12, context({ watched }))).toContain('ほか1人を表示');
+    expect(opened(13, context())).toContain('ほか1人を表示');
+    expect(opened(13, context())).not.toContain('人物13番');
+  });
+
+  it('英語名を添え、本名は after の作品を観るまで出さない', () => {
+    const opened = (row: RowContext) =>
+      renderToStaticMarkup(createElement(SpoilerFields, { series, work: secret, row }));
+    expect(opened(context())).toContain('Secret Person');
+    for (const text of ['伏せた本名', 'Hidden Name']) {
+      expect(opened(context())).not.toContain(text);
+      expect(opened(context({ watched }))).toContain(text);
+    }
   });
 });
 
@@ -220,6 +252,19 @@ describe('人物の一覧', () => {
     expect(html).toContain('出演作が1本の人物（1人）');
     expect(html).not.toContain('架空の乙');
     expect(html).not.toContain('架空の丙');
+  });
+
+  it('英語名を添え、本名は after の作品を観てから出す', () => {
+    const named: Series = {
+      ...people,
+      works: people.works.map((w) => ({ ...w, characters: ['秘密の人物'] })),
+    };
+    const html = (row: RowContext) =>
+      renderToStaticMarkup(createElement(CharacterView, { series: named, generation: 0, row }));
+    const before = { [base.id]: { at: null } };
+    expect(html(context({ watched: before }))).toContain('Secret Person');
+    expect(html(context({ watched: before }))).not.toContain('伏せた本名');
+    expect(html(context({ watched: { ...before, ...watched } }))).toContain('伏せた本名');
   });
 
   it('設定を切ると全員をまとめて出し、出演作1本の人物は畳む', () => {

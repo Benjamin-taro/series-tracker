@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { Alias, WatchedMap, Work } from '../schema';
+import type { Alias, Person, WatchedMap, Work } from '../schema';
 import { seriesSchema } from '../schema';
 import { sample } from '../test/sample';
 import {
@@ -7,6 +7,7 @@ import {
   followCharacter,
   listCharacters,
   openCharacter,
+  personInfo,
   visibleCast,
   type CharacterPage,
 } from './characters';
@@ -131,6 +132,35 @@ describe('伏せる出演 (D-024)', () => {
   });
 });
 
+describe('英語名と本名 (D-025)', () => {
+  const people: Record<string, Person> = {
+    甲: {
+      en: 'Hero',
+      aka: [
+        { kind: 'real', ja: '甲野', en: 'Kono', after: 'w4' },
+        { kind: 'other', ja: '甲の別名', en: 'Other', after: null },
+      ],
+    },
+    'K-2': { en: 'K-2', aka: [{ kind: 'other', ja: 'K-2', en: 'K-2', after: null }] },
+  };
+  const names = (name: string, watched: WatchedMap, hideSpoilers = true) =>
+    personInfo(people, name, { watched, hideSpoilers }).aka.map((a) => a.ja);
+
+  it('after の作品を観るまで、本名を出さない', () => {
+    expect(names('甲', seen('w1'))).toEqual(['甲の別名']);
+    expect(names('甲', seen('w4'))).toEqual(['甲野', '甲の別名']);
+    expect(names('甲', {}, false)).toEqual(['甲野', '甲の別名']);
+  });
+
+  it('名前と同じものと、情報のない人物は何も返さない', () => {
+    const view = { watched: {}, hideSpoilers: true };
+    expect(personInfo(people, 'K-2', view)).toEqual({ en: null, aka: [] });
+    for (const name of ['不明', 'constructor']) {
+      expect(personInfo(people, name, view)).toEqual({ en: null, aka: [] });
+    }
+  });
+});
+
 describe('人物の画面', () => {
   const view = (watched: WatchedMap) => ({ watched, hideSpoilers: true });
   const open = (name: string, watched: WatchedMap) =>
@@ -225,6 +255,26 @@ describe('src/data の aliases', () => {
         });
         const allSeen = people.every((p) => p.names.some((n) => castOf(work).includes(n)));
         expect(allSeen, work.id).toBe(true);
+      }
+    }
+  });
+
+  it('src/data の全員に英語名があり、名前のつながりを after より先に明かさない', () => {
+    for (const series of data) {
+      const cast = new Set(series.works.flatMap((w) => [...w.characters, ...w.surpriseCharacters]));
+      expect([...cast].filter((name) => !Object.hasOwn(series.people, name))).toEqual([]);
+      for (const { names: joined, after } of series.aliases) {
+        if (after === null) continue;
+        const [main = '', ...others] = joined;
+        for (const name of others) {
+          expect(series.people[name]!.aka.map((a) => a.ja), name).toContain(main);
+          expect(series.people[name]!.en, name).not.toBe(series.people[main]!.en);
+        }
+        for (const name of joined) {
+          for (const aka of series.people[name]!.aka.filter((a) => joined.includes(a.ja))) {
+            expect(aka.after, `${series.id} ${name}`).toBe(after);
+          }
+        }
       }
     }
   });
