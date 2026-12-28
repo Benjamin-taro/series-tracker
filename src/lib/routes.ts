@@ -27,11 +27,14 @@ const searchKey = (text: string) =>
     .replace(/[\p{P}\p{S}\s]/gu, '')
     .replace(/[ぁ-ゖ]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0x60));
 
-/** 追加の候補。もうルートにある作品は出さず、邦題で探す */
+/** 追加の候補。もうルートにある作品は出さず、邦題か英語の題名で探す */
 export function addCandidates(works: readonly Work[], route: Route, query: string): Work[] {
   const taken = new Set(route.items.map((item) => item.workId));
   const key = searchKey(query);
-  return works.filter((w) => !taken.has(w.id) && searchKey(w.titleJa).includes(key));
+  return works.filter(
+    (w) =>
+      !taken.has(w.id) && [w.titleJa, w.titleOriginal].some((title) => searchKey(title).includes(key)),
+  );
 }
 
 /** 新しいルートの id の元。重なりは createRoute で避ける */

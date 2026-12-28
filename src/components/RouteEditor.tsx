@@ -7,6 +7,7 @@ import type { TrackerStore } from '../lib/store';
 import type { Route, Series, Work } from '../schema';
 import { BUTTON, DANGER } from './buttonStyles';
 import { Confirm } from './Confirm';
+import { OriginalTitle } from './OriginalTitle';
 import { TypeTag } from './TypeTag';
 import { isComposingKey, useDraft } from './useDraft';
 import { useNameLimit } from './useNameLimit';
@@ -134,7 +135,8 @@ function EditorItem(props: ItemProps) {
           {position}
           <span className="sr-only">番目</span>
         </span>
-        {work.titleJa}
+        {work.titleJa}{' '}
+        <OriginalTitle work={work} />
       </p>
       <div className="mt-2 flex flex-wrap items-center gap-2">
         {moveButton('up', '上へ移動', '↑', position === 1)}
@@ -195,7 +197,7 @@ function EditorItem(props: ItemProps) {
   );
 }
 
-/** 邦題で探して、末尾に足す */
+/** 題名で探して、末尾に足す */
 function AddWork({
   works,
   route,
@@ -223,7 +225,7 @@ function AddWork({
       {open && (
         <div className="mt-2 rounded-xl border border-line bg-surface p-3">
           <label className="block">
-            <span className="text-xs font-bold text-muted">邦題で探す</span>
+            <span className="text-xs font-bold text-muted">邦題か英語の題名で探す</span>
             <input
               type="search"
               data-add-search
@@ -255,7 +257,8 @@ function AddWork({
                   <span className="min-w-0 flex-1">
                     <span className="block leading-snug font-bold [overflow-wrap:anywhere]">
                       {work.titleJa}
-                    </span>
+                    </span>{' '}
+                    <OriginalTitle work={work} />
                     <span className="mt-0.5 flex flex-wrap gap-x-3 text-[13px] text-muted">
                       <TypeTag type={work.type} />
                       <span className="tabular-nums">{yearOf(work.releaseDate)}年公開</span>

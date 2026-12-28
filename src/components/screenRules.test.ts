@@ -23,6 +23,7 @@ const secret: Work = {
   ...base,
   id: 'secret',
   titleJa: '伏せる作品',
+  titleOriginal: 'Secret Work',
   releaseDate: '2026-12-23',
   positioning: SECRETS[0]!,
   characters: [SECRETS[1]!],
@@ -73,6 +74,11 @@ const sheet = (row: RowContext) =>
 const watched = { secret: { at: null } };
 
 describe('一覧の行', () => {
+  it('英語の題名を添え、前提作品にも出す', () => {
+    expect(list(context())).toContain('>Secret Work<');
+    expect(sheet(context())).toContain(`>${base.titleOriginal}<`);
+  });
+
   it('未視聴では作中の年代も他の秘密も出さない', () => {
     const html = list(context());
     for (const text of SECRETS) expect(html).not.toContain(text);

@@ -10,6 +10,7 @@ import { Badge } from './Badge';
 import { BUTTON } from './buttonStyles';
 import { CheckMark } from './CheckMark';
 import { CANON_LABEL, OTHER_WORLD_LABEL } from './labels';
+import { OriginalTitle } from './OriginalTitle';
 import { PersonLabel } from './PersonLabel';
 import { Sheet } from './Sheet';
 import { TypeTag } from './TypeTag';
@@ -205,7 +206,8 @@ function SheetBody({ series, work, routes, row }: Omit<Props, 'onClose'>) {
                     className="flex min-h-12 w-full flex-wrap items-center gap-x-3 border-b border-line py-2 text-left"
                   >
                     <span className="min-w-0 flex-[1_1_6rem] font-bold [overflow-wrap:anywhere]">
-                      {required.titleJa}
+                      {required.titleJa}{' '}
+                      <OriginalTitle work={required} />
                     </span>
                     <span
                       className={`inline-flex shrink-0 items-center gap-1 text-xs font-bold ${done ? 'text-accent' : 'text-muted'}`}

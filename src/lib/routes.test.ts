@@ -113,16 +113,18 @@ describe('ルートの編集', () => {
     expect(uniqueRouteId('route-x', ['route-x', 'route-x-2'])).toBe('route-x-3');
   });
 
-  it('追加の候補は邦題で探し、ルートにある作品を出さない', () => {
+  it('追加の候補は邦題か英語の題名で探し、ルートにある作品を出さない', () => {
     const works = [
-      { ...sample.works[0]!, id: 'x', titleJa: 'アイアンマン２' },
-      { ...sample.works[0]!, id: 'y', titleJa: 'シビル・ウォー／キャプテン' },
+      { ...sample.works[0]!, id: 'x', titleJa: 'アイアンマン２', titleOriginal: 'Iron Man 2' },
+      { ...sample.works[0]!, id: 'y', titleJa: 'シビル・ウォー／キャプテン', titleOriginal: 'Civil War' },
     ];
     const empty = route('r');
     const found = (query: string) => addCandidates(works, empty, query).map((w) => w.id);
     expect(found('')).toEqual(['x', 'y']);
     expect(found('あいあんまん2')).toEqual(['x']);
     expect(found('シビルウォー')).toEqual(['y']);
+    expect(found('ironman')).toEqual(['x']);
+    expect(found('ＣＩＶＩＬ')).toEqual(['y']);
     expect(addCandidates(works, route('r', 'x'), '').map((w) => w.id)).toEqual(['y']);
   });
 });

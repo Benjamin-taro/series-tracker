@@ -9,6 +9,7 @@ import type { WatchedMap, Work } from '../schema';
 import { Badge } from './Badge';
 import { CheckMark } from './CheckMark';
 import { CANON_LABEL, OTHER_WORLD_LABEL } from './labels';
+import { OriginalTitle } from './OriginalTitle';
 import { TypeTag } from './TypeTag';
 
 export type RowContext = {
@@ -70,7 +71,8 @@ export function WorkRow({ work, showCanon, position, extra, ...context }: Props)
             </span>
           )}
           {work.titleJa}
-        </span>
+        </span>{' '}
+        <OriginalTitle work={work} />
         <span className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] text-muted">
           <TypeTag type={work.type} />
           <span className="tabular-nums">{yearOf(work.releaseDate)}年公開</span>
