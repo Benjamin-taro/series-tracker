@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState, type FormEvent, type KeyboardEvent } from 'react';
 import { neighborAfterRemoval } from '../lib/focus';
+import { titlesOf } from '../lib/lang';
 import { countChars, limitName, ROUTE_NAME_MAX } from '../lib/routeName';
 import { addCandidates, routeEntries, type Direction, type RouteEntry } from '../lib/routes';
 import { yearOf } from '../lib/date';
@@ -7,10 +8,11 @@ import type { TrackerStore } from '../lib/store';
 import type { Route, Series, Work } from '../schema';
 import { BUTTON, DANGER } from './buttonStyles';
 import { Confirm } from './Confirm';
-import { OriginalTitle } from './OriginalTitle';
 import { TypeTag } from './TypeTag';
 import { isComposingKey, useDraft } from './useDraft';
+import { useLang } from './useLang';
 import { useNameLimit } from './useNameLimit';
+import { MainTitle, SubTitle } from './WorkTitle';
 
 // 16px より小さいと、iOS が入力のたびに画面を拡大する
 const INPUT =
@@ -108,6 +110,7 @@ const MOVE =
 function EditorItem(props: ItemProps) {
   const { entry, position, total } = props;
   const { item, work } = entry;
+  const title = titlesOf(work, useLang()).main;
   const [confirming, setConfirming] = useState(false);
   const removeRef = useRef<HTMLButtonElement>(null);
   const note = useDraft(item.note ?? '', props.onNote);
@@ -117,7 +120,7 @@ function EditorItem(props: ItemProps) {
     <button
       type="button"
       data-move={`${direction}:${work.id}`}
-      aria-label={`${label}: ${work.titleJa}`}
+      aria-label={`${label}: ${title}`}
       aria-disabled={atEnd}
       onClick={() => {
         if (!atEnd) props.onMove(direction);
@@ -135,8 +138,8 @@ function EditorItem(props: ItemProps) {
           {position}
           <span className="sr-only">番目</span>
         </span>
-        {work.titleJa}{' '}
-        <OriginalTitle work={work} />
+        <MainTitle work={work} />{' '}
+        <SubTitle work={work} />
       </p>
       <div className="mt-2 flex flex-wrap items-center gap-2">
         {moveButton('up', '上へ移動', '↑', position === 1)}
@@ -144,7 +147,7 @@ function EditorItem(props: ItemProps) {
         <label className="flex min-h-11 cursor-pointer items-center gap-2 px-1 text-sm font-bold">
           <input
             type="checkbox"
-            aria-label={`任意: ${work.titleJa}`}
+            aria-label={`任意: ${title}`}
             checked={item.optional ?? false}
             onChange={(event) => props.onOptional(event.currentTarget.checked)}
             className="h-6 w-6 scroll-mb-28 accent-accent"
@@ -155,7 +158,7 @@ function EditorItem(props: ItemProps) {
           ref={removeRef}
           type="button"
           data-remove={work.id}
-          aria-label={`外す: ${work.titleJa}`}
+          aria-label={`外す: ${title}`}
           aria-expanded={confirming}
           onClick={() => setConfirming(true)}
           className="ml-auto min-h-11 shrink-0 scroll-mb-28 rounded-lg border border-control px-3 text-sm font-bold"
@@ -165,7 +168,7 @@ function EditorItem(props: ItemProps) {
       </div>
       <input
         type="text"
-        aria-label={`メモ: ${work.titleJa}`}
+        aria-label={`メモ: ${title}`}
         placeholder="メモ"
         value={note.text}
         onChange={(event) => note.change(event.currentTarget.value)}
@@ -174,7 +177,7 @@ function EditorItem(props: ItemProps) {
         className={`${INPUT} mt-2 placeholder:text-muted`}
       />
       {confirming && (
-        <Confirm title={`『${work.titleJa}』をルートから外しますか？`}>
+        <Confirm title={`『${title}』をルートから外しますか？`}>
           <p className="mt-1 text-sm">メモも消えます。視聴の記録は変わりません。</p>
           <div className="mt-3 grid grid-cols-2 gap-2">
             <button
@@ -225,7 +228,7 @@ function AddWork({
       {open && (
         <div className="mt-2 rounded-xl border border-line bg-surface p-3">
           <label className="block">
-            <span className="text-xs font-bold text-muted">邦題か英語の題名で探す</span>
+            <span className="text-xs font-bold text-muted">日本語か英語の題名で探す</span>
             <input
               type="search"
               data-add-search
@@ -256,9 +259,9 @@ function AddWork({
                 >
                   <span className="min-w-0 flex-1">
                     <span className="block leading-snug font-bold [overflow-wrap:anywhere]">
-                      {work.titleJa}
+                      <MainTitle work={work} />
                     </span>{' '}
-                    <OriginalTitle work={work} />
+                    <SubTitle work={work} />
                     <span className="mt-0.5 flex flex-wrap gap-x-3 text-[13px] text-muted">
                       <TypeTag type={work.type} />
                       <span className="tabular-nums">{yearOf(work.releaseDate)}年公開</span>
@@ -285,6 +288,7 @@ type Props = {
 
 /** 1つのルートの編集。ルートごとに作り直すので、書きかけは別のルートに移らない */
 export function RouteEditor({ series, route, store, onAnnounce, onDeleted }: Props) {
+  const lang = useLang();
   const [deleting, setDeleting] = useState(false);
   const deleteRef = useRef<HTMLButtonElement>(null);
   const focusLater = useFocusLater();
@@ -300,7 +304,8 @@ export function RouteEditor({ series, route, store, onAnnounce, onDeleted }: Pro
       ) : (
         <ol className="border-t border-line">
           {entries.map((entry, index) => {
-            const { id, titleJa } = entry.work;
+            const { id } = entry.work;
+            const title = titlesOf(entry.work, lang).main;
             return (
               <EditorItem
                 key={id}
@@ -311,7 +316,7 @@ export function RouteEditor({ series, route, store, onAnnounce, onDeleted }: Pro
                   store.moveRouteItem(series.id, route.id, id, direction);
                   focusLater(`[data-move="${direction}:${id}"]`);
                   const position = index + (direction === 'up' ? 0 : 2);
-                  onAnnounce(`『${titleJa}』を${position}番目にしました（全${entries.length}件）。`);
+                  onAnnounce(`『${title}』を${position}番目にしました（全${entries.length}件）。`);
                 }}
                 onOptional={(optional) =>
                   store.setRouteItemOptional(series.id, route.id, id, optional)
@@ -321,7 +326,7 @@ export function RouteEditor({ series, route, store, onAnnounce, onDeleted }: Pro
                   const next = neighborAfterRemoval(ids, id);
                   store.removeRouteItem(series.id, route.id, id);
                   focusLater(next === null ? '[data-add-toggle]' : `[data-remove="${next}"]`);
-                  onAnnounce(`『${titleJa}』をルートから外しました。`);
+                  onAnnounce(`『${title}』をルートから外しました。`);
                 }}
               />
             );
@@ -339,7 +344,7 @@ export function RouteEditor({ series, route, store, onAnnounce, onDeleted }: Pro
               ? '[data-add-search]'
               : `[data-candidate="${nextCandidateId}"]`,
           );
-          onAnnounce(`『${work.titleJa}』を${entries.length + 1}番目に追加しました。`);
+          onAnnounce(`『${titlesOf(work, lang).main}』を${entries.length + 1}番目に追加しました。`);
         }}
       />
 

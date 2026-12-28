@@ -4,6 +4,7 @@ import { IssueList } from './components/IssueList';
 import { SeriesView, type ViewMode } from './components/SeriesView';
 import { SettingsSheet } from './components/SettingsSheet';
 import { ProblemNotice, RecoveryNotice } from './components/StorageNotice';
+import { LangContext, useLangSetting } from './components/useLang';
 import { useHashRoute } from './components/useHashRoute';
 import { useToday } from './components/useToday';
 import { useTrackerState } from './components/useTrackerState';
@@ -51,6 +52,7 @@ export default function App() {
   const { route, openWork, closeSheet, selectSeries, settingsOpen, openSettings, closeSettings } =
     useHashRoute(series);
   const { state, problem, recovery, generation, store } = useTrackerState(series, getToday);
+  const { lang, setLang } = useLangSetting();
   const [sortKey, setSortKey] = useState<SortKey>('release');
   // URL にも保存にも入れない。開き直すと一覧から始まる
   const [viewMode, setViewMode] = useState<ViewMode>('list');
@@ -88,56 +90,60 @@ export default function App() {
   const problemNotice = <ProblemNotice problem={problem} />;
 
   return (
-    <div className="mx-auto max-w-xl pb-14">
-      {issues.length > 0 && <IssueList issues={issues} />}
-      <Header
-        series={series}
-        current={current}
-        progress={seriesProgress(current.works, watched)}
-        onSelect={selectSeries}
-        onOpenSettings={openSettings}
-      />
-      <main tabIndex={-1} className="outline-none">
-        <SeriesView
-          key={current.id}
-          series={current}
-          routes={routes}
-          store={store}
-          viewMode={viewMode}
-          onViewModeChange={setViewMode}
-          sortKey={sortKey}
-          onSortChange={setSortKey}
-          row={row}
-          openedWorkId={route?.workId ?? null}
-          onCloseSheet={closeSheet}
-          settingsOpen={settingsOpen}
-          generation={generation}
-          onToggle={(workId) => store.toggle(current.id, workId)}
-          onUndo={(workId, written) => store.undoCheck(current.id, workId, written)}
-          notice={
-            <>
-              {recoveryNotice}
-              {problemNotice}
-            </>
-          }
-          sheetWarning={problemNotice}
-        />
-      </main>
-      {settingsOpen && (
-        <SettingsSheet
+    <LangContext value={lang}>
+      <div className="mx-auto max-w-xl pb-14">
+        {issues.length > 0 && <IssueList issues={issues} />}
+        <Header
           series={series}
-          state={state}
-          store={store}
-          getToday={getToday}
-          notice={
-            <>
-              {recoveryNotice}
-              {problemNotice}
-            </>
-          }
-          onClose={closeSettings}
+          current={current}
+          progress={seriesProgress(current.works, watched)}
+          onSelect={selectSeries}
+          onOpenSettings={openSettings}
         />
-      )}
-    </div>
+        <main tabIndex={-1} className="outline-none">
+          <SeriesView
+            key={current.id}
+            series={current}
+            routes={routes}
+            store={store}
+            viewMode={viewMode}
+            onViewModeChange={setViewMode}
+            sortKey={sortKey}
+            onSortChange={setSortKey}
+            row={row}
+            openedWorkId={route?.workId ?? null}
+            onCloseSheet={closeSheet}
+            settingsOpen={settingsOpen}
+            generation={generation}
+            onToggle={(workId) => store.toggle(current.id, workId)}
+            onUndo={(workId, written) => store.undoCheck(current.id, workId, written)}
+            notice={
+              <>
+                {recoveryNotice}
+                {problemNotice}
+              </>
+            }
+            sheetWarning={problemNotice}
+          />
+        </main>
+        {settingsOpen && (
+          <SettingsSheet
+            series={series}
+            state={state}
+            store={store}
+            getToday={getToday}
+            lang={lang}
+            onLangChange={setLang}
+            notice={
+              <>
+                {recoveryNotice}
+                {problemNotice}
+              </>
+            }
+            onClose={closeSettings}
+          />
+        )}
+      </div>
+    </LangContext>
   );
 }

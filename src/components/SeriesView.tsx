@@ -7,6 +7,7 @@ import {
   type Filters,
 } from '../lib/filter';
 import { neighborAfterRemoval } from '../lib/focus';
+import { titlesOf } from '../lib/lang';
 import { arrangeWorks, type SortKey } from '../lib/sort';
 import type { TrackerStore } from '../lib/store';
 import { nextUndo, stillStands, type UndoSpot } from '../lib/undo';
@@ -18,6 +19,7 @@ import { RouteView } from './RouteView';
 import { Toolbar } from './Toolbar';
 import { UndoToast } from './UndoToast';
 import { useFocusAfterRemoval } from './useFocusAfterRemoval';
+import { useLang } from './useLang';
 import { useUndo } from './useUndo';
 import { WorkList } from './WorkList';
 import type { RowContext } from './WorkRow';
@@ -125,6 +127,8 @@ export function SeriesView(props: Props) {
   };
 
   const undoWork = shown ? series.works.find((w) => w.id === undo?.workId) : undefined;
+  const lang = useLang();
+  const undoTitle = undoWork ? titlesOf(undoWork, lang).main : '';
   const spot = undo?.spot;
   const anchor = !spot
     ? null
@@ -141,7 +145,7 @@ export function SeriesView(props: Props) {
   const toast = undo && undoWork && (
     <UndoToast
       key={undo.workId}
-      title={undoWork.titleJa}
+      title={undoTitle}
       onHover={setHovered}
       onFocusChange={setFocused}
       onUndo={(fromKeyboard) => {
@@ -241,7 +245,7 @@ export function SeriesView(props: Props) {
               // 固定したボタンの下に行が隠れないように、同じ高さの場所を空けておく
               <div aria-hidden="true" className="invisible">
                 <UndoToast
-                  title={undoWork.titleJa}
+                  title={undoTitle}
                   onHover={ignore}
                   onFocusChange={ignore}
                   onUndo={ignore}
@@ -250,7 +254,7 @@ export function SeriesView(props: Props) {
             )}
         {/* 置き場所が動くので、読み上げる文はここに常に置いた枠から伝える */}
         <p role="status" className="sr-only">
-          {undoWork ? `『${undoWork.titleJa}』を視聴済みにしました` : ''}
+          {undoWork ? `『${undoTitle}』を視聴済みにしました` : ''}
         </p>
       </div>
 

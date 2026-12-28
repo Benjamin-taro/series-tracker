@@ -1,4 +1,5 @@
 import { useRef, useState, type ChangeEvent, type ReactNode } from 'react';
+import type { Lang } from '../lib/lang';
 import { backupFile, exportFile, readImport, summarizeImport } from '../lib/transfer';
 import type { ReplaceResult, TrackerStore } from '../lib/store';
 import type { SavedState, Series } from '../schema';
@@ -11,6 +12,8 @@ type Props = {
   state: SavedState;
   store: TrackerStore;
   getToday: () => string;
+  lang: Lang;
+  onLangChange: (lang: Lang) => void;
   /** 保存についての知らせ。後ろの画面は見えないので、ここにも出す */
   notice: ReactNode;
   onClose: () => void;
@@ -35,6 +38,11 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
   );
 }
 
+const LANGS: { lang: Lang; label: string; example: string }[] = [
+  { lang: 'ja', label: '日本語を大きく', example: '日本語の下に、英語を小さく添えます' },
+  { lang: 'en', label: '英語を大きく', example: '英語の下に、日本語を小さく添えます' },
+];
+
 const change = ({ now, next }: { now: number; next: number }) => (
   <>
     {now}件<span aria-hidden="true"> → </span>
@@ -43,7 +51,8 @@ const change = ({ now, next }: { now: number; next: number }) => (
   </>
 );
 
-export function SettingsSheet({ series, state, store, getToday, notice, onClose }: Props) {
+export function SettingsSheet(props: Props) {
+  const { series, state, store, getToday, notice, onClose } = props;
   const [incoming, setIncoming] = useState<{ name: string; state: SavedState } | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [resetError, setResetError] = useState<string | null>(null);
@@ -120,6 +129,26 @@ export function SettingsSheet({ series, state, store, getToday, notice, onClose 
       </h2>
       {notice}
 
+      <Section title="題名と人物名">
+        <div role="radiogroup" aria-label="題名と人物名の表示">
+          {LANGS.map(({ lang, label, example }) => (
+            <label key={lang} className="flex min-h-12 cursor-pointer items-center gap-3">
+              <input
+                type="radio"
+                name="lang"
+                checked={props.lang === lang}
+                onChange={() => props.onLangChange(lang)}
+                className="h-6 w-6 shrink-0 accent-accent"
+              />
+              <span>
+                <span className="block font-bold">{label}</span>
+                <span className="block text-sm text-muted">{example}</span>
+              </span>
+            </label>
+          ))}
+        </div>
+      </Section>
+
       <Section title="ネタバレ">
         <label className="flex min-h-14 cursor-pointer items-center gap-3">
           <input
@@ -189,7 +218,7 @@ export function SettingsSheet({ series, state, store, getToday, notice, onClose 
               </p>
             )}
             <p className="mt-2 text-sm">
-              いまの記録と設定は、すべてこのファイルの内容になります。
+              いまの記録とネタバレの設定は、すべてこのファイルの内容になります。
             </p>
             <div className="mt-3 grid grid-cols-2 gap-2">
               <button
@@ -265,7 +294,7 @@ export function SettingsSheet({ series, state, store, getToday, notice, onClose 
         {resetting && (
           <Confirm title="本当に初期状態に戻しますか？">
             <p className="mt-1 text-sm">
-              全シリーズの視聴記録、ルート、設定が最初の状態になります。元に戻せないので、先にエクスポートすることをおすすめします。
+              全シリーズの視聴記録、ルート、ネタバレの設定が最初の状態になります。元に戻せないので、先にエクスポートすることをおすすめします。
             </p>
             <div className="mt-3 grid gap-2">
               <button type="button" onClick={exportNow} className={BUTTON}>

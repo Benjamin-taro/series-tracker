@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { opensElsewhere } from '../lib/click';
 import { yearOf } from '../lib/date';
 import { formatHash } from '../lib/hashRoute';
+import { titlesOf } from '../lib/lang';
 import { isUnreleased } from '../lib/release';
 import { isConcealed } from '../lib/spoiler';
 import { isWatched } from '../lib/watched';
@@ -9,8 +10,9 @@ import type { WatchedMap, Work } from '../schema';
 import { Badge } from './Badge';
 import { CheckMark } from './CheckMark';
 import { CANON_LABEL, OTHER_WORLD_LABEL } from './labels';
-import { OriginalTitle } from './OriginalTitle';
 import { TypeTag } from './TypeTag';
+import { useLang } from './useLang';
+import { MainTitle, SubTitle } from './WorkTitle';
 
 export type RowContext = {
   seriesId: string;
@@ -33,6 +35,7 @@ type Props = RowContext & {
 };
 
 export function WorkRow({ work, showCanon, position, extra, ...context }: Props) {
+  const lang = useLang();
   const watched = isWatched(context.watched, work.id);
   const concealed = isConcealed(context.watched, work.id, context.hideSpoilers);
 
@@ -42,7 +45,7 @@ export function WorkRow({ work, showCanon, position, extra, ...context }: Props)
       <button
         type="button"
         aria-pressed={watched}
-        aria-label={`視聴済み: ${work.titleJa}`}
+        aria-label={`視聴済み: ${titlesOf(work, lang).main}`}
         data-work-check={work.id}
         // キーボードで押したクリックは detail が 0
         onClick={(event) => context.onToggle(work.id, event.detail === 0)}
@@ -70,9 +73,9 @@ export function WorkRow({ work, showCanon, position, extra, ...context }: Props)
               <span className="sr-only">番目</span>
             </span>
           )}
-          {work.titleJa}
+          <MainTitle work={work} />
         </span>{' '}
-        <OriginalTitle work={work} />
+        <SubTitle work={work} />
         <span className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] text-muted">
           <TypeTag type={work.type} />
           <span className="tabular-nums">{yearOf(work.releaseDate)}年公開</span>

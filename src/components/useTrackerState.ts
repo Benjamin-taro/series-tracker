@@ -1,15 +1,7 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import { createTrackerStore } from '../lib/store';
 import { STORAGE_KEY, type Series } from '../schema';
-
-/** Cookie を止めた環境などでは、localStorage に触るだけで例外になる */
-function browserStorage() {
-  try {
-    return window.localStorage;
-  } catch {
-    return null;
-  }
-}
+import { browserStorage } from './browserStorage';
 
 /**
  * 視聴記録と設定の読み書きはここだけで行う。判断は lib/store にある。

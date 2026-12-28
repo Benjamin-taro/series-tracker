@@ -1,6 +1,6 @@
 // 画面の規則のうち、出力する HTML で確かめられるもの（ARCHITECTURE §4、D-010）。
 // サーバー描画の文字列を調べるので、属性（aria-label、title など）への漏れも見つかる。
-import { createElement } from 'react';
+import { createElement, type ReactNode } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import type { Series, Work } from '../schema';
@@ -10,6 +10,7 @@ import { CharacterView } from './CharacterView';
 import { DetailSheet, SpoilerFields } from './DetailSheet';
 import { RouteView } from './RouteView';
 import { WorkList } from './WorkList';
+import { LangContext } from './useLang';
 import type { RowContext } from './WorkRow';
 
 // 「別の世界」は、印の文と畳んだ所の説明のどちらからも漏らさない
@@ -231,6 +232,38 @@ describe('ルートの表示の文字と欠けた作品', () => {
     expect(html).toContain('1<span class="sr-only">番目</span>');
     expect(html).not.toContain('2<span class="sr-only">番目</span>');
     expect(html).toContain('aria-valuetext="1件中0件"');
+  });
+});
+
+describe('英語を大きく出す設定 (D-027)', () => {
+  const inEnglish = (node: ReactNode) =>
+    renderToStaticMarkup(createElement(LangContext, { value: 'en' }, node));
+
+  it('題名は英語が先で、読み上げの名前もそろえる', () => {
+    const html = inEnglish(
+      createElement(WorkList, {
+        sections: [{ kind: 'main', works: [secret] }],
+        allWorks: series.works,
+        ...context(),
+      }),
+    );
+    expect(html).toContain('視聴済み: Secret Work');
+    expect(html).toContain('>Secret Work<');
+    expect(html.indexOf('>Secret Work<')).toBeLessThan(html.indexOf('>伏せる作品<'));
+    expect(html).toContain('>伏せる作品<');
+  });
+
+  it('人物名も英語が先で、本名は after の作品を観るまで出さない', () => {
+    const opened = (row: RowContext) =>
+      inEnglish(createElement(SpoilerFields, { series, work: secret, row }));
+    const html = opened(context());
+    expect(html).toContain('>Secret Person<');
+    expect(html.indexOf('>Secret Person<')).toBeLessThan(html.indexOf('>秘密の人物<'));
+    expect(html).not.toContain('Hidden Name');
+    expect(html).not.toContain('伏せた本名');
+    const after = opened(context({ watched }));
+    expect(after.indexOf('>Hidden Name<')).toBeLessThan(after.indexOf('>伏せた本名<'));
+    expect(after).toContain('>Hidden Name<');
   });
 });
 

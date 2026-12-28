@@ -12,7 +12,7 @@ import {
 } from '../lib/characters';
 import type { Series } from '../schema';
 import { BUTTON } from './buttonStyles';
-import { PersonLabel } from './PersonLabel';
+import { PersonLabel, PersonName } from './PersonLabel';
 import { WorkRow, type RowContext } from './WorkRow';
 
 type Props = {
@@ -47,14 +47,15 @@ function PersonItem({
         className="block min-h-16 w-full scroll-mt-16 scroll-mb-28 px-4 py-2.5 text-left hover:bg-surface"
       >
         <span className="flex flex-wrap items-baseline justify-between gap-x-3">
-          <span className="min-w-0 font-bold [overflow-wrap:anywhere]">{person.name}</span>
+          <span className="min-w-0 font-bold [overflow-wrap:anywhere]">
+            <PersonName name={person.name} info={info} />
+          </span>
           <span className="ml-auto text-sm text-muted tabular-nums">
             {total}本中<strong className="text-ink">{person.watchedCount}本</strong>
             <span className="sr-only">を視聴済み</span>
           </span>
-        </span>
-        {' '}
-        <PersonLabel info={info} />
+        </span>{' '}
+        <PersonLabel name={person.name} info={info} />
         {/* 本数は上の文で伝わるので、棒は読み上げない */}
         <span aria-hidden="true" className="mt-2 block h-1.5 overflow-hidden rounded-full bg-line">
           <span
@@ -133,6 +134,7 @@ export function CharacterView({ series, generation, row }: Props) {
     // チェックを外して残した行があるときは、畳んでいる本数が未視聴の全部ではない
     const others = rows.some((w) => !Object.hasOwn(watched, w.id));
     const name = page.name;
+    const info = personInfo(series.people, name, view);
     const current = page;
 
     const back = () => {
@@ -151,9 +153,9 @@ export function CharacterView({ series, generation, row }: Props) {
           tabIndex={-1}
           className="mt-3 scroll-mt-16 font-display text-xl font-bold outline-none [overflow-wrap:anywhere]"
         >
-          {name}
+          <PersonName name={name} info={info} />
         </h2>
-        <PersonLabel info={personInfo(series.people, name, view)} />
+        <PersonLabel name={name} info={info} />
         <p className="mt-1 text-sm text-muted tabular-nums">
           出演作{page.works.length}本中{' '}
           <strong className="text-ink">{watchedCountOf(page.works, watched)}本</strong>を視聴済み
@@ -200,7 +202,8 @@ export function CharacterView({ series, generation, row }: Props) {
       key={person.name}
       person={person}
       info={personInfo(series.people, person.name, view)}
-      onSelect={() => select(person)} />
+      onSelect={() => select(person)}
+    />
   );
 
   return (

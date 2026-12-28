@@ -10,11 +10,11 @@ import { Badge } from './Badge';
 import { BUTTON } from './buttonStyles';
 import { CheckMark } from './CheckMark';
 import { CANON_LABEL, OTHER_WORLD_LABEL } from './labels';
-import { OriginalTitle } from './OriginalTitle';
-import { PersonLabel } from './PersonLabel';
+import { PersonLabel, PersonName } from './PersonLabel';
 import { Sheet } from './Sheet';
 import { TypeTag } from './TypeTag';
 import type { RowContext } from './WorkRow';
+import { MainTitle, SubTitle } from './WorkTitle';
 
 type Props = {
   series: Series;
@@ -56,8 +56,8 @@ function Cast({ series, work, row }: { series: Series; work: Work; row: RowConte
             tabIndex={i === CAST_LIMIT ? -1 : undefined}
             className="outline-none"
           >
-            {name}{' '}
-            <PersonLabel info={personInfo(series.people, name, row)} />
+            <PersonName name={name} info={personInfo(series.people, name, row)} />{' '}
+            <PersonLabel name={name} info={personInfo(series.people, name, row)} />
           </li>
         ))}
       </ul>
@@ -151,10 +151,10 @@ function SheetBody({ series, work, routes, row }: Omit<Props, 'onClose'>) {
         tabIndex={-1}
         className="pt-1 font-display text-2xl leading-snug font-bold outline-none [overflow-wrap:anywhere] [word-break:auto-phrase]"
       >
-        {work.titleJa}
+        <MainTitle work={work} />
       </h2>
-      <p lang="en" className="mt-1 text-sm text-muted [overflow-wrap:anywhere]">
-        {work.titleOriginal}
+      <p>
+        <SubTitle work={work} className="mt-1 text-sm" />
       </p>
       <p className="mt-2 mb-3 flex flex-wrap items-center gap-2 text-sm">
         <TypeTag type={work.type} />
@@ -206,8 +206,8 @@ function SheetBody({ series, work, routes, row }: Omit<Props, 'onClose'>) {
                     className="flex min-h-12 w-full flex-wrap items-center gap-x-3 border-b border-line py-2 text-left"
                   >
                     <span className="min-w-0 flex-[1_1_6rem] font-bold [overflow-wrap:anywhere]">
-                      {required.titleJa}{' '}
-                      <OriginalTitle work={required} />
+                      <MainTitle work={required} />{' '}
+                      <SubTitle work={required} />
                     </span>
                     <span
                       className={`inline-flex shrink-0 items-center gap-1 text-xs font-bold ${done ? 'text-accent' : 'text-muted'}`}
