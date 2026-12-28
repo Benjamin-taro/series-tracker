@@ -83,6 +83,15 @@ function checkWork(work: Json, path: string, report: (path: string, message: str
     seen.add(id);
   });
 
+  const cast = new Set<unknown>();
+  for (const field of ['characters', 'surpriseCharacters'] as const) {
+    asArray(work[field]).forEach((name, i) => {
+      if (typeof name !== 'string') return;
+      if (cast.has(name)) report(`${path}.${field}[${i}]`, `人物 "${name}" が2回ある`);
+      cast.add(name);
+    });
+  }
+
   checkLinks(work.links, `${path}.links`, report);
 }
 
@@ -117,7 +126,9 @@ function checkAliases(
   report: (path: string, message: string) => void,
 ): void {
   const characters = new Set<unknown>(
-    asArray(data.works).flatMap((work) => (isObject(work) ? asArray(work.characters) : [])),
+    asArray(data.works).flatMap((work) =>
+      isObject(work) ? [...asArray(work.characters), ...asArray(work.surpriseCharacters)] : [],
+    ),
   );
   /** 名前と、それが最初に出た組の番号 */
   const used = new Map<string, number>();

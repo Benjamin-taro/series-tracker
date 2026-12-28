@@ -7,13 +7,16 @@ import type { Series, Work } from '../schema';
 import { sample } from '../test/sample';
 import { createTrackerStore } from '../lib/store';
 import { CharacterView } from './CharacterView';
-import { DetailSheet } from './DetailSheet';
+import { DetailSheet, SpoilerFields } from './DetailSheet';
 import { RouteView } from './RouteView';
 import { WorkList } from './WorkList';
 import type { RowContext } from './WorkRow';
 
 // 「別の世界」は、印の文と畳んだ所の説明のどちらからも漏らさない
 const SECRETS = ['秘密の位置付け', '秘密の人物', '秘密の年代', '秘密の補足', '秘密の関係', '別の世界'];
+
+/** 予告編でわからない出演。畳みを開いても、観るまで出さない */
+const SURPRISE = '伏せた出演者';
 
 const base = sample.works[0]!;
 const secret: Work = {
@@ -23,6 +26,7 @@ const secret: Work = {
   releaseDate: '2026-12-23',
   positioning: SECRETS[0]!,
   characters: [SECRETS[1]!],
+  surpriseCharacters: [SURPRISE],
   timeline: { order: 1, label: SECRETS[2]!, note: SECRETS[3]! },
   relatedNote: SECRETS[4]!,
   prerequisites: [base.id],
@@ -95,9 +99,18 @@ describe('詳細シート', () => {
   it('視聴済みか、ネタバレ設定を切ると開いて出す', () => {
     for (const row of [context({ watched }), context({ hideSpoilers: false })]) {
       const html = sheet(row);
-      for (const text of SECRETS) expect(html).toContain(text);
+      for (const text of [...SECRETS, SURPRISE]) expect(html).toContain(text);
       expect(html).not.toContain('位置付けなどを開く');
     }
+  });
+
+  it('未視聴のまま畳みを開いても、予告編でわからない出演は出さない', () => {
+    const opened = (row: RowContext) =>
+      renderToStaticMarkup(createElement(SpoilerFields, { series, work: secret, row }));
+    expect(sheet(context())).not.toContain(SURPRISE);
+    expect(opened(context())).toContain('秘密の人物');
+    expect(opened(context())).not.toContain(SURPRISE);
+    expect(opened(context({ watched }))).toContain(SURPRISE);
   });
 });
 
@@ -203,7 +216,7 @@ describe('人物の一覧', () => {
 
   it('未視聴の作品だけの人物と、つながりは出さない', () => {
     const html = view(context({ watched: { [base.id]: { at: null } } }));
-    expect(html).toContain('主要キャラクターとして載っている作品');
+    expect(html).toContain('その作品を観てから数えます');
     expect(html).toContain('出演作が1本の人物（1人）');
     expect(html).not.toContain('架空の乙');
     expect(html).not.toContain('架空の丙');

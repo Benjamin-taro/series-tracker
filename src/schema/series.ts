@@ -50,6 +50,8 @@ export const workSchema = z.strictObject({
   group: idSchema.nullable(),
   timeline: timelineSchema.nullable(),
   characters: z.array(z.string().min(1)),
+  /** 予告編ではわからない出演。この作品を観るまで、本数にも一覧にも出さない (D-024) */
+  surpriseCharacters: z.array(z.string().min(1)).default([]),
   positioning: z.string(),
   prerequisites: z.array(idSchema),
   canon: canonSchema,

@@ -7,6 +7,7 @@ import {
   followCharacter,
   listCharacters,
   openCharacter,
+  visibleCast,
   type CharacterPage,
 } from './characters';
 
@@ -91,6 +92,45 @@ describe('listCharacters', () => {
   });
 });
 
+describe('伏せる出演 (D-024)', () => {
+  const surprised = works.map((w) => (w.id === 'w4' ? { ...w, surpriseCharacters: ['丙'] } : w));
+  const listed = (watched: WatchedMap, hideSpoilers = true) =>
+    listCharacters({ works: surprised, aliases: [], watched, hideSpoilers });
+  const find = (people: ReturnType<typeof listed>, name: string) =>
+    people.find((p) => p.name === name)?.works.map((w) => w.id);
+
+  it('その作品を観るまで本数に入れず、観たら加える', () => {
+    expect(find(listed(seen('w1')), '丙')).toEqual(['w1']);
+    expect(find(listed(seen('w1', 'w4')), '丙')).toEqual(['w1', 'w4']);
+  });
+
+  it('伏せた出演の作品だけを観ても、その人物が並ぶ', () => {
+    expect(find(listed(seen('w4')), '丙')).toEqual(['w1', 'w4']);
+    expect(find(listed(seen('w2')), '丙')).toBeUndefined();
+  });
+
+  it('設定を切ると最初から数える', () => {
+    expect(find(listed({}, false), '丙')).toEqual(['w1', 'w4']);
+  });
+
+  it('未視聴の出演作を開いた画面にも出さず、観たら行を足す', () => {
+    const view = (watched: WatchedMap) => ({ watched, hideSpoilers: true });
+    const before = seen('w1');
+    const person = listed(before).find((p) => p.name === '丙')!;
+    const page = expandCharacter(openCharacter(person, view(before)), view(before));
+    expect(page.shownIds).toEqual(['w1']);
+    const after = seen('w1', 'w4');
+    expect(followCharacter(page, listed(after), surprised, view(after)).shownIds).toEqual(['w1', 'w4']);
+  });
+
+  it('詳細に出す名前も、観るまでは伏せる', () => {
+    const w4 = surprised[3]!;
+    expect(visibleCast(w4, { watched: {}, hideSpoilers: true })).toEqual(['甲', '戊']);
+    expect(visibleCast(w4, { watched: seen('w4'), hideSpoilers: true })).toEqual(['甲', '戊', '丙']);
+    expect(visibleCast(w4, { watched: {}, hideSpoilers: false })).toEqual(['甲', '戊', '丙']);
+  });
+});
+
 describe('人物の画面', () => {
   const view = (watched: WatchedMap) => ({ watched, hideSpoilers: true });
   const open = (name: string, watched: WatchedMap) =>
@@ -148,12 +188,14 @@ describe('src/data の aliases', () => {
     import.meta.glob('../data/*.json', { eager: true, import: 'default' }),
   ).map((raw) => seriesSchema.parse(raw));
 
+  const castOf = (w: Work) => [...w.characters, ...w.surpriseCharacters];
+
   it('after を観るまでは分かれたままで、観ると先頭の名前にまとまる', () => {
     for (const series of data) {
       for (const [index, { names, after }] of series.aliases.entries()) {
         if (after === null) continue;
         const others = series.works
-          .filter((w) => w.id !== after && w.characters.some((c) => names.includes(c)))
+          .filter((w) => w.id !== after && castOf(w).some((c) => names.includes(c)))
           .map((w) => w.id);
         const listed = (watchedIds: string[]) =>
           listCharacters({
@@ -181,8 +223,28 @@ describe('src/data の aliases', () => {
           watched: seen(work.id),
           hideSpoilers: true,
         });
-        const allSeen = people.every((p) => p.names.some((n) => work.characters.includes(n)));
+        const allSeen = people.every((p) => p.names.some((n) => castOf(work).includes(n)));
         expect(allSeen, work.id).toBe(true);
+      }
+    }
+  });
+
+  it('未視聴の作品に伏せた出演があっても、人物の出演作に入れない', () => {
+    for (const series of data) {
+      for (const hidden of series.works.filter((w) => w.surpriseCharacters.length > 0)) {
+        const people = listCharacters({
+          works: series.works,
+          aliases: series.aliases,
+          watched: seen(...series.works.filter((w) => w.id !== hidden.id).map((w) => w.id)),
+          hideSpoilers: true,
+        });
+        const leaked = people.filter(
+          (p) =>
+            p.names.some((n) => hidden.surpriseCharacters.includes(n)) &&
+            !p.names.some((n) => hidden.characters.includes(n)) &&
+            p.works.some((w) => w.id === hidden.id),
+        );
+        expect(leaked.length, hidden.id).toBe(0);
       }
     }
   });

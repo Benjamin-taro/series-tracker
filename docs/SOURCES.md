@@ -285,3 +285,206 @@ D-023 で足した、ほかの会社が作った映画37本にも付けた。根
 
 - MCU（データの順）: [1](https://en.wikipedia.org/wiki/Steve_Rogers_(Marvel_Cinematic_Universe))、[2](https://en.wikipedia.org/wiki/T%27Challa_(Marvel_Cinematic_Universe))、[3](https://en.wikipedia.org/wiki/Bucky_Barnes_(Marvel_Cinematic_Universe))、[4](https://en.wikipedia.org/wiki/Agatha_Harkness_(Marvel_Cinematic_Universe))、[5](https://en.wikipedia.org/wiki/Trevor_Slattery)、[6](https://en.wikipedia.org/wiki/Moon_Knight_(Marvel_Cinematic_Universe))、[7](https://en.wikipedia.org/wiki/Hope_van_Dyne_(Marvel_Cinematic_Universe))、[8](https://en.wikipedia.org/wiki/Peggy_Carter_(Marvel_Cinematic_Universe))、[9](https://en.wikipedia.org/wiki/Daisy_Johnson_(Marvel_Cinematic_Universe))、[10](https://en.wikipedia.org/wiki/Doctor_Octopus)
 - スター・ウォーズ（データの順）: [1](https://en.wikipedia.org/wiki/Darth_Vader)、[2](https://en.wikipedia.org/wiki/Darth_Maul)、[3](https://en.wikipedia.org/wiki/Grogu)
+
+
+## 出演者の出典（D-024）
+2026-12-28 に、186作品の出演者を調べて足した。スター・ウォーズは、映画と全話の登場人物欄（Wookieepedia）を集計し、2作品以上に出る人物から選んだ。MCU は、MCU Fandom の人物ごとの出演作の欄でも照合した。「作品ごとの出典」に加えて使ったページを、作品ごとに並べる。誰を足したかは先の展開にかかわるので、データだけに書く。
+
+確認が弱い点:
+- 予告編そのものは観ていない。ふつうの出演と伏せる出演の振り分けは、ポスターや出演者の発表、記事をもとにした判断で、迷ったものは伏せる側に入れた
+- 出演の有無は、おもに英語版 Wikipedia と、ファンが編集する Fandom（MCU、スター・ウォーズ）による。台詞のない短い出演や脇役には、漏れや間違いが残っている可能性がある。Netflix のドラマの脇役の一部は、人物のページに付いた話数の注記から出演シーズンを判断した
+- 人名の日本語表記は、公式で確かめていないものがある。スター・ウォーズの『キャシアン・アンドー』『バッド・バッチ』『レジスタンス』の脇役に多い
+
+### MCU
+| id | 出典 |
+|---|---|
+| iron-man | [1](https://en.wikipedia.org/wiki/Iron_Man_%282008_film%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Iron_Man_%28film%29) |
+| incredible-hulk | [1](https://en.wikipedia.org/wiki/The_Incredible_Hulk_%28film%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/The_Incredible_Hulk) |
+| iron-man-2 | [1](https://en.wikipedia.org/wiki/Iron_Man_2) [2](https://marvelcinematicuniverse.fandom.com/wiki/Iron_Man_2) |
+| thor | [1](https://en.wikipedia.org/wiki/Thor_%28film%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Thor_%28film%29) |
+| captain-america-the-first-avenger | [1](https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger) [2](https://marvelcinematicuniverse.fandom.com/wiki/Captain_America:_The_First_Avenger) |
+| avengers | [1](https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/The_Avengers) |
+| iron-man-3 | [1](https://en.wikipedia.org/wiki/Iron_Man_3) [2](https://marvelcinematicuniverse.fandom.com/wiki/Iron_Man_3) |
+| thor-the-dark-world | [1](https://en.wikipedia.org/wiki/Thor:_The_Dark_World) [2](https://marvelcinematicuniverse.fandom.com/wiki/Thor:_The_Dark_World) |
+| captain-america-the-winter-soldier | [1](https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier) [2](https://marvelcinematicuniverse.fandom.com/wiki/Captain_America:_The_Winter_Soldier) |
+| guardians-of-the-galaxy | [1](https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_%28film%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Guardians_of_the_Galaxy_%28film%29) |
+| avengers-age-of-ultron | [1](https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron) [2](https://marvelcinematicuniverse.fandom.com/wiki/Avengers:_Age_of_Ultron) |
+| ant-man | [1](https://en.wikipedia.org/wiki/Ant-Man_%28film%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Ant-Man_%28film%29) |
+| captain-america-civil-war | [1](https://en.wikipedia.org/wiki/Captain_America:_Civil_War) [2](https://marvelcinematicuniverse.fandom.com/wiki/Captain_America:_Civil_War) |
+| doctor-strange | [1](https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Doctor_Strange_%28film%29) |
+| guardians-of-the-galaxy-vol-2 | [1](https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2) [2](https://marvelcinematicuniverse.fandom.com/wiki/Guardians_of_the_Galaxy_Vol._2) |
+| spider-man-homecoming | [1](https://en.wikipedia.org/wiki/Spider-Man:_Homecoming) [2](https://marvelcinematicuniverse.fandom.com/wiki/Spider-Man:_Homecoming) |
+| thor-ragnarok | [1](https://en.wikipedia.org/wiki/Thor:_Ragnarok) [2](https://marvelcinematicuniverse.fandom.com/wiki/Thor:_Ragnarok) |
+| black-panther | [1](https://en.wikipedia.org/wiki/Black_Panther_%28film%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Black_Panther_%28film%29) |
+| avengers-infinity-war | [1](https://en.wikipedia.org/wiki/Avengers:_Infinity_War) [2](https://marvelcinematicuniverse.fandom.com/wiki/Avengers:_Infinity_War) |
+| ant-man-and-the-wasp | [1](https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp) [2](https://marvelcinematicuniverse.fandom.com/wiki/Ant-Man_and_the_Wasp) |
+| captain-marvel | [1](https://en.wikipedia.org/wiki/Captain_Marvel_%28film%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Captain_Marvel_%28film%29) |
+| avengers-endgame | [1](https://en.wikipedia.org/wiki/Avengers:_Endgame) [2](https://marvelcinematicuniverse.fandom.com/wiki/Avengers:_Endgame) |
+| spider-man-far-from-home | [1](https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home) [2](https://marvelcinematicuniverse.fandom.com/wiki/Spider-Man:_Far_From_Home) |
+| wandavision-s1 | [1](https://en.wikipedia.org/wiki/WandaVision) [2](https://marvelcinematicuniverse.fandom.com/wiki/WandaVision) |
+| falcon-and-the-winter-soldier-s1 | [1](https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier) [2](https://marvelcinematicuniverse.fandom.com/wiki/The_Falcon_and_the_Winter_Soldier) |
+| loki-s1 | [1](https://en.wikipedia.org/wiki/Loki_season_1) [2](https://marvelcinematicuniverse.fandom.com/wiki/Loki/Season_One) |
+| black-widow | [1](https://en.wikipedia.org/wiki/Black_Widow_%282021_film%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Black_Widow_%28film%29) [3](https://www.marvel.com/articles/movies/black-widow-trailer-reveals-taskmaster-red-room-more) |
+| what-if-s1 | [1](https://en.wikipedia.org/wiki/What_If...%3F_season_1) [2](https://marvelcinematicuniverse.fandom.com/wiki/What_If...%3F/Season_One) [3](https://comicbook.com/marvel/news/marvels-what-if-benedict-cumberbatch-and-don-cheadle-among-full-voice-cast/) |
+| shang-chi-and-the-legend-of-the-ten-rings | [1](https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings) [2](https://marvelcinematicuniverse.fandom.com/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings) [3](https://www.gamesradar.com/uk/kevin-feige-confirms-abomination-and-wong-in-the-shang-chi-trailer) |
+| eternals | [1](https://en.wikipedia.org/wiki/Eternals_%28film%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Eternals_%28film%29) |
+| hawkeye-s1 | [1](https://en.wikipedia.org/wiki/Hawkeye_%28miniseries%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Hawkeye_%28series%29) |
+| spider-man-no-way-home | [1](https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home) [2](https://marvelcinematicuniverse.fandom.com/wiki/Spider-Man:_No_Way_Home) |
+| moon-knight-s1 | [1](https://en.wikipedia.org/wiki/Moon_Knight_%28miniseries%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Moon_Knight) |
+| doctor-strange-in-the-multiverse-of-madness | [1](https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness) [2](https://marvelcinematicuniverse.fandom.com/wiki/Doctor_Strange_in_the_Multiverse_of_Madness) |
+| ms-marvel-s1 | [1](https://en.wikipedia.org/wiki/Ms._Marvel_%28miniseries%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Ms._Marvel) |
+| thor-love-and-thunder | [1](https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder) [2](https://marvelcinematicuniverse.fandom.com/wiki/Thor:_Love_and_Thunder) |
+| i-am-groot-s1 | [1](https://en.wikipedia.org/wiki/I_Am_Groot) [2](https://marvelcinematicuniverse.fandom.com/wiki/I_Am_Groot) |
+| she-hulk-attorney-at-law-s1 | [1](https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law) [2](https://marvelcinematicuniverse.fandom.com/wiki/She-Hulk:_Attorney_at_Law) [3](https://www.empireonline.com/tv/news/sdcc-2022-new-she-hulk-trailer-promises-jokes-and-daredevil/) |
+| werewolf-by-night | [1](https://en.wikipedia.org/wiki/Werewolf_by_Night_%28TV_special%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Werewolf_by_Night_%28TV_special%29) |
+| black-panther-wakanda-forever | [1](https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever) [2](https://marvelcinematicuniverse.fandom.com/wiki/Black_Panther:_Wakanda_Forever) |
+| guardians-of-the-galaxy-holiday-special | [1](https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special) [2](https://marvelcinematicuniverse.fandom.com/wiki/The_Guardians_of_the_Galaxy_Holiday_Special) |
+| ant-man-and-the-wasp-quantumania | [1](https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania) [2](https://marvelcinematicuniverse.fandom.com/wiki/Ant-Man_and_the_Wasp:_Quantumania) [3](https://marvel.disney.co.jp/movie/antman-wasp-qm) |
+| guardians-of-the-galaxy-vol-3 | [1](https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3) [2](https://marvelcinematicuniverse.fandom.com/wiki/Guardians_of_the_Galaxy_Vol._3) [3](https://marvel.disney.co.jp/movie/gog-vol3) |
+| secret-invasion-s1 | [1](https://en.wikipedia.org/wiki/Secret_Invasion_%28miniseries%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Secret_Invasion) |
+| i-am-groot-s2 | [1](https://en.wikipedia.org/wiki/I_Am_Groot) [2](https://marvelcinematicuniverse.fandom.com/wiki/I_Am_Groot/Season_Two) |
+| loki-s2 | [1](https://en.wikipedia.org/wiki/Loki_season_2) [2](https://marvelcinematicuniverse.fandom.com/wiki/Loki_%28TV_series%29/Season_Two) [3](https://marvel.disney.co.jp/drama/loki2) |
+| the-marvels | [1](https://en.wikipedia.org/wiki/The_Marvels) [2](https://marvelcinematicuniverse.fandom.com/wiki/The_Marvels) [3](https://marvel.disney.co.jp/movie/marvels) |
+| what-if-s2 | [1](https://en.wikipedia.org/wiki/What_If...%3F_season_2) [2](https://marvelcinematicuniverse.fandom.com/wiki/What_If...%3F/Season_Two) |
+| echo-s1 | [1](https://en.wikipedia.org/wiki/Echo_%28miniseries%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Echo) |
+| deadpool-and-wolverine | [1](https://en.wikipedia.org/wiki/Deadpool_&_Wolverine) [2](https://marvelcinematicuniverse.fandom.com/wiki/Deadpool_&_Wolverine) [3](https://marvel.disney.co.jp/movie/deadpool-and-wolverine) |
+| agatha-all-along-s1 | [1](https://en.wikipedia.org/wiki/Agatha_All_Along) [2](https://marvelcinematicuniverse.fandom.com/wiki/Agatha_All_Along) |
+| what-if-s3 | [1](https://en.wikipedia.org/wiki/What_If...%3F_season_3) [2](https://marvelcinematicuniverse.fandom.com/wiki/What_If...%3F/Season_Three) |
+| captain-america-brave-new-world | [1](https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World) [2](https://marvelcinematicuniverse.fandom.com/wiki/Captain_America:_Brave_New_World) [3](https://marvel.disney.co.jp/movie/captain-america-bnw) |
+| daredevil-born-again-s1 | [1](https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1) [2](https://marvelcinematicuniverse.fandom.com/wiki/Daredevil:_Born_Again/Season_One) |
+| thunderbolts | [1](https://en.wikipedia.org/wiki/Thunderbolts%2A) [2](https://marvelcinematicuniverse.fandom.com/wiki/Thunderbolts%2A) [3](https://marvel.disney.co.jp/movie/thunderbolts) |
+| ironheart-s1 | [1](https://en.wikipedia.org/wiki/Ironheart_%28miniseries%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Ironheart) |
+| fantastic-four-first-steps | [1](https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps) [2](https://marvelcinematicuniverse.fandom.com/wiki/The_Fantastic_Four:_First_Steps) [3](https://marvel.disney.co.jp/movie/fantastic4) |
+| eyes-of-wakanda-s1 | [1](https://en.wikipedia.org/wiki/Eyes_of_Wakanda) [2](https://marvelcinematicuniverse.fandom.com/wiki/Eyes_of_Wakanda) |
+| marvel-zombies-s1 | [1](https://en.wikipedia.org/wiki/Marvel_Zombies_%28TV_series%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Season_One) |
+| wonder-man-s1 | [1](https://en.wikipedia.org/wiki/Wonder_Man_%28TV_series%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Wonder_Man_%28TV_series%29) |
+| daredevil-born-again-s2 | [1](https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2) [2](https://marvelcinematicuniverse.fandom.com/wiki/Daredevil:_Born_Again/Season_Two) |
+| punisher-one-last-kill | [1](https://en.wikipedia.org/wiki/The_Punisher:_One_Last_Kill) [2](https://marvelcinematicuniverse.fandom.com/wiki/The_Punisher:_One_Last_Kill) |
+| spider-man-brand-new-day | [1](https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day) [2](https://marvelcinematicuniverse.fandom.com/wiki/Spider-Man:_Brand_New_Day) |
+| visionquest-s1 | [1](https://en.wikipedia.org/wiki/VisionQuest) [2](https://marvelcinematicuniverse.fandom.com/wiki/VisionQuest) |
+| avengers-doomsday | [1](https://en.wikipedia.org/wiki/Avengers:_Doomsday) [2](https://marvelcinematicuniverse.fandom.com/wiki/Avengers:_Doomsday) [3](https://marvel.disney.co.jp/movie/avengers-doomsday) [4](https://en.wikipedia.org/wiki/Marketing_of_Avengers:_Doomsday) |
+| blade | [1](https://en.wikipedia.org/wiki/Blade_%281998_film%29) |
+| x-men | [1](https://en.wikipedia.org/wiki/X-Men_%28film%29) [2](https://en.wikipedia.org/wiki/List_of_X-Men_film_series_cast_members) |
+| blade-2 | [1](https://en.wikipedia.org/wiki/Blade_II) |
+| spider-man | [1](https://en.wikipedia.org/wiki/Spider-Man_%282002_film%29) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| daredevil-2003 | [1](https://en.wikipedia.org/wiki/Daredevil_%28film%29) |
+| x2 | [1](https://en.wikipedia.org/wiki/X2_%28film%29) [2](https://en.wikipedia.org/wiki/List_of_X-Men_film_series_cast_members) |
+| hulk | [1](https://en.wikipedia.org/wiki/Hulk_%28film%29) |
+| punisher-2004 | [1](https://en.wikipedia.org/wiki/The_Punisher_%282004_film%29) |
+| spider-man-2 | [1](https://en.wikipedia.org/wiki/Spider-Man_2) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| blade-trinity | [1](https://en.wikipedia.org/wiki/Blade%3A_Trinity) |
+| elektra | [1](https://en.wikipedia.org/wiki/Elektra_%282005_film%29) |
+| fantastic-four-2005 | [1](https://en.wikipedia.org/wiki/Fantastic_Four_%282005_film%29) |
+| x-men-the-last-stand | [1](https://en.wikipedia.org/wiki/X-Men%3A_The_Last_Stand) [2](https://en.wikipedia.org/wiki/List_of_X-Men_film_series_cast_members) |
+| ghost-rider | [1](https://en.wikipedia.org/wiki/Ghost_Rider_%282007_film%29) |
+| spider-man-3 | [1](https://en.wikipedia.org/wiki/Spider-Man_3) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| fantastic-four-rise-of-the-silver-surfer | [1](https://en.wikipedia.org/wiki/Fantastic_Four%3A_Rise_of_the_Silver_Surfer) |
+| punisher-war-zone | [1](https://en.wikipedia.org/wiki/Punisher%3A_War_Zone) |
+| x-men-origins-wolverine | [1](https://en.wikipedia.org/wiki/X-Men_Origins%3A_Wolverine) [2](https://en.wikipedia.org/wiki/List_of_X-Men_film_series_cast_members) |
+| x-men-first-class | [1](https://en.wikipedia.org/wiki/X-Men%3A_First_Class) [2](https://en.wikipedia.org/wiki/List_of_X-Men_film_series_cast_members) |
+| ghost-rider-spirit-of-vengeance | [1](https://en.wikipedia.org/wiki/Ghost_Rider%3A_Spirit_of_Vengeance) |
+| amazing-spider-man | [1](https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_%28film%29) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| wolverine | [1](https://en.wikipedia.org/wiki/The_Wolverine_%28film%29) [2](https://en.wikipedia.org/wiki/List_of_X-Men_film_series_cast_members) |
+| agents-of-shield-s1 | [1](https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D._season_1) [2](https://marvelcinematicuniverse.fandom.com/wiki/Agents_of_S.H.I.E.L.D./Credits) [3](https://en.wikipedia.org/wiki/List_of_Agents_of_S.H.I.E.L.D._characters) |
+| amazing-spider-man-2 | [1](https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| x-men-days-of-future-past | [1](https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past) [2](https://en.wikipedia.org/wiki/List_of_X-Men_film_series_cast_members) |
+| agents-of-shield-s2 | [1](https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D._season_2) [2](https://marvelcinematicuniverse.fandom.com/wiki/Agents_of_S.H.I.E.L.D./Credits) [3](https://en.wikipedia.org/wiki/List_of_Agents_of_S.H.I.E.L.D._characters) |
+| agent-carter-s1 | [1](https://en.wikipedia.org/wiki/Agent_Carter_season_1) [2](https://marvelcinematicuniverse.fandom.com/wiki/Agent_Carter_%28TV_series%29/Credits) |
+| daredevil-s1 | [1](https://en.wikipedia.org/wiki/Daredevil_season_1) [2](https://marvelcinematicuniverse.fandom.com/wiki/Daredevil_%28TV_series%29/Credits) |
+| fantastic-four-2015 | [1](https://en.wikipedia.org/wiki/Fantastic_Four_%282015_film%29) |
+| agents-of-shield-s3 | [1](https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D._season_3) [2](https://marvelcinematicuniverse.fandom.com/wiki/Agents_of_S.H.I.E.L.D./Credits) [3](https://en.wikipedia.org/wiki/List_of_Agents_of_S.H.I.E.L.D._characters) |
+| jessica-jones-s1 | [1](https://en.wikipedia.org/wiki/Jessica_Jones_season_1) [2](https://marvelcinematicuniverse.fandom.com/wiki/Jessica_Jones_%28TV_series%29/Credits) |
+| agent-carter-s2 | [1](https://en.wikipedia.org/wiki/Agent_Carter_season_2) [2](https://marvelcinematicuniverse.fandom.com/wiki/Agent_Carter_%28TV_series%29/Credits) |
+| deadpool | [1](https://en.wikipedia.org/wiki/Deadpool_%28film%29) [2](https://en.wikipedia.org/wiki/List_of_X-Men_film_series_cast_members) |
+| daredevil-s2 | [1](https://en.wikipedia.org/wiki/Daredevil_season_2) [2](https://marvelcinematicuniverse.fandom.com/wiki/Daredevil_%28TV_series%29/Credits) |
+| x-men-apocalypse | [1](https://en.wikipedia.org/wiki/X-Men%3A_Apocalypse) [2](https://en.wikipedia.org/wiki/List_of_X-Men_film_series_cast_members) |
+| agents-of-shield-s4 | [1](https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D._season_4) [2](https://marvelcinematicuniverse.fandom.com/wiki/Agents_of_S.H.I.E.L.D./Credits) [3](https://en.wikipedia.org/wiki/List_of_Agents_of_S.H.I.E.L.D._characters) |
+| luke-cage-s1 | [1](https://en.wikipedia.org/wiki/Luke_Cage_season_1) [2](https://marvelcinematicuniverse.fandom.com/wiki/Luke_Cage_%28TV_series%29/Credits) |
+| logan | [1](https://en.wikipedia.org/wiki/Logan_%28film%29) [2](https://en.wikipedia.org/wiki/List_of_X-Men_film_series_cast_members) |
+| iron-fist-s1 | [1](https://en.wikipedia.org/wiki/Iron_Fist_season_1) [2](https://marvelcinematicuniverse.fandom.com/wiki/Iron_Fist_%28TV_series%29/Credits) |
+| defenders-s1 | [1](https://en.wikipedia.org/wiki/The_Defenders_%28miniseries%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/The_Defenders/Credits) |
+| inhumans-s1 | [1](https://en.wikipedia.org/wiki/Inhumans_%28TV_series%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Inhumans_%28TV_series%29/Credits) |
+| punisher-s1 | [1](https://en.wikipedia.org/wiki/The_Punisher_season_1) [2](https://marvelcinematicuniverse.fandom.com/wiki/The_Punisher/Credits) |
+| runaways-s1 | [1](https://en.wikipedia.org/wiki/Runaways_%28TV_series%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Runaways_%28TV_series%29/Credits) |
+| agents-of-shield-s5 | [1](https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D._season_5) [2](https://marvelcinematicuniverse.fandom.com/wiki/Agents_of_S.H.I.E.L.D./Credits) [3](https://en.wikipedia.org/wiki/List_of_Agents_of_S.H.I.E.L.D._characters) |
+| jessica-jones-s2 | [1](https://en.wikipedia.org/wiki/Jessica_Jones_season_2) [2](https://marvelcinematicuniverse.fandom.com/wiki/Jessica_Jones_%28TV_series%29/Credits) |
+| deadpool-2 | [1](https://en.wikipedia.org/wiki/Deadpool_2) [2](https://en.wikipedia.org/wiki/List_of_X-Men_film_series_cast_members) |
+| cloak-and-dagger-s1 | [1](https://en.wikipedia.org/wiki/Cloak_%26_Dagger_%28TV_series%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Cloak_%26_Dagger/Credits) |
+| luke-cage-s2 | [1](https://en.wikipedia.org/wiki/Luke_Cage_season_2) [2](https://marvelcinematicuniverse.fandom.com/wiki/Luke_Cage_%28TV_series%29/Credits) |
+| iron-fist-s2 | [1](https://en.wikipedia.org/wiki/Iron_Fist_season_2) [2](https://marvelcinematicuniverse.fandom.com/wiki/Iron_Fist_%28TV_series%29/Credits) |
+| venom | [1](https://en.wikipedia.org/wiki/Venom_%282018_film%29) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| daredevil-s3 | [1](https://en.wikipedia.org/wiki/Daredevil_season_3) [2](https://marvelcinematicuniverse.fandom.com/wiki/Daredevil_%28TV_series%29/Credits) |
+| spider-man-into-the-spider-verse | [1](https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| runaways-s2 | [1](https://en.wikipedia.org/wiki/Runaways_%28TV_series%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Runaways_%28TV_series%29/Credits) |
+| punisher-s2 | [1](https://en.wikipedia.org/wiki/The_Punisher_season_2) [2](https://marvelcinematicuniverse.fandom.com/wiki/The_Punisher/Credits) |
+| cloak-and-dagger-s2 | [1](https://en.wikipedia.org/wiki/Cloak_%26_Dagger_%28TV_series%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Cloak_%26_Dagger/Credits) |
+| agents-of-shield-s6 | [1](https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D._season_6) [2](https://marvelcinematicuniverse.fandom.com/wiki/Agents_of_S.H.I.E.L.D./Credits) [3](https://en.wikipedia.org/wiki/List_of_Agents_of_S.H.I.E.L.D._characters) |
+| dark-phoenix | [1](https://en.wikipedia.org/wiki/Dark_Phoenix_%28film%29) [2](https://en.wikipedia.org/wiki/List_of_X-Men_film_series_cast_members) |
+| jessica-jones-s3 | [1](https://en.wikipedia.org/wiki/Jessica_Jones_season_3) [2](https://marvelcinematicuniverse.fandom.com/wiki/Jessica_Jones_%28TV_series%29/Credits) |
+| runaways-s3 | [1](https://en.wikipedia.org/wiki/Runaways_%28TV_series%29) [2](https://marvelcinematicuniverse.fandom.com/wiki/Runaways_%28TV_series%29/Credits) |
+| agents-of-shield-s7 | [1](https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D._season_7) [2](https://marvelcinematicuniverse.fandom.com/wiki/Agents_of_S.H.I.E.L.D./Credits) [3](https://en.wikipedia.org/wiki/List_of_Agents_of_S.H.I.E.L.D._characters) |
+| new-mutants | [1](https://en.wikipedia.org/wiki/The_New_Mutants_%28film%29) |
+| helstrom-s1 | [1](https://en.wikipedia.org/wiki/Helstrom_%28TV_series%29) |
+| venom-let-there-be-carnage | [1](https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| morbius | [1](https://en.wikipedia.org/wiki/Morbius_%28film%29) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| spider-man-across-the-spider-verse | [1](https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| madame-web | [1](https://en.wikipedia.org/wiki/Madame_Web_%28film%29) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| x-men-97-s1 | [1](https://en.wikipedia.org/wiki/X-Men_%2797_season_1) [2](https://en.wikipedia.org/wiki/List_of_X-Men:_The_Animated_Series_and_X-Men_%2797_characters) [3](https://gizmodo.com/x-men-97-finale-spider-man-mary-jane-cameo-explained-1851484759) |
+| venom-the-last-dance | [1](https://en.wikipedia.org/wiki/Venom:_The_Last_Dance) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| kraven-the-hunter | [1](https://en.wikipedia.org/wiki/Kraven_the_Hunter_%28film%29) [2](https://en.wikipedia.org/wiki/List_of_Spider-Man_film_cast_members) |
+| your-friendly-neighborhood-spider-man-s1 | [1](https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_1) |
+| x-men-97-s2 | [1](https://en.wikipedia.org/wiki/X-Men_%2797_season_2) [2](https://en.wikipedia.org/wiki/List_of_X-Men:_The_Animated_Series_and_X-Men_%2797_characters) |
+
+### スター・ウォーズ
+| id | 出典 |
+|---|---|
+| a-new-hope | [1](https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope) |
+| empire-strikes-back | [1](https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back) |
+| return-of-the-jedi | [1](https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi) |
+| phantom-menace | [1](https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace) |
+| attack-of-the-clones | [1](https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones) |
+| revenge-of-the-sith | [1](https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith) |
+| clone-wars-movie | [1](https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_%28film%29) |
+| clone-wars-s1 | [1](https://starwars.fandom.com/wiki/Ambush) [2](https://starwars.fandom.com/wiki/Rising_Malevolence) [3](https://starwars.fandom.com/wiki/Destroy_Malevolence) [4](https://starwars.fandom.com/wiki/Rookies_%28episode%29) [5](https://starwars.fandom.com/wiki/Bombad_Jedi) [6](https://starwars.fandom.com/wiki/Jedi_Crash) [7](https://starwars.fandom.com/wiki/Hostage_Crisis) |
+| clone-wars-s2 | [1](https://starwars.fandom.com/wiki/Holocron_Heist) [2](https://starwars.fandom.com/wiki/Cargo_of_Doom) [3](https://starwars.fandom.com/wiki/Senate_Spy) [4](https://starwars.fandom.com/wiki/Landing_at_Point_Rain) [5](https://starwars.fandom.com/wiki/Weapons_Factory) [6](https://starwars.fandom.com/wiki/Lightsaber_Lost) [7](https://starwars.fandom.com/wiki/The_Mandalore_Plot) [8](https://starwars.fandom.com/wiki/Duchess_of_Mandalore) [9](https://starwars.fandom.com/wiki/Death_Trap) |
+| clone-wars-s3 | [1](https://starwars.fandom.com/wiki/Clone_Cadets) [2](https://starwars.fandom.com/wiki/ARC_Troopers_%28episode%29) [3](https://starwars.fandom.com/wiki/Supply_Lines) [4](https://starwars.fandom.com/wiki/Sphere_of_Influence) [5](https://starwars.fandom.com/wiki/Corruption_%28episode%29) [6](https://starwars.fandom.com/wiki/Assassin_%28episode%29) [7](https://starwars.fandom.com/wiki/Evil_Plans) [8](https://starwars.fandom.com/wiki/Heroes_on_Both_Sides) [9](https://starwars.fandom.com/wiki/Monster) [10](https://starwars.fandom.com/wiki/Overlords) [11](https://starwars.fandom.com/wiki/The_Citadel_%28episode%29) [12](https://starwars.fandom.com/wiki/Wookiee_Hunt) |
+| clone-wars-s4 | [1](https://starwars.fandom.com/wiki/Water_War) [2](https://starwars.fandom.com/wiki/Gungan_Attack) [3](https://starwars.fandom.com/wiki/Shadow_Warrior) [4](https://starwars.fandom.com/wiki/Mercy_Mission_%28episode%29) [5](https://starwars.fandom.com/wiki/Darkness_on_Umbara) [6](https://starwars.fandom.com/wiki/Kidnapped) [7](https://starwars.fandom.com/wiki/A_Friend_in_Need) [8](https://starwars.fandom.com/wiki/Deception) [9](https://starwars.fandom.com/wiki/Massacre) |
+| clone-wars-s5 | [1](https://starwars.fandom.com/wiki/Revival_%28episode%29) [2](https://starwars.fandom.com/wiki/A_War_on_Two_Fronts) [3](https://starwars.fandom.com/wiki/Front_Runners) [4](https://starwars.fandom.com/wiki/Tipping_Points) [5](https://starwars.fandom.com/wiki/A_Test_of_Strength) [6](https://starwars.fandom.com/wiki/Bound_for_Rescue) [7](https://starwars.fandom.com/wiki/Secret_Weapons) [8](https://starwars.fandom.com/wiki/Point_of_No_Return_%28The_Clone_Wars%29) [9](https://starwars.fandom.com/wiki/Eminence_%28episode%29) [10](https://starwars.fandom.com/wiki/Shades_of_Reason) [11](https://starwars.fandom.com/wiki/Sabotage_%28episode%29) [12](https://starwars.fandom.com/wiki/The_Jedi_Who_Knew_Too_Much) [13](https://starwars.fandom.com/wiki/To_Catch_a_Jedi) [14](https://starwars.fandom.com/wiki/The_Wrong_Jedi) |
+| clone-wars-s6 | [1](https://starwars.fandom.com/wiki/The_Unknown) [2](https://starwars.fandom.com/wiki/Conspiracy) [3](https://starwars.fandom.com/wiki/Fugitive) [4](https://starwars.fandom.com/wiki/The_Rise_of_Clovis) [5](https://starwars.fandom.com/wiki/Crisis_at_the_Heart) [6](https://starwars.fandom.com/wiki/The_Disappeared%2C_Part_I) [7](https://starwars.fandom.com/wiki/Voices) [8](https://starwars.fandom.com/wiki/Destiny_%28The_Clone_Wars%29) |
+| rebels-s1 | [1](https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Spark_of_Rebellion) [2](https://starwars.fandom.com/wiki/Droids_in_Distress) [3](https://starwars.fandom.com/wiki/Rise_of_the_Old_Masters) [4](https://starwars.fandom.com/wiki/Out_of_Darkness) [5](https://starwars.fandom.com/wiki/Empire_Day_%28episode%29) [6](https://starwars.fandom.com/wiki/Path_of_the_Jedi) [7](https://starwars.fandom.com/wiki/Idiot%27s_Array_%28episode%29) [8](https://starwars.fandom.com/wiki/Call_to_Action) |
+| rebels-s2 | [1](https://starwars.fandom.com/wiki/The_Siege_of_Lothal) [2](https://starwars.fandom.com/wiki/The_Lost_Commanders) [3](https://starwars.fandom.com/wiki/Relics_of_the_Old_Republic) [4](https://starwars.fandom.com/wiki/Blood_Sisters) [5](https://starwars.fandom.com/wiki/Legacy_%28episode%29) [6](https://starwars.fandom.com/wiki/A_Princess_on_Lothal) [7](https://starwars.fandom.com/wiki/Shroud_of_Darkness) [8](https://starwars.fandom.com/wiki/Twilight_of_the_Apprentice) |
+| force-awakens | [1](https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens) |
+| rebels-s3 | [1](https://starwars.fandom.com/wiki/Steps_Into_Shadow) [2](https://starwars.fandom.com/wiki/The_Holocrons_of_Fate) [3](https://starwars.fandom.com/wiki/An_Inside_Man) [4](https://starwars.fandom.com/wiki/Ghosts_of_Geonosis) [5](https://starwars.fandom.com/wiki/Through_Imperial_Eyes) [6](https://starwars.fandom.com/wiki/Secret_Cargo) [7](https://starwars.fandom.com/wiki/Twin_Suns_%28episode%29) |
+| rogue-one | [1](https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story) |
+| rebels-s4 | [1](https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Heroes_of_Mandalore) [2](https://starwars.fandom.com/wiki/In_the_Name_of_the_Rebellion) [3](https://starwars.fandom.com/wiki/The_Occupation) [4](https://starwars.fandom.com/wiki/Jedi_Night) [5](https://starwars.fandom.com/wiki/Wolves_and_a_Door) [6](https://starwars.fandom.com/wiki/A_World_Between_Worlds) [7](https://starwars.fandom.com/wiki/Family_Reunion_%E2%80%93_and_Farewell) |
+| last-jedi | [1](https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi) |
+| solo | [1](https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story) |
+| resistance-s1 | [1](https://starwars.fandom.com/wiki/The_Recruit) [2](https://starwars.fandom.com/wiki/No_Escape:_Part_1) |
+| resistance-s2 | [1](https://starwars.fandom.com/wiki/Into_the_Unknown) [2](https://starwars.fandom.com/wiki/Station_to_Station) [3](https://starwars.fandom.com/wiki/The_Escape_%28episode%29) |
+| mandalorian-s1 | [1](https://starwars.fandom.com/wiki/Chapter_1:_The_Mandalorian) [2](https://starwars.fandom.com/wiki/Chapter_5:_The_Gunslinger) [3](https://starwars.fandom.com/wiki/Chapter_7:_The_Reckoning) |
+| rise-of-skywalker | [1](https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker) |
+| clone-wars-s7 | [1](https://starwars.fandom.com/wiki/The_Bad_Batch_%28episode%29) [2](https://starwars.fandom.com/wiki/A_Distant_Echo) [3](https://starwars.fandom.com/wiki/Gone_with_a_Trace) [4](https://starwars.fandom.com/wiki/Deal_No_Deal) [5](https://starwars.fandom.com/wiki/Dangerous_Debt) [6](https://starwars.fandom.com/wiki/Together_Again) [7](https://starwars.fandom.com/wiki/Old_Friends_Not_Forgotten) [8](https://starwars.fandom.com/wiki/The_Phantom_Apprentice) [9](https://starwars.fandom.com/wiki/Shattered) |
+| mandalorian-s2 | [1](https://starwars.fandom.com/wiki/Chapter_9:_The_Marshal) [2](https://starwars.fandom.com/wiki/Chapter_10:_The_Passenger) [3](https://starwars.fandom.com/wiki/Chapter_11:_The_Heiress) [4](https://starwars.fandom.com/wiki/Chapter_12:_The_Siege) [5](https://starwars.fandom.com/wiki/Chapter_13:_The_Jedi) [6](https://starwars.fandom.com/wiki/Chapter_14:_The_Tragedy) [7](https://starwars.fandom.com/wiki/Chapter_16:_The_Rescue) |
+| bad-batch-s1 | [1](https://starwars.fandom.com/wiki/Aftermath_%28episode%29) [2](https://starwars.fandom.com/wiki/Cornered) [3](https://starwars.fandom.com/wiki/Decommissioned) [4](https://starwars.fandom.com/wiki/Reunion) [5](https://starwars.fandom.com/wiki/Devil%27s_Deal) |
+| visions-s1 | [1](https://starwars.fandom.com/wiki/Tatooine_Rhapsody) [2](https://starwars.fandom.com/wiki/The_Village_Bride) [3](https://starwars.fandom.com/wiki/The_Ninth_Jedi) |
+| book-of-boba-fett-s1 | [1](https://starwars.fandom.com/wiki/Chapter_3:_The_Streets_of_Mos_Espa) [2](https://starwars.fandom.com/wiki/Chapter_5:_Return_of_the_Mandalorian) [3](https://starwars.fandom.com/wiki/Chapter_6:_From_the_Desert_Comes_a_Stranger) |
+| obi-wan-kenobi-s1 | [1](https://starwars.fandom.com/wiki/Part_I) [2](https://starwars.fandom.com/wiki/Part_II) |
+| andor-s1 | [1](https://starwars.fandom.com/wiki/Announcement) [2](https://starwars.fandom.com/wiki/Narkina_5_%28episode%29) |
+| tales-of-the-jedi | [1](https://starwars.fandom.com/wiki/Choices) [2](https://starwars.fandom.com/wiki/The_Sith_Lord) [3](https://starwars.fandom.com/wiki/Practice_Makes_Perfect_%28episode%29) [4](https://starwars.fandom.com/wiki/Resolve_%28episode%29) |
+| bad-batch-s2 | [1](https://starwars.fandom.com/wiki/The_Clone_Conspiracy) [2](https://starwars.fandom.com/wiki/Truth_and_Consequences) [3](https://starwars.fandom.com/wiki/Tipping_Point) [4](https://starwars.fandom.com/wiki/The_Summit) |
+| mandalorian-s3 | [1](https://starwars.fandom.com/wiki/Chapter_17:_The_Apostate) [2](https://starwars.fandom.com/wiki/Chapter_18:_The_Mines_of_Mandalore) [3](https://starwars.fandom.com/wiki/Chapter_19:_The_Convert) [4](https://starwars.fandom.com/wiki/Chapter_21:_The_Pirate) [5](https://starwars.fandom.com/wiki/Chapter_23:_The_Spies) |
+| visions-s2 | [1](https://starwars.fandom.com/wiki/Sith_%28short_film%29) [2](https://starwars.fandom.com/wiki/Screecher%27s_Reach_%28short_film%29) [3](https://starwars.fandom.com/wiki/In_the_Stars) [4](https://starwars.fandom.com/wiki/I_Am_Your_Mother) [5](https://starwars.fandom.com/wiki/Journey_to_the_Dark_Head) [6](https://starwars.fandom.com/wiki/The_Spy_Dancer) [7](https://starwars.fandom.com/wiki/The_Bandits_of_Golak) [8](https://starwars.fandom.com/wiki/The_Pit_%28short_film%29) [9](https://starwars.fandom.com/wiki/Aau%27s_Song) |
+| young-jedi-adventures-s1 | [1](https://starwars.fandom.com/wiki/The_Young_Jedi_%2F_Yoda%27s_Mission) [2](https://starwars.fandom.com/wiki/Nash%27s_Race_Day_%2F_The_Lost_Jedi_Ship) [3](https://starwars.fandom.com/wiki/Get_Well_Nubs_%2F_The_Junk_Giant) [4](https://starwars.fandom.com/wiki/Lys_and_the_Snowy_Mountain_Rescue_%2F_Attack_of_the_Training_Droids) [5](https://starwars.fandom.com/wiki/The_Jellyfruit_Pursuit_%2F_Creature_Safari) [6](https://starwars.fandom.com/wiki/Squadron_%2F_Forest_Defenders) [7](https://starwars.fandom.com/wiki/The_Jedi_and_the_Thief_%2F_The_Missing_Kibbin) [8](https://starwars.fandom.com/wiki/The_Girl_and_Her_Gargantua_%2F_The_Show_Must_Go_On) [9](https://starwars.fandom.com/wiki/The_Princess_and_the_Jedi_%2F_Kai%27s_Bad_Day) [10](https://starwars.fandom.com/wiki/Visitor%27s_Day_%2F_The_Growing_Green_Danger) [11](https://starwars.fandom.com/wiki/The_Ganguls_%2F_Bad_Eggs) [12](https://starwars.fandom.com/wiki/Off_the_Rails_%2F_The_Thieves_of_Tharnaka) [13](https://starwars.fandom.com/wiki/Tree_Troubles_%2F_Big_Brother%27s_Bounty) [14](https://starwars.fandom.com/wiki/Charhound_Chase_%2F_Creature_Comforts) [15](https://starwars.fandom.com/wiki/An_Adventure_with_Yoda_%2F_The_Talon_Takeover) [16](https://starwars.fandom.com/wiki/Mystery_of_the_Opal_Cave_%2F_Clash) [17](https://starwars.fandom.com/wiki/Stuck_in_the_Muck_%2F_Junkyard_Sleepover) [18](https://starwars.fandom.com/wiki/The_Great_Leaf_Glide_%2F_The_Harvest_Feast) [19](https://starwars.fandom.com/wiki/Life_Day_%2F_Raxlo_Strikes_Back) [20](https://starwars.fandom.com/wiki/Aftershock_%2F_Feather_Frenzy) [21](https://starwars.fandom.com/wiki/Best_Friends_%2F_Happy_Trails%2C_Nubs) [22](https://starwars.fandom.com/wiki/The_Tale_of_Short_Spire_%2F_The_Team_Up) [23](https://starwars.fandom.com/wiki/The_Caves_of_Batuu_%2F_Finders_Keepers) [24](https://starwars.fandom.com/wiki/The_Starship_Show_%2F_Nash%27s_Super_Busy_Day) [25](https://starwars.fandom.com/wiki/The_Prince_and_the_Pirate) |
+| ahsoka-s1 | [1](https://starwars.fandom.com/wiki/Part_One:_Master_and_Apprentice) [2](https://starwars.fandom.com/wiki/Part_Two:_Toil_and_Trouble) [3](https://starwars.fandom.com/wiki/Part_Three:_Time_to_Fly) [4](https://starwars.fandom.com/wiki/Part_Four:_Fallen_Jedi) [5](https://starwars.fandom.com/wiki/Part_Five:_Shadow_Warrior) [6](https://starwars.fandom.com/wiki/Part_Six:_Far%2C_Far_Away) |
+| bad-batch-s3 | [1](https://starwars.fandom.com/wiki/Shadows_of_Tantiss) [2](https://starwars.fandom.com/wiki/The_Return) [3](https://starwars.fandom.com/wiki/Infiltration_%28episode%29) [4](https://starwars.fandom.com/wiki/Bad_Territory) [5](https://starwars.fandom.com/wiki/Identity_Crisis) |
+| tales-of-the-empire | [1](https://starwars.fandom.com/wiki/The_Path_of_Anger) [2](https://starwars.fandom.com/wiki/The_Path_of_Hate) [3](https://starwars.fandom.com/wiki/Devoted) |
+| acolyte-s1 | [1](https://starwars.fandom.com/wiki/Day_%28episode%29) [2](https://starwars.fandom.com/wiki/The_Acolyte_%28episode%29) |
+| young-jedi-adventures-s2 | [1](https://starwars.fandom.com/wiki/Unmasked) |
+| skeleton-crew-s1 | [1](https://starwars.fandom.com/wiki/This_Could_Be_a_Real_Adventure) [2](https://starwars.fandom.com/wiki/Way%2C_Way_Out_Past_the_Barrier) [3](https://starwars.fandom.com/wiki/Very_Interesting%2C_As_an_Astrogation_Problem) [4](https://starwars.fandom.com/wiki/Can%27t_Say_I_Remember_No_At_Attin) [5](https://starwars.fandom.com/wiki/You_Have_a_Lot_to_Learn_About_Pirates) [6](https://starwars.fandom.com/wiki/Zero_Friends_Again) [7](https://starwars.fandom.com/wiki/We%27re_Gonna_Be_In_So_Much_Trouble) [8](https://starwars.fandom.com/wiki/The_Real_Good_Guys) |
+| andor-s2 | [1](https://starwars.fandom.com/wiki/One_Year_Later) [2](https://starwars.fandom.com/wiki/Ever_Been_to_Ghorman%3F) [3](https://starwars.fandom.com/wiki/What_a_Festive_Evening) [4](https://starwars.fandom.com/wiki/Who_Are_You%3F) [5](https://starwars.fandom.com/wiki/Welcome_to_the_Rebellion) |
+| tales-of-the-underworld | [1](https://starwars.fandom.com/wiki/A_Way_Forward) |
+| visions-s3 | [1](https://starwars.fandom.com/wiki/The_Ninth_Jedi:_Child_of_Hope) |
+| young-jedi-adventures-s3 | [1](https://starwars.fandom.com/wiki/Making_Friends) |
+| maul-shadow-lord-s1 | [1](https://starwars.fandom.com/wiki/Chapter_5:_Inquisition) [2](https://starwars.fandom.com/wiki/Chapter_8:_The_Creeping_Fear) [3](https://starwars.fandom.com/wiki/Chapter_9:_Strange_Allies) |
+| mandalorian-and-grogu | [1](https://starwars.fandom.com/wiki/The_Mandalorian_and_Grogu) |
+| visions-presents-the-ninth-jedi | [1](https://starwars.fandom.com/wiki/A_New_Threat) [2](https://starwars.fandom.com/wiki/A_Hidden_Weapon) [3](https://starwars.fandom.com/wiki/Voice_From_the_Past) [4](https://starwars.fandom.com/wiki/Nawaam_Attacks) [5](https://starwars.fandom.com/wiki/The_Storm_of_Violence) [6](https://starwars.fandom.com/wiki/Light_of_the_Force) [7](https://starwars.fandom.com/wiki/The_Jedi_Strike_Back) [8](https://starwars.fandom.com/wiki/The_Ninth_Jedi_%28episode%29) |

@@ -1,4 +1,5 @@
 import { useId, useState, type ReactNode } from 'react';
+import { visibleCast } from '../lib/characters';
 import { formatDateJa } from '../lib/date';
 import { prerequisiteWorks, routesContaining } from '../lib/detail';
 import { isUnreleased } from '../lib/release';
@@ -30,12 +31,13 @@ function Field({ label, children }: { label: string; children: ReactNode }) {
 }
 
 /** ネタバレになりうる項目 */
-function SpoilerFields({ series, work }: { series: Series; work: Work }) {
+export function SpoilerFields({ series, work, row }: { series: Series; work: Work; row: RowContext }) {
+  const cast = visibleCast(work, row);
   return (
     <dl>
       <Field label="位置付け">{work.positioning}</Field>
-      <Field label="主要キャラクター">
-        {work.characters.length > 0 ? work.characters.join('、') : '情報なし'}
+      <Field label="登場人物">
+        {cast.length > 0 ? cast.join('、') : '情報なし'}
       </Field>
       <Field label={series.timelineLabel}>
         {work.timeline ? work.timeline.label : '設定なし'}
@@ -140,13 +142,13 @@ function SheetBody({ series, work, routes, row }: Omit<Props, 'onClose'>) {
           >
             <span className="block font-bold">位置付けなどを開く</span>
             <span className="block text-xs text-muted">
-              位置付け、主要キャラクター、{series.timelineLabel}
+              位置付け、登場人物、{series.timelineLabel}
               {work.relatedNote ? '、本編との関係' : ''}
             </span>
           </button>
         </div>
       ) : (
-        <SpoilerFields series={series} work={work} />
+        <SpoilerFields series={series} work={work} row={row} />
       )}
 
       <section className="border-t border-line py-3">

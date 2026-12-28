@@ -1,6 +1,7 @@
 // 人物で追う表示の中身 (ARCHITECTURE §4.5、D-021)
 import type { Alias, WatchedMap, Work } from '../schema';
 import { sortByRelease } from './sort';
+import { isConcealed } from './spoiler';
 import { isWatched } from './watched';
 
 export type Character = {
@@ -12,6 +13,16 @@ export type Character = {
   works: Work[];
   watchedCount: number;
 };
+
+/** 今、画面に出してよい出演者。伏せる出演は、その作品を観たあとだけ加える */
+export function visibleCast(
+  work: Work,
+  { watched, hideSpoilers }: { watched: WatchedMap; hideSpoilers: boolean },
+): string[] {
+  return isConcealed(watched, work.id, hideSpoilers)
+    ? work.characters
+    : [...work.characters, ...work.surpriseCharacters];
+}
 
 type Input = {
   works: readonly Work[];
@@ -27,6 +38,7 @@ export const watchedCountOf = (works: readonly Work[], watched: WatchedMap): num
  * 出せる人物の一覧。出演作の多い順、同じなら最初の出演作の公開順、それも同じならデータの順。
  * ネタバレを隠すときは、視聴済みの作品に出た人物だけを返し、
  * aliases は after の作品を観るまでつながない（つながりがあることも返さない）。
+ * 伏せる出演は、その作品を観るまで本数にも入れない。
  */
 export function listCharacters({ works, aliases, watched, hideSpoilers }: Input): Character[] {
   const joined = new Map<string, readonly string[]>();
@@ -38,7 +50,7 @@ export function listCharacters({ works, aliases, watched, hideSpoilers }: Input)
   // Map に入れた順が、データに最初に出た順になる
   const people = new Map<string, { names: readonly string[]; workIds: Set<string> }>();
   for (const work of works) {
-    for (const character of work.characters) {
+    for (const character of visibleCast(work, { watched, hideSpoilers })) {
       const names = joined.get(character) ?? [character];
       const key = names[0] ?? character;
       const person = people.get(key) ?? { names, workIds: new Set<string>() };

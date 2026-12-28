@@ -199,7 +199,8 @@ export function CharacterView({ series, generation, row }: Props) {
       ) : (
         <>
           <p className="px-4 pb-2 text-xs text-muted">
-            主要キャラクターとして載っている作品だけを数えています。
+            各作品の主な登場人物を数えています。
+            {hideSpoilers && '予告編でわからない出演は、その作品を観てから数えます。'}
           </p>
           {many.length > 0 && <ul className="border-t border-line">{many.map(item)}</ul>}
           {singles.length > 0 && (

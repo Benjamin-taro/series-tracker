@@ -75,6 +75,20 @@ describe('整合検査', () => {
     ]);
   });
 
+  it('同じ作品に同じ人物が2回あれば報告する。伏せる出演との重なりも見る', () => {
+    const [first, ...rest] = valid.works;
+    const data = {
+      ...valid,
+      works: [{ ...first, characters: ['甲', '甲'], surpriseCharacters: ['乙', '甲'] }, ...rest],
+      aliases: [{ names: ['甲', '乙'], after: null }],
+    };
+    const { issues } = checkSeries([{ file: 'a.json', data }]);
+    expect(issues.map((i) => [i.path, i.message])).toEqual([
+      ['works[0].characters[1]', '人物 "甲" が2回ある'],
+      ['works[0].surpriseCharacters[1]', '人物 "甲" が2回ある'],
+    ]);
+  });
+
   it('aliases と otherWorld は省略でき、names は2つ以上', () => {
     const result = checkSeries([{ file: 'a.json', data: valid }]);
     expect(result.series[0]?.aliases).toEqual([]);
