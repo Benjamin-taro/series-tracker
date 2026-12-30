@@ -18,6 +18,8 @@
   --live: #743a9f;
   --animation: #855000;
   --special: #a92346;
+  --lane-outside: #0074a3;
+  --lane-other: #b8460e;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -34,6 +36,8 @@
     --live: #d3a8f4;
     --animation: #f0ba62;
     --special: #ff9aae;
+    --lane-outside: #6fcdf3;
+    --lane-other: #ffa070;
   }
 }
 
@@ -50,6 +54,8 @@
   --color-live: var(--live);
   --color-animation: var(--animation);
   --color-special: var(--special);
+  --color-lane-outside: var(--lane-outside);
+  --color-lane-other: var(--lane-other);
   /* 見出しと数字だけ明朝にする。端末にある書体だけを使う */
   --font-display: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
 }

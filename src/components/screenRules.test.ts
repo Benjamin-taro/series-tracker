@@ -254,15 +254,30 @@ describe('時系列順の行 (D-028)', () => {
     expect(html).toMatch(/>1<span class="sr-only">番目/);
     expect(html).toContain('公開順では2番目');
     expect(html).toContain('2件の中で');
-    for (const text of SECRETS) expect(html).not.toContain(text);
+    // 線の見方の「別の世界」は、どの作品のことかを書かないので除く
+    const rows = html.replace(/<ul aria-label="線の見方"[\s\S]*?<\/ul>/, '');
+    expect(rows).not.toBe(html);
+    for (const text of SECRETS) expect(rows).not.toContain(text);
     expect(timeline(context(), 'main')).not.toContain('公開順では');
-    expect(timeline(context({ watched }), 'main')).not.toContain('data-branch');
+    expect(timeline(context({ watched }), 'main')).not.toContain('data-lane');
   });
 
-  it('枝分かれは、観るまで出さない', () => {
-    expect(timeline(context())).not.toContain('data-branch');
-    expect(timeline(context({ watched }))).toContain('data-branch');
-    expect(timeline(context({ hideSpoilers: false }))).toContain('data-branch');
+  it('路線図の別の線は、観るまで作品を置かない', () => {
+    for (const text of ['data-lane="other"', 'data-fork']) {
+      expect(timeline(context())).not.toContain(text);
+    }
+    expect(timeline(context())).toContain('data-lane="main"');
+    expect(timeline(context())).toContain('どれも本編の線に置いています');
+    expect(timeline(context({ watched }))).toContain('data-lane="other"');
+    const all = timeline(context({ hideSpoilers: false }));
+    expect(all).toContain('data-fork');
+    expect(all).not.toContain('どれも本編の線に');
+  });
+
+  it('観ても、押せる範囲の幅は変わらない', () => {
+    const width = (html: string) => /<button[^>]*style="(width:[^"]*)"/.exec(html)?.[1];
+    expect(width(timeline(context()))).toBe('width:72px');
+    expect(width(timeline(context({ watched })))).toBe('width:72px');
   });
 });
 
