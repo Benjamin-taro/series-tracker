@@ -1,6 +1,7 @@
 import { Fragment, type ReactNode } from 'react';
 import { boxProgress, groupProgress, type Progress } from '../lib/progress';
 import type { Section } from '../lib/sort';
+import { branchesOff, timelinePlaces } from '../lib/timeline';
 import type { Work } from '../schema';
 import { CANON_LABEL } from './labels';
 import { WorkRow, type RowContext } from './WorkRow';
@@ -45,6 +46,8 @@ export function WorkList({ sections, allWorks, inset, ...context }: Props) {
     const heading = headingOf(section, allWorks, context);
     const parent = parentOf(section);
     const startsParent = parent !== null && parent.id !== parentOf(sections[index - 1])?.id;
+    // 絞り込んでも番号は変えない
+    const places = section.kind === 'timeline' ? timelinePlaces(allWorks) : null;
     const key = section.kind === 'group' ? `group:${section.group.id}` : section.kind;
 
     return (
@@ -61,11 +64,24 @@ export function WorkList({ sections, allWorks, inset, ...context }: Props) {
             </span>
           </h3>
         )}
+        {places && places.size > 0 && (
+          <p className="px-4 pt-1 pb-2 text-xs text-muted">
+            題名の前の数字は、作中の時系列での順番です。公開順の番号と同じく、
+            {places.size}件の中で数えています。
+          </p>
+        )}
         <ul>
           {section.works.map((work) => (
             <Fragment key={work.id}>
               {inset?.workId === work.id && inset.place === 'before' && <li>{inset.node}</li>}
-              <WorkRow work={work} showCanon={section.kind === 'timeline'} {...context} />
+              <WorkRow
+                work={work}
+                showCanon={section.kind === 'timeline'}
+                position={places?.get(work.id)?.timeline}
+                releasePosition={places?.get(work.id)?.release}
+                branch={places !== null && branchesOff(work, context)}
+                {...context}
+              />
               {inset?.workId === work.id && inset.place === 'after' && <li>{inset.node}</li>}
             </Fragment>
           ))}

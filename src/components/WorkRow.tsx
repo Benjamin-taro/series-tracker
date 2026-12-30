@@ -28,20 +28,35 @@ type Props = RowContext & {
   work: Work;
   /** 本編と混ざって並ぶときに、関連作と非正史を見分ける */
   showCanon: boolean;
-  /** ルートでの順番 */
+  /** ルートか時系列での順番 */
   position?: number;
   /** ルートの任意の印とメモ */
   extra?: ReactNode;
+  /** 公開順での順番。時系列順の画面でだけ出す */
+  releasePosition?: number;
+  /** 本編の線から外れた作品。右にずらす */
+  branch?: boolean;
 };
 
-export function WorkRow({ work, showCanon, position, extra, ...context }: Props) {
+export function WorkRow(props: Props) {
+  const { work, showCanon, position, extra, releasePosition, branch = false, ...context } = props;
   const lang = useLang();
   const watched = isWatched(context.watched, work.id);
   const concealed = isConcealed(context.watched, work.id, context.hideSpoilers);
 
   return (
     // 左の縦線で、チェックが上から下へ連なって見えるようにする
-    <li className="relative flex items-stretch border-b border-line before:absolute before:inset-y-0 before:left-7 before:w-px before:bg-line">
+    <li
+      data-branch={branch || undefined}
+      className="relative flex items-stretch border-b border-line before:absolute before:inset-y-0 before:left-7 before:w-px before:bg-line"
+    >
+      {branch && (
+        // 本編の線から、ずらしたチェックまでをつなぐ
+        <span
+          aria-hidden="true"
+          className="absolute top-1/2 left-7 w-4 border-t-2 border-dashed border-control"
+        />
+      )}
       <button
         type="button"
         aria-pressed={watched}
@@ -50,7 +65,8 @@ export function WorkRow({ work, showCanon, position, extra, ...context }: Props)
         // キーボードで押したクリックは detail が 0
         onClick={(event) => context.onToggle(work.id, event.detail === 0)}
         // scroll-mt は、固定した見出しの下に隠れないための余白
-        className="group relative flex w-14 scroll-mt-16 scroll-mb-28 shrink-0 items-center justify-center"
+        // ずらしても、元の位置を押せば外せるように、押せる範囲は左端から広げる
+        className={`group relative flex scroll-mt-16 scroll-mb-28 shrink-0 items-center justify-center ${branch ? 'w-22 pl-8' : 'w-14'}`}
       >
         <span className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-control bg-bg text-transparent group-aria-pressed:border-accent group-aria-pressed:bg-accent group-aria-pressed:text-accent-ink">
           <CheckMark className="h-5 w-5" />
@@ -79,6 +95,9 @@ export function WorkRow({ work, showCanon, position, extra, ...context }: Props)
         <span className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] text-muted">
           <TypeTag type={work.type} />
           <span className="tabular-nums">{yearOf(work.releaseDate)}年公開</span>
+          {releasePosition !== undefined && (
+            <span className="tabular-nums">公開順では{releasePosition}番目</span>
+          )}
           {!concealed && work.timeline && <span>作中 {work.timeline.label}</span>}
           {!concealed && work.otherWorld && <Badge>{OTHER_WORLD_LABEL}</Badge>}
           {isUnreleased(work, context.today) && <Badge>公開前</Badge>}

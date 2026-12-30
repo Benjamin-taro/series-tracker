@@ -17,6 +17,8 @@ export const timelineSchema = z.strictObject({
   order: z.number().int(),
   label: z.string().min(1),
   note: z.string().nullable().optional(),
+  /** 時間の流れの外が舞台 (D-028) */
+  outOfTime: z.boolean().optional(),
 });
 
 /**

@@ -4541,7 +4541,8 @@
       "timeline": {
         "order": 400,
         "label": "時間の外",
-        "note": "時間の外にある組織が舞台で、さまざまな時代を行き来する。"
+        "note": "時間の外にある組織が舞台で、さまざまな時代を行き来する。",
+        "outOfTime": true
       },
       "characters": [
         "ロキ",
@@ -5631,7 +5632,8 @@
       "timeline": {
         "order": 640,
         "label": "時間の外",
-        "note": "時間の流れから外れたTVAが主な舞台。"
+        "note": "時間の流れから外れたTVAが主な舞台。",
+        "outOfTime": true
       },
       "characters": [
         "ロキ",

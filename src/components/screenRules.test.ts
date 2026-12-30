@@ -235,6 +235,37 @@ describe('ルートの表示の文字と欠けた作品', () => {
   });
 });
 
+describe('時系列順の行 (D-028)', () => {
+  const timeline = (row: RowContext, kind: 'timeline' | 'main' = 'timeline') =>
+    renderToStaticMarkup(
+      createElement(WorkList, { sections: [{ kind, works: [secret] }], allWorks: series.works, ...row }),
+    );
+
+  it('時系列と公開順の番号は、時系列順でだけ出す', () => {
+    // secret は時系列では1番目、公開順では2番目
+    const later = { ...base, timeline: { order: 99, label: 'x' } };
+    const html = renderToStaticMarkup(
+      createElement(WorkList, {
+        sections: [{ kind: 'timeline', works: [secret] }],
+        allWorks: [later, secret],
+        ...context(),
+      }),
+    );
+    expect(html).toMatch(/>1<span class="sr-only">番目/);
+    expect(html).toContain('公開順では2番目');
+    expect(html).toContain('2件の中で');
+    for (const text of SECRETS) expect(html).not.toContain(text);
+    expect(timeline(context(), 'main')).not.toContain('公開順では');
+    expect(timeline(context({ watched }), 'main')).not.toContain('data-branch');
+  });
+
+  it('枝分かれは、観るまで出さない', () => {
+    expect(timeline(context())).not.toContain('data-branch');
+    expect(timeline(context({ watched }))).toContain('data-branch');
+    expect(timeline(context({ hideSpoilers: false }))).toContain('data-branch');
+  });
+});
+
 describe('英語を大きく出す設定 (D-027)', () => {
   const inEnglish = (node: ReactNode) =>
     renderToStaticMarkup(createElement(LangContext, { value: 'en' }, node));

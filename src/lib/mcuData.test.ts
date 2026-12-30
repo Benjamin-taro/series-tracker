@@ -69,6 +69,11 @@ describe('MCU の実データ', () => {
     }
   });
 
+  it('時間の外が舞台の作品に印がある (D-028)', () => {
+    const outside = data.works.filter((w) => w.timeline?.outOfTime).map((w) => w.id);
+    expect(outside).toEqual(['loki-s1', 'loki-s2']);
+  });
+
   it('別の世界の関連作は、時系列に置かず末尾に並べる (D-023)', () => {
     const others = data.works.filter((w) => w.canon === 'related' && w.otherWorld);
     expect(others.length).toBe(39);
